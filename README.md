@@ -1,6 +1,6 @@
-# Proof of concept VTB — kennisbehoudend herontwerp
+# VTB refactoring — kennisbehoudend herontwerp
 
-Tweede, zelfstandige praktijkproef van [AGM 2.0](../README.md), parallel aan de [proof of concept Sociaal domein](../AGM%20-%20Sociaal%20Domein/OpenPlan/README.md).
+Tweede, zelfstandige praktijkproef van [AGM 2.0](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/README.md), parallel aan de [proof of concept Sociaal domein](https://github.com/ivorstenbosch-maker/ArchitectuurSociaalDomein/blob/main/Registratieontwerpen/OpenPlan/README.md).
 
 ## Doel
 
@@ -21,7 +21,7 @@ Bovenstaande beschrijft de voorlopige casusopzet, niet reeds gevalideerde casusk
 
 **Status: activiteit 5 — conceptueel ontwerpen; kern van Verzoek, Taak en Bericht geaccepteerd, samenhang nog te beproeven.**
 
-Volg dezelfde [acht iteratieve ontwerpactiviteiten](../README.md#richtinggevende-hoofdstructuur) en hetzelfde architectuurkader als de eerste praktijkproef. Begin met [activiteit 1](../activiteiten/01-input-beoordelen.md): identificeer relevante bestaande bronnen en hun status, erken geldige kennis en bepaal alleen de lacunes die eerstvolgende ontwerpbeslissingen belemmeren.
+Volg dezelfde [acht iteratieve ontwerpactiviteiten](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/README.md#richtinggevende-hoofdstructuur) en hetzelfde architectuurkader als de eerste praktijkproef. Begin met [activiteit 1](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/activiteiten/01-input-beoordelen.md): identificeer relevante bestaande bronnen en hun status, erken geldige kennis en bepaal alleen de lacunes die eerstvolgende ontwerpbeslissingen belemmeren.
 
 Onderscheid bij beoordeling expliciet:
 
@@ -35,7 +35,11 @@ Een import of overname van een model is geen inhoudelijke acceptatie. Zoek bij t
 
 ## Scheiding van de praktijkproeven
 
-Deze map bevat uitsluitend casusspecifieke bronnen, context en ontwerpresultaten van deze tweede proef. De eerste proof of concept wordt niet aangepast. Generieke methodische inzichten worden afzonderlijk beoordeeld en, na inhoudelijke besluitvorming, verwerkt in de [methode](../README.md) of de autonome [ontwerpstandaard](../architectuurkader/ontwerpstandaard.yaml), niet stilzwijgend in een andere casus.
+Deze private projectrepository bevat de gezaghebbende casusspecifieke bronnen, context en ontwerpresultaten van VTB. De generieke AGM 2.0-methodiek blijft in de methoderepository. De eerste proof of concept wordt niet aangepast. Generieke methodische inzichten worden afzonderlijk beoordeeld en, na inhoudelijke besluitvorming, verwerkt in de [methode](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/README.md) of de autonome [ontwerpstandaard](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/architectuurkader/ontwerpstandaard.yaml), niet stilzwijgend in een andere casus.
+
+## Projectregie
+
+Volg [AGENTS.md](AGENTS.md) voor de projectgrens en de verwijzingen naar de methodiek. De [migratieherkomst](migratieherkomst.json) bevat de oorspronkelijke broncommit en blob-ID’s. De migratie verandert de beoordelingstoestand of inhoudelijke besluiten niet.
 
 ## Beschikbare bronnen
 

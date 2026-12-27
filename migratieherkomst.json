@@ -1,0 +1,47 @@
+{
+  "status": "Oorspronkelijke bronnen bij projectpromotie; de actuele README bevat aangepaste verwijzingen.",
+  "repository": "ivorstenbosch-maker/AGM2.0",
+  "commit": "b121e7b9c8ca7bfc48ebed3679a4bba18bd04b67",
+  "files": [
+    {
+      "source": "Proof of concept VTB/README.md",
+      "destination": "README.md",
+      "blob": "0fb67ace203f492a3ded4879fb33ee7478ab8928"
+    },
+    {
+      "source": "Proof of concept VTB/afwijkingen-en-voorstellen.md",
+      "destination": "afwijkingen-en-voorstellen.md",
+      "blob": "ea77c7e894a97b2e8bf1b230bc9607939663ff5a"
+    },
+    {
+      "source": "Proof of concept VTB/behoeften.md",
+      "destination": "behoeften.md",
+      "blob": "d375b61745abac13d0c4d303d84cd7d0d7015eeb"
+    },
+    {
+      "source": "Proof of concept VTB/bronnen.md",
+      "destination": "bronnen.md",
+      "blob": "24a96e8f5a040e5e6b0f63e638d700d13ec59e1d"
+    },
+    {
+      "source": "Proof of concept VTB/conceptueel-ontwerp.md",
+      "destination": "conceptueel-ontwerp.md",
+      "blob": "dddc002dbec262a64a594d8355f5a4ac426659cb"
+    },
+    {
+      "source": "Proof of concept VTB/hergebruik.md",
+      "destination": "hergebruik.md",
+      "blob": "96e8e6a8feeadaf7d3ba1df94fc6be6708113de4"
+    },
+    {
+      "source": "Proof of concept VTB/kennisbasis.md",
+      "destination": "kennisbasis.md",
+      "blob": "a8f463a6fc73de1daef797d2bfed698f929940b2"
+    },
+    {
+      "source": "Proof of concept VTB/registratiearchitectuur.md",
+      "destination": "registratiearchitectuur.md",
+      "blob": "f2e88f13843422d5d381116477bffc0e5d958c5e"
+    }
+  ]
+}
