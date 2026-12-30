@@ -54,4 +54,17 @@ Bronfixatie: B02 [OpenVTB main snapshot](https://github.com/maykinmedia/open-vtb
 | Taak-bericht | MijnTaken verlangt minimaal één bericht per taak en maximaal één taak per bericht; MijnBerichten laat meerdere referenties toe; code heeft geen expliciete taak-berichtrelatie in de gelezen modellen. | Cardinaliteiten en betekenis van relatie integraal beoordelen; niet automatisch gelijkstellen. |
 | Grondslag | Geen expliciet grondslag- of rechtsgevolgveld in ExterneTaak; MijnTaken heeft wel rechtsgevolg. | OWC en B07 leveren verantwoordingsvraag; juridische basis en rechtsgevolg onderscheiden, bronverantwoordelijkheid open. |
 
-Beperking: statische modelinspectie, geen volledige serializers, events, filters, tests of runtime onderzocht; geen juridische validatie. Geen modelwijziging. De VNG-modellen zijn ontsluitingsgerichte bronnen, niet automatisch norm voor de interne registratie. AD-VTB-01 blijft bindend. 
+Beperking: statische modelinspectie, geen volledige serializers, events, filters, tests of runtime onderzocht; geen juridische validatie. Geen modelwijziging. De VNG-modellen zijn ontsluitingsgerichte bronnen, niet automatisch norm voor de interne registratie. AD-VTB-01 blijft bindend.
+ 
+## Gerichte actualiteitsvergelijking MijnTaken ReSpec — 30-12-2026
+
+De actuele Git-bron [MijnTaken ReSpec](https://github.com/VNG-Realisatie/MijnTaken-Respec/blob/d2235e852a8286af0ef681745abb5c1bda3ec09c/SIM-MijnTaken.respec.html) (commit 9 december 2026, SIM 0.7.0 van 8 december) is opnieuw beoordeeld. Dit is een ontsluitingsmodel, niet automatisch normatief voor de interne VTB-registratie.
+
+| Onderwerp | Waarneming ReSpec | Gevolg voor VTB |
+| --- | --- | --- |
+| Aard en uitvoeringswijze | Taaktype omvat o.a. aanvullen, afspraak maken, betalen, informatie aanleveren en zienswijze. Het model heeft afzonderlijke specialisaties voor variabel formulier, standaardformulier (externe URL) en betaaltaak (o.a. bedrag/transactiekenmerk). | AV-08/28: zelfstandig Uitvoeringswijze-object in VTB, naast TaakType. De specialisaties leveren vergelijkingsmateriaal; de ReSpec definieert niet letterlijk dit generieke object. Exacte data en mappings nog te beoordelen. |
+| Levenscyclus | ReSpec start met Open; na Uitgevoerd volgt Verwerkt; niet uitgevoerd kan automatisch worden vastgesteld. | VTB onderscheidt registratie/openstelling (AV-18), uitvoering en afzonderlijk verwerkingsfeit (AV-10). Termijnoverschrijding is niet automatisch afsluiting (AV-14). Geen ongemotiveerde kopie van ReSpec-status. |
+| Historie | ReSpec-attributen bij Status taak en genoemde uitvoeringsspecialisaties geven geen materiële/formele historie aan. | VTB heeft expliciete reconstructiebehoefte bij veranderde voorwaarden en uitvoeringswijze (AV-29; IM20/21). Interne versionering blijft nodig, ook als het ontsluitingsmodel alleen actuele gegevens toont. |
+| Taak–Bericht en context | ReSpec onderscheidt Bericht, Zaak en Product/Dienst als objecten, met eigen taakrelaties. | AV-16/17 en Q-VTB-06 bepalen betekenisvolle bindingsrol; meerdere taken per Bericht blijft als beproevingsscenario, concrete kardinaliteit nog open. |
+
+Geen nieuwe implementatie- of conformiteitstoets; de bronvergelijking is gericht op deze feedbackpunten. 

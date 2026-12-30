@@ -26,7 +26,7 @@ Dit log maakt verschillen met bestaande ontwerpkennis zichtbaar en volgt voorste
 | AV-20 | Onveranderlijkheid Bericht | Geaccepteerd | Te beoordelen |
 | AV-21 | Handelingsperspectief en Taak | Geaccepteerd | Te beoordelen |
 | AV-22 | Communicatievoorwaarden | Geaccepteerd | Te beoordelen |
-| AV-23 | ‘Kanaaloverstijgende leesstatus’ | Voorlopig | Te beoordelen |
+| AV-23 | ‘Kanaaloverstijgende leesstatus’ | Vervangen door AV-31 | Te beoordelen |
 | AV-24 | Levenscyclus Bericht | Geaccepteerd | Te beoordelen |
 | AV-25 | Eén geadresseerde | Geaccepteerd | Te beoordelen |
 | AV-26 | Bulkmailing buiten scope | Geaccepteerd | Te beoordelen |
@@ -84,7 +84,7 @@ Uitgevoerd blijft taakstatus; afzonderlijk verwerkingsfeit wordt door het proces
 **Motivatie:** Reconstrueerbare choreografie zonder procesverantwoordelijkheid over te nemen.
 
 ### AV-11 — Uitvoeringsinhoud
-VTB bewaart oorspronkelijke uitvoeringsopgave; externe authentieke gegevens via referenties, onder meer OpenKlant en DRC. Betalingenregistratie blijft kandidaat.
+VTB bewaart oorspronkelijke uitvoeringsopgave; externe authentieke gegevens via referenties, onder meer OpenKlant en DRC. Betalingsbron en betaalsysteemkeuze vallen buiten de registratiearchitectuur (AV-34).
 
 **Motivatie:** Reconstructie zonder duplicatie.
 
@@ -151,10 +151,10 @@ VTB maakt inhoudelijk noodzakelijke communicatievoorwaarden kenbaar; de communic
 **Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.
 
 ### AV-23 — ‘Kanaaloverstijgende leesstatus’
-Voorlopige kandidaat: leesstatus per Bericht en Partij in VTB, onafhankelijk van presentatiekanaal. Geen bewijs van kennisneming of juridisch feit. Niet definitief in kernmodel; persoonsgebonden versus vertegenwoordigde partij, autorisatie en synchronisatie nog te onderzoeken.
+Historisch voorstel (vervangen door AV-31): leesstatus per Bericht en Partij in VTB, onafhankelijk van presentatiekanaal. Geen bewijs van kennisneming of juridisch feit. Niet definitief in kernmodel; persoonsgebonden versus vertegenwoordigde partij, autorisatie en synchronisatie nog te onderzoeken.
 
 **Motivatie:** Consistente gebruikerservaring; meerwaarde afwegen tegen aanzienlijke complexiteit.
-**Status:** Voorlopig; geen definitieve modelkeuze; MijnServices te beoordelen. Vergelijking met implementatie nog open.
+**Status:** Vervangen door AV-31 op 30-12-2026; MijnServices te beoordelen. Vergelijking met implementatie nog open.
 
 ### AV-24 — Levenscyclus Bericht
 Geregistreerd → Beschikbaar. Bericht blijft in beginsel beschikbaar; correctie vervangt het origineel niet. Informatiebeheer en toegangsbeperkingen staan los van functionele status.
@@ -169,7 +169,59 @@ Precies één inhoudelijke geadresseerde per Bericht; meerdere bevoegde ontvange
 **Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.
 
 ### AV-26 — Bulkmailing buiten scope
-Bulkmailing is een afzonderlijke capability, voorlopig buiten VTB. Positionering en samenhang blijven open; geen besluit over afzonderlijke registratie of component.
+Bulkmailing is een afzonderlijke capability buiten VTB; scopekeuze geaccepteerd (AV-26), bevestigd op 30-12-2026. Positionering en samenhang blijven open; geen besluit over afzonderlijke registratie of component.
 
 **Motivatie:** Collectieve communicatie en schaalvraagstukken compliceren het kernmodel onnodig.
 **Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.
+
+## Beoordeelde vieweriteratie 30-12-2026
+
+Bron: VTB-viewer op commit [72dd862c](https://github.com/ivorstenbosch-maker/VTB_refactoring/tree/72dd862cea6f3162d3ca155b7a15dec109ad7e5b), feedbackexport schema 2. Ontwerpkeuzes geaccepteerd; technische realisatie niet geaccepteerd. De ruwe feedbackexport is niet gepubliceerd.
+
+### AV-27 — Authentieke opgave en aanbieding Verzoek
+VTB is authentieke bron van het oorspronkelijke Verzoek inclusief gestructureerde opgave. OpenFormulieren pusht het Verzoek; dezelfde interactie mag niet twee keer landen. Dit scherpt AV-04/07 aan; andere bevoegde initiatiebronnen blijven mogelijk.
+
+**Motivatie:** Behoud authentieke interactie en voorkom dubbele registratie door retries; technisch idempotentiecontract blijft open.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** documenten, verzoek-uitwerking, Q-VTB-01.
+
+### AV-28 — Uitvoeringswijze als zelfstandig object
+Uitvoeringswijze is een zelfstandig concept/object, onderscheiden van TaakType; concretisering geïnformeerd door MijnTaken ReSpec.
+
+**Motivatie:** Aard en middel blijven onafhankelijk; gekozen vorm moet historisch kenbaar zijn.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** uitvoeringswijze, Q-VTB-10.
+
+### AV-29 — Taakhistorie
+De Taak krijgt versiehistorie conform de richting van IM20/IM21; geldende voorwaarden, termijn en uitvoeringswijze blijven reconstrueerbaar. De wijziging wordt effectief met het relevante beschikbare Bericht.
+
+**Motivatie:** Voorkom verlies van oorspronkelijke en eerder geldende voorwaarden; stabiele Taak-identiteit blijft behouden (AV-15/17).
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** Q-VTB-04.
+
+### AV-30 — Authenticatie bij interactieservice
+De interactieservice (bijv. Portaal) verzorgt geauthenticeerde login. VTB gaat uit van de geverifieerde context; geen eigen loginvoorziening of duplicatie van partijgegevens.
+
+**Motivatie:** Ontkoppeling van interactie en registratie; technisch vertrouwen, bevoegdheid en bronautorisatie blijven te toetsen.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** Q-VTB-07.
+
+### AV-31 — Gelezen in Portaal
+Beperk leesstatus vooralsnog tot Gelezen in Portaal; dit vervangt AV-23. Geen kanaaloverstijgende status of bewijs van juridische kennisneming.
+
+**Motivatie:** Beperk de scope tot het concrete gebruiksperspectief; bronhouderschap, definitie van gelezen, partijbetekenis en contract blijven open.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** Q-VTB-08.
+
+### AV-32 — Leidende context en geïsoleerde interacties
+Informatiebeheer volgt de meest recente relevante Zaak/Product. Geïsoleerd Verzoek of Bericht krijgt eigen selectielijstclassificatie; Taak heeft altijd Zaak/Product. Historische relaties blijven behouden.
+
+**Motivatie:** Voorkom ongedekte informatiebeheercontext. Definitie meest recent, selectieklasse, aanvang en rechtmatige overgang verifiëren; geen automatische termijnverlenging.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** informatiebeheer, Q-VTB-09.
+
+### AV-33 — Aanwezigheid van procesvoorwaarden
+Het dienstverleningsproces is verantwoordelijk voor inhoudelijke rechtsgevolgen en communicatievoorwaarden. VTB controleert dat de vereiste informatie aanwezig is, niet de inhoud.
+
+**Motivatie:** Scheid objectgebonden consistentie van dienstverleningsbesluit en juridische beoordeling.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** Q-VTB-11.
+
+### AV-34 — Betaalvoorziening buiten registratiearchitectuur
+Keuze van gekoppeld betaalsysteem valt buiten de registratiearchitectuur; geen afzonderlijke betalingsregistratie ontwerpen.
+
+**Motivatie:** VTB bewaart uitsluitend eigen uitvoeringsopgave en gemeld uitvoeringsfeit, niet de authentieke betaling.
+**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. **Feedbackcontext:** betalingen.

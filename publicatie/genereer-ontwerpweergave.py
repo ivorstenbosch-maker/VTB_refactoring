@@ -54,8 +54,8 @@ for i,line in enumerate(sc_lines,1):
         scenario_records.append(record(m[1],m[2],ref(SCENARIOS,i+1),status="Analytisch beproefd — beoordeling open",
             details={"Toets":ref(SCENARIOS,i+2),"Bevinding":ref(SCENARIOS,i+3),"Gevolg":ref(SCENARIOS,i+4)}))
     if (m := re.match(r"\| (Q-VTB-\d+) \| (.+?) \|",line)):
-        questions[m[1]] = record(m[1],m[2],ref(SCENARIOS,i,col=2),status="Open besluitvraag",
-            details={"Voorstel ter bespreking":ref(SCENARIOS,i,col=3),"Gevolg":ref(SCENARIOS,i,col=4),"Prioriteit":ref(SCENARIOS,i,col=5)})
+        questions[m[1]] = record(m[1],m[2],ref(SCENARIOS,i,col=2),status="Beoordeelde richting; uitwerking open",
+            details={"Oorspronkelijk voorstel":ref(SCENARIOS,i,col=3),"Gevolg":ref(SCENARIOS,i,col=4),"Prioriteit":ref(SCENARIOS,i,col=5),"Beoordeling":ref(SCENARIOS,i,col=6)})
 assert len(scenario_records)==6 and len(questions)==11
 
 ids=set()
@@ -101,7 +101,7 @@ def item(x, name, summary, details, status="Voorlopig logisch ontwerp"):
     t=add(summary)
     d={k:add(str(v)) for k,v in details.items()}
     if x.get("bronnen"): d["Herkomst"]=add(descriptions(x))
-    if x.get("vragen"): d["Open beslisvragen"]=add(open_questions(x))
+    if x.get("vragen"): d["Beoordeelde vragen en open uitwerking"]=add(open_questions(x))
     d["Gezaghebbende bron"]=add("ontwerp/logisch-ontwerp.yaml · "+x["id"])
     return record(x["id"],name,t,status=status,details=d)
 
@@ -172,7 +172,7 @@ def add_diagram(id_,title,selected,rels,filename):
     diagrams.append(dict(id=id_,titel=title,perspectief="logisch",registraties=["VTB"],bron=ref(READ,start,end)))
 add_diagram("vtb-logisch","VTB — voorlopig logisch overzicht",nodes,model["relaties"],"logisch-ontwerp.mmd")
 for oid,slug in [("OT-V","verzoek"),("OT-T","taak"),("OT-B","bericht")]:
-    rels=[r for r in model["relaties"] if oid in (r["bronobject"],r["doelobject"])]
+    rels=[r for r in model["relaties"] if oid in (r["bronobject"],r["doelobject"]) or (oid=="OT-T" and r["bronobject"]=="OT-TS")]
     selected={oid}|{r[k] for r in rels for k in ("bronobject","doelobject")}
     add_diagram("vtb-logisch-"+slug,"Logisch — "+names[oid],selected,rels,"logisch-"+slug+".mmd")
 save(READ,"\n".join(lines)+"\n")

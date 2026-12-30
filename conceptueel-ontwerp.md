@@ -68,11 +68,11 @@ stateDiagram-v2
 | BR-V-04 | Alle rechtstreeks uit het Verzoek ontstane Zaken worden gerelateerd; nul, één of meerdere zijn toegestaan. Indirecte vervolgzaken vallen buiten deze relatie. |
 | BR-V-05 | Verzoekverwerking staat los van de verdere levenscyclus van ontstane Zaken. |
 
-Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking.
+Idempotentie (AV-07/27): OpenFormulieren pusht het Verzoek naar VTB. Heraanbieding van dezelfde interactie mag geen tweede Verzoek creëren; een zelfstandige aanvraag met dezelfde inhoud wel. Het technische identiteit- en aflevercontract (inclusief retries en conflicten) blijft te toetsen. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld.
 
 ## Taak — conceptuele verdieping
 ### TaakType en uitvoeringswijze
-Geaccepteerd (AV-08): TaakType wordt primair bepaald door de inhoudelijke aard van de gevraagde handeling, niet door het uitvoeringsmechanisme. Uitvoeringswijze wordt afzonderlijk gemodelleerd. Bijvoorbeeld gegevens aanvullen versus formulier, leges voldoen versus betaalvoorziening. Of uitvoeringswijze een zelfstandig concept, kenmerk of relatie is, blijft open.
+Geaccepteerd (AV-08/28): TaakType betreft de inhoudelijke aard van de handeling. Uitvoeringswijze is een zelfstandig concept/object, onderscheiden van TaakType, bijvoorbeeld een formulier- of betaalwijze. De ontwerpvergelijking met MijnTaken ReSpec staat in de kennisbasis. Identiteit, referentie en concrete vormen worden logisch verder uitgewerkt.
 
 ## Geaccepteerde conceptuele beslissingen Taak
 ### AV-02 — Taakstatus
@@ -91,7 +91,7 @@ Uitgevoerd blijft taakstatus; afzonderlijk verwerkingsfeit wordt door het proces
 **Motivatie:** Reconstrueerbare choreografie zonder procesverantwoordelijkheid over te nemen.
 
 ### AV-11 — Uitvoeringsinhoud
-VTB bewaart oorspronkelijke uitvoeringsopgave; externe authentieke gegevens via referenties, onder meer OpenKlant en DRC. Betalingenregistratie blijft kandidaat.
+VTB bewaart oorspronkelijke uitvoeringsopgave; externe authentieke gegevens via referenties, onder meer OpenKlant en DRC. Betaalsysteemkeuze valt buiten de registratiearchitectuur (AV-34).
 
 **Motivatie:** Reconstructie zonder duplicatie.
 
@@ -111,7 +111,7 @@ VTB stelt termijnoverschrijding vast en maakt deze kenbaar; proces bepaalt gevol
 **Motivatie:** Feit onderscheiden van dienstverleningsbesluit.
 
 ### AV-15 — Identiteit
-Wezenlijk andere handeling of geadresseerde vereist intrekking en nieuwe Taak; voorwaarden en uitvoeringswijze kunnen wijzigen met behoud van historie.
+Wezenlijk andere handeling of geadresseerde vereist intrekking en nieuwe Taak; voorwaarden en uitvoeringswijze kunnen wijzigen met versiehistorie van de Taak; wijziging wordt effectief bij beschikbaarstelling van het betrokken Bericht (AV-29).
 
 **Motivatie:** Continuïteit en reconstructie.
 
@@ -130,7 +130,7 @@ Geregistreerd → Open zodra Bericht beschikbaar is; Geregistreerd kan ook naar 
 
 **Motivatie:** Generieke ontkoppelde registratie en expliciet onderscheid tussen registratie en openstelling.
 
-Technische invulling en precieze vergelijking met bestaande implementatie nog open. Bij iedere beslissing wordt een korte motivatie vastgelegd.
+Technische invulling en OpenVTB-implementatievergelijking blijven open. MijnTaken ReSpec 0.7.0 is gericht vergeleken in [kennisbasis](kennisbasis.md); het ontsluitingsmodel is geen automatisch intern VTB-model.
 
 ## Bericht — conceptuele verdieping
 ### AV-19 — Geadresseerde en ontvanger
@@ -157,11 +157,11 @@ VTB maakt inhoudelijk noodzakelijke communicatievoorwaarden kenbaar; de communic
 **Motivatie:** Kanaalonafhankelijkheid zonder verlies van inhoudelijke communicatie-eisen.
 **Status:** Geaccepteerd.
 
-### AV-23 — ‘Kanaaloverstijgende leesstatus’
-Voorlopige kandidaat: leesstatus per Bericht en Partij in VTB, onafhankelijk van presentatiekanaal. Geen bewijs van kennisneming of juridisch feit. Niet definitief in kernmodel; persoonsgebonden versus vertegenwoordigde partij, autorisatie en synchronisatie nog te onderzoeken.
+### AV-23 — Leesstatus (historisch voorstel; vervangen door AV-31)
+Geaccepteerde begrenzing: uitsluitend “Gelezen in Portaal”. Geen kanaaloverstijgende leesstatus, geen bewijs van juridische kennisneming. Betekenis per persoon/vertegenwoordigde partij, bronhouderschap en contract blijven te bepalen (AV-31).
 
 **Motivatie:** Consistente gebruikerservaring; meerwaarde afwegen tegen aanzienlijke complexiteit.
-**Status:** Voorlopig, nader te onderzoeken.
+**Status:** Begrenzing geaccepteerd op 30-12-2026; verdere logische uitwerking open.
 
 ### AV-24 — Levenscyclus Bericht
 Geregistreerd → Beschikbaar. Bericht blijft in beginsel beschikbaar; correctie vervangt het origineel niet. Informatiebeheer en toegangsbeperkingen staan los van functionele status.
@@ -176,7 +176,7 @@ Precies één inhoudelijke geadresseerde per Bericht; meerdere bevoegde ontvange
 **Status:** Geaccepteerd.
 
 ### AV-26 — Bulkmailing buiten scope
-Bulkmailing is een afzonderlijke capability, voorlopig buiten VTB. Positionering en samenhang blijven open; geen besluit over afzonderlijke registratie of component.
+Bulkmailing is een afzonderlijke capability buiten VTB; scopekeuze geaccepteerd (AV-26), bevestigd op 30-12-2026. Positionering en samenhang blijven open; geen besluit over afzonderlijke registratie of component.
 
 **Motivatie:** Collectieve communicatie en schaalvraagstukken compliceren het kernmodel onnodig.
 **Status:** Geaccepteerd.

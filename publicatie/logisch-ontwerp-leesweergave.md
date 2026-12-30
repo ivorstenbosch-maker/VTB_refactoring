@@ -1,8 +1,8 @@
 # VTB — logische ontwerpweergave
 
 Afgeleide, reproduceerbare leesweergave; geen tweede gezaghebbend ontwerp. Zie [logische ontwerpbron](../ontwerp/logisch-ontwerp.yaml).
-Status: Voorlopig ontwerp — activiteit 6 in uitvoering.
-Bronbestand SHA-256: e97833aea144c613248074cb56e2df62ce26ec140ee7b7897aa3b45ee83290fd.
+Status: Voorlopig ontwerp — activiteit 6; feedback 30-12-2026 verwerkt, detailuitwerking ter beoordeling.
+Bronbestand SHA-256: cd6130c1ebe658df8662364c29d64817c0656080bc4b229308634da4c6536c6b.
 Bekende kardinaliteiten worden expliciet getoond. Niet ingevulde waarden zijn open; geen automatische default of technische opslagkeuze.
 De bestaande conceptuele definities en normen blijven leidend. De modelrepresentaties, attributen en operaties zijn voorstellen ter beoordeling.
 
@@ -17,8 +17,8 @@ VTB
 Zelfstandig object (voorlopig)
 Concreet
 Verzoekstatus — VerzoekstatusWaarde; kardinaliteit 1; De functionele toestand van de initiatieverwerking. Voorlopig; projectie van bestaande levenscyclus.
-Representatie en datatypes van oorspronkelijke opgave, interactie-identificatie en verwerkingsfeit zijn nog niet gekozen.
-AV-03 · AV-04 · AV-06 · AV-07 · BR-V-01 · BR-V-02 · BR-V-03 · BR-V-04 · BR-V-05
+VTB is authentieke bron van de oorspronkelijke gestructureerde opgave (AV-27). OpenFormulieren pusht; dezelfde interactie wordt idempotent geregistreerd. Representatie, interactiesleutel, intrekkingsfeit en verwerkingsfeit nog te specificeren.
+AV-03 · AV-04 · AV-06 · AV-07 · BR-V-01 · BR-V-02 · BR-V-03 · BR-V-04 · BR-V-05 · AV-27
 Q-VTB-01 · Q-VTB-02 · Q-VTB-03 · Q-VTB-07 · Q-VTB-09 · Q-VTB-10
 ontwerp/logisch-ontwerp.yaml · OT-V
 
@@ -29,9 +29,9 @@ Feit
 VTB
 Zelfstandig object (voorlopig)
 Concreet
-Taakstatus — TaakstatusWaarde; kardinaliteit 1; De functionele toestand van de uitvoering van de gevraagde handeling. Voorlopig; projectie van bestaande levenscyclus.  ·  Verplicht karakter — Boolean; kardinaliteit open; Geeft aan of de gevraagde handeling verplicht of vrijwillig is. Voorstel voor logisch attribuut; minimum open.
-Concrete termijn, rechtsgevolgen, uitvoeringswijze, oorspronkelijke uitvoeringsopgave, historie, uitvoeringsfeit en verwerkingsfeit zijn inhoudelijk noodzakelijk waar toepasselijk; hun specificatie en eventuele zelfstandige objectgrenzen blijven open.
-AV-02 · AV-08 · AV-09 · AV-10 · AV-11 · AV-12 · AV-13 · AV-14 · AV-15 · AV-16 · AV-17 · AV-18
+Taakstatus — TaakstatusWaarde; kardinaliteit 1; De functionele toestand van de uitvoering van de gevraagde handeling. Voorlopig; projectie van bestaande levenscyclus.
+Taak kent versiehistorie met geldende voorwaarden, termijn en Uitvoeringswijze (AV-28/29). De voorgestelde Taaktoestand is de logische representatie; tijdsvelden, patroonvariant, overige attributen en broncontracten nog uitwerken.
+AV-02 · AV-08 · AV-09 · AV-10 · AV-11 · AV-12 · AV-13 · AV-14 · AV-15 · AV-16 · AV-17 · AV-18 · AV-28 · AV-29 · AV-33 · AV-34
 Q-VTB-03 · Q-VTB-04 · Q-VTB-05 · Q-VTB-06 · Q-VTB-07 · Q-VTB-09 · Q-VTB-10 · Q-VTB-11
 ontwerp/logisch-ontwerp.yaml · OT-T
 
@@ -43,8 +43,8 @@ VTB
 Zelfstandig object (voorlopig)
 Concreet
 Berichtstatus — BerichtstatusWaarde; kardinaliteit 1; De functionele toestand van de beschikbaarstelling van de mededeling. Voorlopig; projectie van bestaande levenscyclus.
-De gereconstrueerde betekenis van onderwerp, mededeling, communicatievoorwaarden en documentreferentie is bekend; afzonderlijke datatypes en vorm worden niet aangenomen.
-AV-01 · AV-19 · AV-20 · AV-21 · AV-22 · AV-24 · AV-25
+Onderwerp, mededeling, communicatievoorwaarden en documentreferenties specificeren; alleen Gelezen in Portaal (AV-31), bronhouderschap en semantiek nog open; geen juridisch kennisnemingsfeit.
+AV-01 · AV-19 · AV-20 · AV-21 · AV-22 · AV-24 · AV-25 · AV-31 · AV-33
 Q-VTB-01 · Q-VTB-06 · Q-VTB-07 · Q-VTB-09 · Q-VTB-10 · Q-VTB-11
 ontwerp/logisch-ontwerp.yaml · OT-B
 
@@ -69,7 +69,7 @@ VTB
 Zelfstandig typeobject (voorlopig)
 Concreet
 Nog geen attributen gespecificeerd.
-Type-identiteit, versies, type-eigenschappen en relatie met uitvoeringswijze zijn nog te bepalen.
+Type-identiteit, versies en type-eigenschappen te bepalen; Uitvoeringswijze is afzonderlijk concept (AV-28).
 AV-08
 Q-VTB-10
 ontwerp/logisch-ontwerp.yaml · OT-TT
@@ -86,6 +86,32 @@ Type-identiteit, versiebeheer en type-eigenschappen zijn nog te bepalen.
 AP-VTB-02 · AV-22 · conceptueel-ontwerp.md#bericht
 Q-VTB-10 · Q-VTB-11
 ontwerp/logisch-ontwerp.yaml · OT-BT
+
+### OT-UW — Uitvoeringswijze
+De wijze waarop de gevraagde handeling kan worden uitgevoerd, onafhankelijk van de inhoudelijke TaakType-classificatie.
+Uitvoeringswijze
+Voorlopige zelfstandige objectrepresentatie
+VTB voor de gekozen wijze, externe uitvoeringsbronnen via referentie
+Objectgrens en identiteit ter beoordeling
+Concreet
+Nog geen attributen gespecificeerd.
+Formulier-/betaalwijze en andere vormen toetsen aan ReSpec; externe verwijzingen, eigen levenscyclus, hergebruik en exacte attributen open.
+AV-08 · AV-28
+Q-VTB-04 · Q-VTB-10
+ontwerp/logisch-ontwerp.yaml · OT-UW
+
+### OT-TS — Taaktoestand
+Historisch herkenbare versie van veranderlijke voorwaarden en uitvoeringswijze van dezelfde Taak, met geldigheid vanaf het relevante beschikbare Bericht. Registratietijd en effectieve tijd onderscheiden.
+Taak (toestandsrepresentatie)
+Voorlopige logische toestand
+VTB
+Inherente toestand van Taak; geen zelfstandig domein-hoofdobject
+Concreet
+Verplicht karakter — Boolean; kardinaliteit open; Of de handeling in deze toestand verplicht of vrijwillig is. Voorstel; minimum open.
+Conceptueel vereist versiehistorie; StableID/StateID, formele en materiële tijd, temporele classificatie en precieze minimale gegevens uitwerken volgens IM20/21. Geen nieuw zelfstandig Taakobject per wijziging.
+AV-09 · AV-15 · AV-16 · AV-17 · AV-29
+Q-VTB-04 · Q-VTB-06 · Q-VTB-11
+ontwerp/logisch-ontwerp.yaml · OT-TS
 
 ## Relaties en externe referenties
 
@@ -293,6 +319,30 @@ AV-20
 Q-VTB-01
 ontwerp/logisch-ontwerp.yaml · REL-B-B
 
+### REL-T-TS — Taak — historische toestanden
+Versiehistorie van dezelfde Taak. Concrete kardinaliteit en patroonvariant ter beoordeling.
+Taak
+Taaktoestand
+Associatie
+Open
+Open
+Intern
+AV-15 · AV-29
+Q-VTB-04
+ontwerp/logisch-ontwerp.yaml · REL-T-TS
+
+### REL-TS-UW — Taaktoestand — geldende uitvoeringswijze
+De gekozen Uitvoeringswijze bij de geldende/historische voorwaarden; concrete vorm en kardinaliteit open.
+Taaktoestand
+Uitvoeringswijze
+Associatie
+Open
+Open
+Intern
+AV-28 · AV-29
+Q-VTB-04 · Q-VTB-10
+ontwerp/logisch-ontwerp.yaml · REL-TS-UW
+
 ### EXT-P — Externe referentie — Partij
 Het object wordt niet lokaal door VTB als authentiek object beheerd.
 OpenKlant (aangewezen; contract nog niet getoetst)
@@ -327,9 +377,9 @@ ontwerp/logisch-ontwerp.yaml · EXT-D
 Het zelfstandige Verzoek is kenbaar vóór eventuele Zaakvorming.
 Verzoek
 Een zelfstandige interactie, oorspronkelijke opgave, toepasselijke typering en beschikbare betrokkenheid of herkomst.
-De interactie valt binnen scope; een heraanbieding van dezelfde interactie is geen nieuw Verzoek.
+De interactie valt binnen scope; een heraanbieding van dezelfde interactie is geen nieuw Verzoek. OpenFormulieren en andere bevoegde initiatiebronnen bieden een herleidbare interactie aan; dezelfde interactie mag niet opnieuw worden geregistreerd.
 Leg het Verzoek en de oorspronkelijke opgave vast als Geregistreerd, of behoud de bestaande registratie bij een bewezen heraanbieding.
-BR-V-01 · BR-V-02 · AV-03 · AV-07
+BR-V-01 · BR-V-02 · AV-03 · AV-07 · AV-27
 Q-VTB-01 · Q-VTB-03 · Q-VTB-07 · Q-VTB-10
 ontwerp/logisch-ontwerp.yaml · OP-V-01
 
@@ -347,9 +397,9 @@ ontwerp/logisch-ontwerp.yaml · OP-V-02
 Een zelfstandige Taak is vastgelegd maar nog niet opengesteld.
 Taak
 Gevraagde handeling, geadresseerde, dienstverleningscontext, voorwaarden en toepasselijke typering.
-De handeling is zelfstandig uitvoerbaar, binnen scope en heeft een Zaak of Product als context.
+De handeling is zelfstandig uitvoerbaar, binnen scope en heeft een Zaak of Product als context. Controleer aanwezigheid van eventuele vereiste procesvoorwaarden, niet hun inhoudelijke juistheid.
 Registreer de oorspronkelijke uitvoeringsopgave en voorwaarden in toestand Geregistreerd.
-AV-09 · AV-11 · AV-12 · AV-18
+AV-09 · AV-11 · AV-12 · AV-18 · AV-33
 Q-VTB-03 · Q-VTB-04 · Q-VTB-06 · Q-VTB-07 · Q-VTB-10 · Q-VTB-11
 ontwerp/logisch-ontwerp.yaml · OP-T-01
 
@@ -368,8 +418,8 @@ De geldende voorwaarden en mededeling zijn onderling consistent.
 Taak
 Gewijzigde voorwaarden of uitvoeringswijze en bijbehorend wijzigingsbericht.
 De taakidentiteit blijft gelijk; de Taak is Open; de wijziging wordt effectief met beschikbaarstelling van het Bericht.
-Registreer de wijziging met behoud van historie en handhaaf toestand Open.
-AV-15 · AV-16 · AV-17 · AV-18
+Registreer de wijziging met behoud van historie en handhaaf toestand Open. Bewaar voorgaande toestand en registreer gewijzigde voorwaarden en Uitvoeringswijze als nieuwe toestand zodra het bijbehorende Bericht beschikbaar is.
+AV-15 · AV-16 · AV-17 · AV-18 · AV-29
 Q-VTB-04 · Q-VTB-06 · Q-VTB-11
 ontwerp/logisch-ontwerp.yaml · OP-T-03
 
@@ -427,9 +477,9 @@ ontwerp/logisch-ontwerp.yaml · OP-T-08
 Een zelfstandige mededeling is vastgelegd voorafgaand aan beschikbaarstelling.
 Bericht
 Mededeling, inhoudelijke geadresseerde, toepasselijke typering en eventuele document- of contextreferenties.
-De mededeling valt binnen scope en heeft precies één inhoudelijke geadresseerde.
+De mededeling valt binnen scope en heeft precies één inhoudelijke geadresseerde. Controleer aanwezigheid van eventuele vereiste procesvoorwaarden, niet hun inhoudelijke juistheid.
 Registreer de mededeling in toestand Geregistreerd.
-AV-01 · AV-19 · AV-24 · AV-25
+AV-01 · AV-19 · AV-24 · AV-25 · AV-33
 Q-VTB-01 · Q-VTB-07 · Q-VTB-10 · Q-VTB-11
 ontwerp/logisch-ontwerp.yaml · OP-B-01
 
@@ -480,8 +530,8 @@ ontwerp/logisch-ontwerp.yaml · BerichtstatusWaarde
 ### PROFIEL-VTB — Toepassing ontwerpstandaard
 Eerste toepassing, geen volledige profielvalidatie of vastgestelde patroontoepassing.
 0.11.0
-IM04: Authenticiteit is intern voor de VTB-interacties; externe objecten zijn alleen als referentie opgenomen. · IM05: Eén registratiegrens; de drie onderdelen blijven logisch onderscheiden. · IM06: De drie hoofdobjecten zijn voorlopige kandidaten. Definitieve aggregate-grenzen zijn nog niet bepaald. · IM63: Geen algemeen interactiesupertype, nieuw deelstatusobject, verzendstatus, eigen partij- of documentobject, of leesstatus toegevoegd. De noodzaak van verdere attributen en relaties volgt uit scenario's en concrete keuzes. · IM64: Logische operaties en relaties verwijzen naar bestaande normen en besluiten; er is geen tweede regelinventaris.
-RP01: De één-registergrens is bevestigd; concrete patroonvariant blijft te bepalen. · RP02: Onafhankelijke identiteit vereist een herleidbare identificatiekeuze; de vorm en toepasselijke variant zijn open. · RP03: De functionele levenscycli zijn bekend; vorm van geregistreerde toestand en historie nog afstemmen. · RP08: Externe referenties zijn noodzakelijk; broncontracten, identiteit en representatie nog toetsen. · RP15: Contextgebonden informatiebeheer is bevestigd; toepassing bij meerdere of ontbrekende contexten is open. · RP16: Betekenisvolle gebeurtenissen zijn bevestigd; eventcatalogus en patroonvariant nog niet vastgesteld. · RP17: De kandidaatoperaties concretiseren het gedrag; patroonparameters en technische afleiding volgen pas na afstemming.
+IM04: Authenticiteit is intern voor de VTB-interacties; externe objecten zijn alleen als referentie opgenomen. · IM05: Eén registratiegrens; de drie onderdelen blijven logisch onderscheiden. · IM06: De drie hoofdobjecten zijn voorlopige kandidaten. Definitieve aggregate-grenzen zijn nog niet bepaald. · IM63: Geen algemeen interactiesupertype, nieuw deelstatusobject, verzendstatus, eigen partij- of documentobject toegevoegd. Gelezen in Portaal beperkt tot AV-31; verdere representatie open. Taakversie en Uitvoeringswijze volgens AV-28/29. · IM64: Logische operaties en relaties verwijzen naar bestaande normen en besluiten; er is geen tweede regelinventaris. · IM20/IM21: AV-29 verlangt Taakhistorie. Taaktoestand is voorlopige logische representatie; temporele specificatie nog uit te werken. · IM22/IM23: Registratietijd onderscheiden van effectieve tijd bij beschikbaarstelling Bericht; logische specificatie nog open.
+RP01: De één-registergrens is bevestigd; concrete patroonvariant blijft te bepalen. · RP02: Onafhankelijke identiteit vereist een herleidbare identificatiekeuze; de vorm en toepasselijke variant zijn open. · RP03: Taakversionering vereist; patroonvariant, tijd en toestandshistorie nog uitwerken. · RP08: Externe referenties zijn noodzakelijk; broncontracten, identiteit en representatie nog toetsen. · RP15: AV-32 leidt informatiebeheer via meest recent relevante Zaak/Product, geïsoleerd Verzoek/Bericht eigen classificatie; concrete selectie-/overgangsregels open. · RP16: Betekenisvolle gebeurtenissen zijn bevestigd; eventcatalogus en patroonvariant nog niet vastgesteld. · RP17: De kandidaatoperaties concretiseren het gedrag; patroonparameters en technische afleiding volgen pas na afstemming.
 Terugmeldvoorziening, concrete standaardconformiteit en volledigheid van model en afwijkingstoets.
 Businessidentificatie, definitieve hoofdobjectgrenzen, temporaliteit, eigenaarschap, betrouwbaarheid, plusvelden, persoonsgegevens, archivering, zoek- en sorteerbaarheid en regelherkomst.
 Verplichting indien niet bepaald, uniciteit, identificatie, betrouwbaarheid, persoonsgegeven, temporele betekenis, zoekbaarheid, sorteerbaarheid, verdere beperkingen en type-referentie.
@@ -498,12 +548,14 @@ class OT_V["Verzoek"]
 OT_V : Verzoekstatus : VerzoekstatusWaarde [1]
 class OT_T["Taak"]
 OT_T : Taakstatus : TaakstatusWaarde [1]
-OT_T : Verplicht karakter : Boolean [open]
 class OT_B["Bericht"]
 OT_B : Berichtstatus : BerichtstatusWaarde [1]
 class OT_VT["VerzoekType"]
 class OT_TT["TaakType"]
 class OT_BT["BerichtType"]
+class OT_UW["Uitvoeringswijze"]
+class OT_TS["Taaktoestand"]
+OT_TS : Verplicht karakter : Boolean [open]
 class EXT_P["Partij"]
 <<extern>> EXT_P
 class EXT_Z["Zaak"]
@@ -529,6 +581,8 @@ OT_B --> EXT_D : bijbehorend document
 OT_B --> OT_V : informeert over Verzoek
 OT_B --> OT_T : informeert over Taak
 OT_B --> OT_B : corrigeert of vult aan
+OT_T --> OT_TS : historische toestanden
+OT_TS --> OT_UW : geldende uitvoeringswijze
 ```
 
 ## Logisch — Verzoek
@@ -562,10 +616,12 @@ classDiagram
 direction LR
 class OT_T["Taak"]
 OT_T : Taakstatus : TaakstatusWaarde [1]
-OT_T : Verplicht karakter : Boolean [open]
 class OT_B["Bericht"]
 OT_B : Berichtstatus : BerichtstatusWaarde [1]
 class OT_TT["TaakType"]
+class OT_UW["Uitvoeringswijze"]
+class OT_TS["Taaktoestand"]
+OT_TS : Verplicht karakter : Boolean [open]
 class EXT_P["Partij"]
 <<extern>> EXT_P
 class EXT_Z["Zaak"]
@@ -577,6 +633,8 @@ OT_T --> EXT_Z : Zaakcontext
 OT_T --> EXT_PR : Productcontext
 OT_T --> EXT_P : geadresseerde
 OT_B --> OT_T : informeert over Taak
+OT_T --> OT_TS : historische toestanden
+OT_TS --> OT_UW : geldende uitvoeringswijze
 ```
 
 ## Logisch — Bericht
@@ -588,7 +646,6 @@ class OT_V["Verzoek"]
 OT_V : Verzoekstatus : VerzoekstatusWaarde [1]
 class OT_T["Taak"]
 OT_T : Taakstatus : TaakstatusWaarde [1]
-OT_T : Verplicht karakter : Boolean [open]
 class OT_B["Bericht"]
 OT_B : Berichtstatus : BerichtstatusWaarde [1]
 class OT_BT["BerichtType"]

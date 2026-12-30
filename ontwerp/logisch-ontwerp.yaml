@@ -1,6 +1,6 @@
 {
-  "versie": "0.1.0",
-  "status": "Voorlopig ontwerp — activiteit 6 in uitvoering",
+  "versie": "0.2.0",
+  "status": "Voorlopig ontwerp — activiteit 6; feedback 30-12-2026 verwerkt, detailuitwerking ter beoordeling",
   "registratie": "VTB",
   "bronbasis": {
     "conceptueel": "../conceptueel-ontwerp.md",
@@ -13,128 +13,1021 @@
     "ontwerpstandaard_versie": "0.11.0"
   },
   "registerspecificatie": {
-    "hoofdconcepten": ["OT-V", "OT-T", "OT-B"],
+    "hoofdconcepten": [
+      "OT-V",
+      "OT-T",
+      "OT-B"
+    ],
     "authenticiteit": "Intern",
     "authentieke_bron": "VTB",
     "scopeverwijzing": "AP-VTB-01 t/m AP-VTB-08",
-    "afwijkingen": "Zie AV-01 t/m AV-26; geen nieuwe afwijking vastgesteld.",
+    "afwijkingen": "Zie AV-01 t/m AV-34; AV-23 vervangen door AV-31.",
     "terugmeldvoorziening": "Open; bepaal noodzakelijkheid bij concrete broncontracten.",
     "status": "Voorlopig"
   },
   "objecttypen": [
     {
-      "id": "OT-V", "naam": "Verzoek", "concept": "Verzoek", "classificatie": "Feit", "authenticiteit": "Intern", "authentieke_bron": "VTB", "hoofdobject": "Zelfstandig object (voorlopig)", "abstractie": "Concreet",
+      "id": "OT-V",
+      "naam": "Verzoek",
+      "concept": "Verzoek",
+      "classificatie": "Feit",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Zelfstandig object (voorlopig)",
+      "abstractie": "Concreet",
       "representatie": "Een zelfstandig herkenbare interactie met eigen verwerkingstoestand; de oorspronkelijke opgave en het verwerkingsresultaat blijven onderscheiden.",
       "attributen": [
-        {"id": "status", "naam": "Verzoekstatus", "betekenis": "De functionele toestand van de initiatieverwerking.", "datatype": "VerzoekstatusWaarde", "kardinaliteit": "1", "status": "Voorlopig; projectie van bestaande levenscyclus", "bronnen": ["AV-06"], "vragen": ["Q-VTB-02"]}
+        {
+          "id": "status",
+          "naam": "Verzoekstatus",
+          "betekenis": "De functionele toestand van de initiatieverwerking.",
+          "datatype": "VerzoekstatusWaarde",
+          "kardinaliteit": "1",
+          "status": "Voorlopig; projectie van bestaande levenscyclus",
+          "bronnen": [
+            "AV-06"
+          ],
+          "vragen": [
+            "Q-VTB-02"
+          ]
+        }
       ],
-      "inhoud_open": "Representatie en datatypes van oorspronkelijke opgave, interactie-identificatie en verwerkingsfeit zijn nog niet gekozen.",
-      "bronnen": ["AV-03", "AV-04", "AV-06", "AV-07", "BR-V-01", "BR-V-02", "BR-V-03", "BR-V-04", "BR-V-05"],
-      "vragen": ["Q-VTB-01", "Q-VTB-02", "Q-VTB-03", "Q-VTB-07", "Q-VTB-09", "Q-VTB-10"]
+      "inhoud_open": "VTB is authentieke bron van de oorspronkelijke gestructureerde opgave (AV-27). OpenFormulieren pusht; dezelfde interactie wordt idempotent geregistreerd. Representatie, interactiesleutel, intrekkingsfeit en verwerkingsfeit nog te specificeren.",
+      "bronnen": [
+        "AV-03",
+        "AV-04",
+        "AV-06",
+        "AV-07",
+        "BR-V-01",
+        "BR-V-02",
+        "BR-V-03",
+        "BR-V-04",
+        "BR-V-05",
+        "AV-27"
+      ],
+      "vragen": [
+        "Q-VTB-01",
+        "Q-VTB-02",
+        "Q-VTB-03",
+        "Q-VTB-07",
+        "Q-VTB-09",
+        "Q-VTB-10"
+      ]
     },
     {
-      "id": "OT-T", "naam": "Taak", "concept": "Taak", "classificatie": "Feit", "authenticiteit": "Intern", "authentieke_bron": "VTB", "hoofdobject": "Zelfstandig object (voorlopig)", "abstractie": "Concreet",
+      "id": "OT-T",
+      "naam": "Taak",
+      "concept": "Taak",
+      "classificatie": "Feit",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Zelfstandig object (voorlopig)",
+      "abstractie": "Concreet",
       "representatie": "Een zelfstandig opvolgbare gevraagde handeling met één betekenisvol uitvoeringsresultaat. Uitvoering, inhoudelijke beoordeling en procesverwerking zijn onderscheiden.",
       "attributen": [
-        {"id": "status", "naam": "Taakstatus", "betekenis": "De functionele toestand van de uitvoering van de gevraagde handeling.", "datatype": "TaakstatusWaarde", "kardinaliteit": "1", "status": "Voorlopig; projectie van bestaande levenscyclus", "bronnen": ["AV-02", "AV-18"], "vragen": []},
-        {"id": "verplicht", "naam": "Verplicht karakter", "betekenis": "Geeft aan of de gevraagde handeling verplicht of vrijwillig is.", "datatype": "Boolean", "kardinaliteit": null, "status": "Voorstel voor logisch attribuut; minimum open", "bronnen": ["AV-09"], "vragen": ["Q-VTB-04", "Q-VTB-11"]}
+        {
+          "id": "status",
+          "naam": "Taakstatus",
+          "betekenis": "De functionele toestand van de uitvoering van de gevraagde handeling.",
+          "datatype": "TaakstatusWaarde",
+          "kardinaliteit": "1",
+          "status": "Voorlopig; projectie van bestaande levenscyclus",
+          "bronnen": [
+            "AV-02",
+            "AV-18"
+          ],
+          "vragen": []
+        }
       ],
-      "inhoud_open": "Concrete termijn, rechtsgevolgen, uitvoeringswijze, oorspronkelijke uitvoeringsopgave, historie, uitvoeringsfeit en verwerkingsfeit zijn inhoudelijk noodzakelijk waar toepasselijk; hun specificatie en eventuele zelfstandige objectgrenzen blijven open.",
-      "bronnen": ["AV-02", "AV-08", "AV-09", "AV-10", "AV-11", "AV-12", "AV-13", "AV-14", "AV-15", "AV-16", "AV-17", "AV-18"],
-      "vragen": ["Q-VTB-03", "Q-VTB-04", "Q-VTB-05", "Q-VTB-06", "Q-VTB-07", "Q-VTB-09", "Q-VTB-10", "Q-VTB-11"]
+      "inhoud_open": "Taak kent versiehistorie met geldende voorwaarden, termijn en Uitvoeringswijze (AV-28/29). De voorgestelde Taaktoestand is de logische representatie; tijdsvelden, patroonvariant, overige attributen en broncontracten nog uitwerken.",
+      "bronnen": [
+        "AV-02",
+        "AV-08",
+        "AV-09",
+        "AV-10",
+        "AV-11",
+        "AV-12",
+        "AV-13",
+        "AV-14",
+        "AV-15",
+        "AV-16",
+        "AV-17",
+        "AV-18",
+        "AV-28",
+        "AV-29",
+        "AV-33",
+        "AV-34"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-04",
+        "Q-VTB-05",
+        "Q-VTB-06",
+        "Q-VTB-07",
+        "Q-VTB-09",
+        "Q-VTB-10",
+        "Q-VTB-11"
+      ]
     },
     {
-      "id": "OT-B", "naam": "Bericht", "concept": "Bericht", "classificatie": "Feit", "authenticiteit": "Intern", "authentieke_bron": "VTB", "hoofdobject": "Zelfstandig object (voorlopig)", "abstractie": "Concreet",
+      "id": "OT-B",
+      "naam": "Bericht",
+      "concept": "Bericht",
+      "classificatie": "Feit",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Zelfstandig object (voorlopig)",
+      "abstractie": "Concreet",
       "representatie": "Een zelfstandig vastgelegde mededeling met eigen beschikbaarstellingstoestand, uitsluitend voor één inhoudelijke geadresseerde.",
       "attributen": [
-        {"id": "status", "naam": "Berichtstatus", "betekenis": "De functionele toestand van de beschikbaarstelling van de mededeling.", "datatype": "BerichtstatusWaarde", "kardinaliteit": "1", "status": "Voorlopig; projectie van bestaande levenscyclus", "bronnen": ["AV-24"], "vragen": []}
+        {
+          "id": "status",
+          "naam": "Berichtstatus",
+          "betekenis": "De functionele toestand van de beschikbaarstelling van de mededeling.",
+          "datatype": "BerichtstatusWaarde",
+          "kardinaliteit": "1",
+          "status": "Voorlopig; projectie van bestaande levenscyclus",
+          "bronnen": [
+            "AV-24"
+          ],
+          "vragen": []
+        }
       ],
-      "inhoud_open": "De gereconstrueerde betekenis van onderwerp, mededeling, communicatievoorwaarden en documentreferentie is bekend; afzonderlijke datatypes en vorm worden niet aangenomen.",
-      "bronnen": ["AV-01", "AV-19", "AV-20", "AV-21", "AV-22", "AV-24", "AV-25"],
-      "vragen": ["Q-VTB-01", "Q-VTB-06", "Q-VTB-07", "Q-VTB-09", "Q-VTB-10", "Q-VTB-11"]
+      "inhoud_open": "Onderwerp, mededeling, communicatievoorwaarden en documentreferenties specificeren; alleen Gelezen in Portaal (AV-31), bronhouderschap en semantiek nog open; geen juridisch kennisnemingsfeit.",
+      "bronnen": [
+        "AV-01",
+        "AV-19",
+        "AV-20",
+        "AV-21",
+        "AV-22",
+        "AV-24",
+        "AV-25",
+        "AV-31",
+        "AV-33"
+      ],
+      "vragen": [
+        "Q-VTB-01",
+        "Q-VTB-06",
+        "Q-VTB-07",
+        "Q-VTB-09",
+        "Q-VTB-10",
+        "Q-VTB-11"
+      ]
     },
     {
-      "id": "OT-VT", "naam": "VerzoekType", "concept": "VerzoekType", "classificatie": "Type", "authenticiteit": "Intern", "authentieke_bron": "VTB", "hoofdobject": "Zelfstandig typeobject (voorlopig)", "abstractie": "Concreet",
-      "representatie": "De eigen typering van Verzoeken; de toepasselijke specificatie moet reconstrueerbaar blijven.", "attributen": [],
+      "id": "OT-VT",
+      "naam": "VerzoekType",
+      "concept": "VerzoekType",
+      "classificatie": "Type",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Zelfstandig typeobject (voorlopig)",
+      "abstractie": "Concreet",
+      "representatie": "De eigen typering van Verzoeken; de toepasselijke specificatie moet reconstrueerbaar blijven.",
+      "attributen": [],
       "inhoud_open": "Typeidentificatie, versieobject of versie-eigenschappen, specificatievorm en externe typeringsrelaties blijven open.",
-      "bronnen": ["AV-05"], "vragen": ["Q-VTB-01", "Q-VTB-10"]
+      "bronnen": [
+        "AV-05"
+      ],
+      "vragen": [
+        "Q-VTB-01",
+        "Q-VTB-10"
+      ]
     },
     {
-      "id": "OT-TT", "naam": "TaakType", "concept": "TaakType", "classificatie": "Type", "authenticiteit": "Intern", "authentieke_bron": "VTB", "hoofdobject": "Zelfstandig typeobject (voorlopig)", "abstractie": "Concreet",
-      "representatie": "De typering betreft de aard van de handeling, niet de gekozen uitvoeringswijze.", "attributen": [],
-      "inhoud_open": "Type-identiteit, versies, type-eigenschappen en relatie met uitvoeringswijze zijn nog te bepalen.",
-      "bronnen": ["AV-08"], "vragen": ["Q-VTB-10"]
+      "id": "OT-TT",
+      "naam": "TaakType",
+      "concept": "TaakType",
+      "classificatie": "Type",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Zelfstandig typeobject (voorlopig)",
+      "abstractie": "Concreet",
+      "representatie": "De typering betreft de aard van de handeling, niet de gekozen uitvoeringswijze.",
+      "attributen": [],
+      "inhoud_open": "Type-identiteit, versies en type-eigenschappen te bepalen; Uitvoeringswijze is afzonderlijk concept (AV-28).",
+      "bronnen": [
+        "AV-08"
+      ],
+      "vragen": [
+        "Q-VTB-10"
+      ]
     },
     {
-      "id": "OT-BT", "naam": "BerichtType", "concept": "BerichtType", "classificatie": "Type", "authenticiteit": "Intern", "authentieke_bron": "VTB", "hoofdobject": "Zelfstandig typeobject (voorlopig)", "abstractie": "Concreet",
-      "representatie": "De typering van aard en vast te leggen informatie van een Bericht; de logische objectrepresentatie is een voorstel.", "attributen": [],
+      "id": "OT-BT",
+      "naam": "BerichtType",
+      "concept": "BerichtType",
+      "classificatie": "Type",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Zelfstandig typeobject (voorlopig)",
+      "abstractie": "Concreet",
+      "representatie": "De typering van aard en vast te leggen informatie van een Bericht; de logische objectrepresentatie is een voorstel.",
+      "attributen": [],
       "inhoud_open": "Type-identiteit, versiebeheer en type-eigenschappen zijn nog te bepalen.",
-      "bronnen": ["AP-VTB-02", "AV-22", "conceptueel-ontwerp.md#bericht"], "vragen": ["Q-VTB-10", "Q-VTB-11"]
+      "bronnen": [
+        "AP-VTB-02",
+        "AV-22",
+        "conceptueel-ontwerp.md#bericht"
+      ],
+      "vragen": [
+        "Q-VTB-10",
+        "Q-VTB-11"
+      ]
+    },
+    {
+      "id": "OT-UW",
+      "naam": "Uitvoeringswijze",
+      "concept": "Uitvoeringswijze",
+      "classificatie": "Voorlopige zelfstandige objectrepresentatie",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB voor de gekozen wijze, externe uitvoeringsbronnen via referentie",
+      "hoofdobject": "Objectgrens en identiteit ter beoordeling",
+      "abstractie": "Concreet",
+      "representatie": "De wijze waarop de gevraagde handeling kan worden uitgevoerd, onafhankelijk van de inhoudelijke TaakType-classificatie.",
+      "attributen": [],
+      "inhoud_open": "Formulier-/betaalwijze en andere vormen toetsen aan ReSpec; externe verwijzingen, eigen levenscyclus, hergebruik en exacte attributen open.",
+      "bronnen": [
+        "AV-08",
+        "AV-28"
+      ],
+      "vragen": [
+        "Q-VTB-04",
+        "Q-VTB-10"
+      ]
+    },
+    {
+      "id": "OT-TS",
+      "naam": "Taaktoestand",
+      "concept": "Taak (toestandsrepresentatie)",
+      "classificatie": "Voorlopige logische toestand",
+      "authenticiteit": "Intern",
+      "authentieke_bron": "VTB",
+      "hoofdobject": "Inherente toestand van Taak; geen zelfstandig domein-hoofdobject",
+      "abstractie": "Concreet",
+      "representatie": "Historisch herkenbare versie van veranderlijke voorwaarden en uitvoeringswijze van dezelfde Taak, met geldigheid vanaf het relevante beschikbare Bericht. Registratietijd en effectieve tijd onderscheiden.",
+      "attributen": [
+        {
+          "id": "verplicht",
+          "naam": "Verplicht karakter",
+          "betekenis": "Of de handeling in deze toestand verplicht of vrijwillig is.",
+          "datatype": "Boolean",
+          "kardinaliteit": null,
+          "status": "Voorstel; minimum open",
+          "bronnen": [
+            "AV-09",
+            "AV-29"
+          ],
+          "vragen": [
+            "Q-VTB-04",
+            "Q-VTB-11"
+          ]
+        }
+      ],
+      "inhoud_open": "Conceptueel vereist versiehistorie; StableID/StateID, formele en materiële tijd, temporele classificatie en precieze minimale gegevens uitwerken volgens IM20/21. Geen nieuw zelfstandig Taakobject per wijziging.",
+      "bronnen": [
+        "AV-09",
+        "AV-15",
+        "AV-16",
+        "AV-17",
+        "AV-29"
+      ],
+      "vragen": [
+        "Q-VTB-04",
+        "Q-VTB-06",
+        "Q-VTB-11"
+      ]
     }
   ],
   "externe_referenties": [
-    {"id": "EXT-P", "naam": "Partij", "authentieke_bron": "OpenKlant (aangewezen; contract nog niet getoetst)", "bron": "../hergebruik.md#bevestigde-architecturale-hergebruikkeuzes", "vragen": ["Q-VTB-07"]},
-    {"id": "EXT-Z", "naam": "Zaak", "authentieke_bron": "Zaakregistratie", "bron": "../hergebruik.md#dienstverleningscontext", "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "EXT-PR", "naam": "Product", "authentieke_bron": "Productregistratie; individueel Product", "bron": "../hergebruik.md#dienstverleningscontext", "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "EXT-D", "naam": "Document", "authentieke_bron": "DRC", "bron": "../hergebruik.md#documenten", "vragen": ["Q-VTB-01"]}
+    {
+      "id": "EXT-P",
+      "naam": "Partij",
+      "authentieke_bron": "OpenKlant (aangewezen; contract nog niet getoetst)",
+      "bron": "../hergebruik.md#bevestigde-architecturale-hergebruikkeuzes",
+      "vragen": [
+        "Q-VTB-07"
+      ]
+    },
+    {
+      "id": "EXT-Z",
+      "naam": "Zaak",
+      "authentieke_bron": "Zaakregistratie",
+      "bron": "../hergebruik.md#dienstverleningscontext",
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "EXT-PR",
+      "naam": "Product",
+      "authentieke_bron": "Productregistratie; individueel Product",
+      "bron": "../hergebruik.md#dienstverleningscontext",
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "EXT-D",
+      "naam": "Document",
+      "authentieke_bron": "DRC",
+      "bron": "../hergebruik.md#documenten",
+      "vragen": [
+        "Q-VTB-01"
+      ]
+    }
   ],
   "datatypes": [
-    {"id": "VerzoekstatusWaarde", "naam": "VerzoekstatusWaarde", "soort": "Enumeratie", "waarden": ["Geregistreerd", "Verwerkt"], "status": "Voorlopige enumeratie; intrekking niet ingevuld", "bronnen": ["AV-06"], "vragen": ["Q-VTB-02"]},
-    {"id": "TaakstatusWaarde", "naam": "TaakstatusWaarde", "soort": "Enumeratie", "waarden": ["Geregistreerd", "Open", "Uitgevoerd", "Niet uitgevoerd", "Ingetrokken"], "status": "Waarden ontleend aan geaccepteerde levenscyclus; logische vorm voorlopig", "bronnen": ["AV-18"], "vragen": []},
-    {"id": "BerichtstatusWaarde", "naam": "BerichtstatusWaarde", "soort": "Enumeratie", "waarden": ["Geregistreerd", "Beschikbaar"], "status": "Waarden ontleend aan geaccepteerde levenscyclus; logische vorm voorlopig", "bronnen": ["AV-24"], "vragen": []}
+    {
+      "id": "VerzoekstatusWaarde",
+      "naam": "VerzoekstatusWaarde",
+      "soort": "Enumeratie",
+      "waarden": [
+        "Geregistreerd",
+        "Verwerkt"
+      ],
+      "status": "Voorlopige enumeratie; intrekking niet ingevuld",
+      "bronnen": [
+        "AV-06"
+      ],
+      "vragen": [
+        "Q-VTB-02"
+      ]
+    },
+    {
+      "id": "TaakstatusWaarde",
+      "naam": "TaakstatusWaarde",
+      "soort": "Enumeratie",
+      "waarden": [
+        "Geregistreerd",
+        "Open",
+        "Uitgevoerd",
+        "Niet uitgevoerd",
+        "Ingetrokken"
+      ],
+      "status": "Waarden ontleend aan geaccepteerde levenscyclus; logische vorm voorlopig",
+      "bronnen": [
+        "AV-18"
+      ],
+      "vragen": []
+    },
+    {
+      "id": "BerichtstatusWaarde",
+      "naam": "BerichtstatusWaarde",
+      "soort": "Enumeratie",
+      "waarden": [
+        "Geregistreerd",
+        "Beschikbaar"
+      ],
+      "status": "Waarden ontleend aan geaccepteerde levenscyclus; logische vorm voorlopig",
+      "bronnen": [
+        "AV-24"
+      ],
+      "vragen": []
+    }
   ],
   "relaties": [
-    {"id": "REL-V-VT", "naam": "typering", "bronobject": "OT-V", "doelobject": "OT-VT", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar de toepasselijke VerzoekType-specificatie; versie-identiteit is open.", "bronnen": ["AV-05"], "vragen": ["Q-VTB-10"]},
-    {"id": "REL-V-Z", "naam": "rechtstreeks ontstane Zaken", "bronobject": "OT-V", "doelobject": "EXT-Z", "soort": "Associatie", "kardinaliteit_doel": "0..*", "kardinaliteit_bron": null, "betekenis": "Verwijst naar de Zaken die rechtstreeks uit de verwerking van het Verzoek zijn ontstaan.", "bronnen": ["BR-V-03", "BR-V-04"], "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "REL-V-P1", "naam": "afnemer", "bronobject": "OT-V", "doelobject": "EXT-P", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar de partij voor wie de dienstverlening wordt gevraagd.", "bronnen": ["AV-03"], "vragen": ["Q-VTB-07"]},
-    {"id": "REL-V-P2", "naam": "indiener", "bronobject": "OT-V", "doelobject": "EXT-P", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar de partij die het Verzoek kenbaar maakt, voor zover van toepassing.", "bronnen": ["AV-03"], "vragen": ["Q-VTB-03", "Q-VTB-07"]},
-    {"id": "REL-V-D", "naam": "bijbehorend document", "bronobject": "OT-V", "doelobject": "EXT-D", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar een extern document dat bij de interactie betrokken is.", "bronnen": ["AP-VTB-06"], "vragen": ["Q-VTB-01"]},
-    {"id": "REL-T-TT", "naam": "typering", "bronobject": "OT-T", "doelobject": "OT-TT", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar de toepasselijke aard van de gevraagde handeling.", "bronnen": ["AV-08"], "vragen": ["Q-VTB-10"]},
-    {"id": "REL-T-Z", "naam": "Zaakcontext", "bronobject": "OT-T", "doelobject": "EXT-Z", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar een Zaak als dienstverleningscontext.", "bronnen": ["AP-VTB-06", "AP-VTB-08"], "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "REL-T-PR", "naam": "Productcontext", "bronobject": "OT-T", "doelobject": "EXT-PR", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar een individueel Product als dienstverleningscontext.", "bronnen": ["AP-VTB-06", "AP-VTB-08"], "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "REL-T-P", "naam": "geadresseerde", "bronobject": "OT-T", "doelobject": "EXT-P", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar de partij van wie de gevraagde handeling wordt verwacht.", "bronnen": ["AV-15"], "vragen": ["Q-VTB-07"]},
-    {"id": "REL-B-BT", "naam": "typering", "bronobject": "OT-B", "doelobject": "OT-BT", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar de aard en toepasselijke specificatie van het Bericht.", "bronnen": ["conceptueel-ontwerp.md#bericht"], "vragen": ["Q-VTB-10"]},
-    {"id": "REL-B-P", "naam": "geadresseerde", "bronobject": "OT-B", "doelobject": "EXT-P", "soort": "Associatie", "kardinaliteit_doel": "1", "kardinaliteit_bron": null, "betekenis": "Verwijst naar precies één inhoudelijke geadresseerde, niet naar de feitelijke ontvangers.", "bronnen": ["AV-19", "AV-25"], "vragen": ["Q-VTB-07"]},
-    {"id": "REL-B-Z", "naam": "Zaakcontext", "bronobject": "OT-B", "doelobject": "EXT-Z", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar een Zaak wanneer het Bericht die context heeft.", "bronnen": ["AP-VTB-06", "AP-VTB-08"], "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "REL-B-PR", "naam": "Productcontext", "bronobject": "OT-B", "doelobject": "EXT-PR", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar een Product wanneer het Bericht die context heeft.", "bronnen": ["AP-VTB-06", "AP-VTB-08"], "vragen": ["Q-VTB-03", "Q-VTB-09"]},
-    {"id": "REL-B-D", "naam": "bijbehorend document", "bronobject": "OT-B", "doelobject": "EXT-D", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst naar een aangeboden extern document.", "bronnen": ["AP-VTB-06", "AV-19"], "vragen": ["Q-VTB-01"]},
-    {"id": "REL-B-V", "naam": "informeert over Verzoek", "bronobject": "OT-B", "doelobject": "OT-V", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Geeft de betekenisvolle betrekking van een Bericht op een Verzoek weer.", "bronnen": ["conceptueel-ontwerp.md#kernweergave"], "vragen": ["Q-VTB-01", "Q-VTB-02"]},
-    {"id": "REL-B-T", "naam": "informeert over Taak", "bronobject": "OT-B", "doelobject": "OT-T", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Geeft de betrekking van een Bericht op een of meer Taken weer. De voorwaarden voor openstelling en wijziging blijven de bestaande normen.", "bronnen": ["AV-13", "AV-16", "AV-17", "AV-18", "AV-21"], "vragen": ["Q-VTB-06"]},
-    {"id": "REL-B-B", "naam": "corrigeert of vult aan", "bronobject": "OT-B", "doelobject": "OT-B", "soort": "Associatie", "kardinaliteit_doel": null, "kardinaliteit_bron": null, "betekenis": "Verwijst waar nodig naar het oorspronkelijke Bericht waarop de nieuwe mededeling betrekking heeft.", "bronnen": ["AV-20"], "vragen": ["Q-VTB-01"]}
+    {
+      "id": "REL-V-VT",
+      "naam": "typering",
+      "bronobject": "OT-V",
+      "doelobject": "OT-VT",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de toepasselijke VerzoekType-specificatie; versie-identiteit is open.",
+      "bronnen": [
+        "AV-05"
+      ],
+      "vragen": [
+        "Q-VTB-10"
+      ]
+    },
+    {
+      "id": "REL-V-Z",
+      "naam": "rechtstreeks ontstane Zaken",
+      "bronobject": "OT-V",
+      "doelobject": "EXT-Z",
+      "soort": "Associatie",
+      "kardinaliteit_doel": "0..*",
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de Zaken die rechtstreeks uit de verwerking van het Verzoek zijn ontstaan.",
+      "bronnen": [
+        "BR-V-03",
+        "BR-V-04"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "REL-V-P1",
+      "naam": "afnemer",
+      "bronobject": "OT-V",
+      "doelobject": "EXT-P",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de partij voor wie de dienstverlening wordt gevraagd.",
+      "bronnen": [
+        "AV-03"
+      ],
+      "vragen": [
+        "Q-VTB-07"
+      ]
+    },
+    {
+      "id": "REL-V-P2",
+      "naam": "indiener",
+      "bronobject": "OT-V",
+      "doelobject": "EXT-P",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de partij die het Verzoek kenbaar maakt, voor zover van toepassing.",
+      "bronnen": [
+        "AV-03"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-07"
+      ]
+    },
+    {
+      "id": "REL-V-D",
+      "naam": "bijbehorend document",
+      "bronobject": "OT-V",
+      "doelobject": "EXT-D",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar een extern document dat bij de interactie betrokken is.",
+      "bronnen": [
+        "AP-VTB-06"
+      ],
+      "vragen": [
+        "Q-VTB-01"
+      ]
+    },
+    {
+      "id": "REL-T-TT",
+      "naam": "typering",
+      "bronobject": "OT-T",
+      "doelobject": "OT-TT",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de toepasselijke aard van de gevraagde handeling.",
+      "bronnen": [
+        "AV-08"
+      ],
+      "vragen": [
+        "Q-VTB-10"
+      ]
+    },
+    {
+      "id": "REL-T-Z",
+      "naam": "Zaakcontext",
+      "bronobject": "OT-T",
+      "doelobject": "EXT-Z",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar een Zaak als dienstverleningscontext.",
+      "bronnen": [
+        "AP-VTB-06",
+        "AP-VTB-08"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "REL-T-PR",
+      "naam": "Productcontext",
+      "bronobject": "OT-T",
+      "doelobject": "EXT-PR",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar een individueel Product als dienstverleningscontext.",
+      "bronnen": [
+        "AP-VTB-06",
+        "AP-VTB-08"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "REL-T-P",
+      "naam": "geadresseerde",
+      "bronobject": "OT-T",
+      "doelobject": "EXT-P",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de partij van wie de gevraagde handeling wordt verwacht.",
+      "bronnen": [
+        "AV-15"
+      ],
+      "vragen": [
+        "Q-VTB-07"
+      ]
+    },
+    {
+      "id": "REL-B-BT",
+      "naam": "typering",
+      "bronobject": "OT-B",
+      "doelobject": "OT-BT",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar de aard en toepasselijke specificatie van het Bericht.",
+      "bronnen": [
+        "conceptueel-ontwerp.md#bericht"
+      ],
+      "vragen": [
+        "Q-VTB-10"
+      ]
+    },
+    {
+      "id": "REL-B-P",
+      "naam": "geadresseerde",
+      "bronobject": "OT-B",
+      "doelobject": "EXT-P",
+      "soort": "Associatie",
+      "kardinaliteit_doel": "1",
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar precies één inhoudelijke geadresseerde, niet naar de feitelijke ontvangers.",
+      "bronnen": [
+        "AV-19",
+        "AV-25"
+      ],
+      "vragen": [
+        "Q-VTB-07"
+      ]
+    },
+    {
+      "id": "REL-B-Z",
+      "naam": "Zaakcontext",
+      "bronobject": "OT-B",
+      "doelobject": "EXT-Z",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar een Zaak wanneer het Bericht die context heeft.",
+      "bronnen": [
+        "AP-VTB-06",
+        "AP-VTB-08"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "REL-B-PR",
+      "naam": "Productcontext",
+      "bronobject": "OT-B",
+      "doelobject": "EXT-PR",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar een Product wanneer het Bericht die context heeft.",
+      "bronnen": [
+        "AP-VTB-06",
+        "AP-VTB-08"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-09"
+      ]
+    },
+    {
+      "id": "REL-B-D",
+      "naam": "bijbehorend document",
+      "bronobject": "OT-B",
+      "doelobject": "EXT-D",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst naar een aangeboden extern document.",
+      "bronnen": [
+        "AP-VTB-06",
+        "AV-19"
+      ],
+      "vragen": [
+        "Q-VTB-01"
+      ]
+    },
+    {
+      "id": "REL-B-V",
+      "naam": "informeert over Verzoek",
+      "bronobject": "OT-B",
+      "doelobject": "OT-V",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Geeft de betekenisvolle betrekking van een Bericht op een Verzoek weer.",
+      "bronnen": [
+        "conceptueel-ontwerp.md#kernweergave"
+      ],
+      "vragen": [
+        "Q-VTB-01",
+        "Q-VTB-02"
+      ]
+    },
+    {
+      "id": "REL-B-T",
+      "naam": "informeert over Taak",
+      "bronobject": "OT-B",
+      "doelobject": "OT-T",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Geeft de betrekking van een Bericht op een of meer Taken weer. De voorwaarden voor openstelling en wijziging blijven de bestaande normen.",
+      "bronnen": [
+        "AV-13",
+        "AV-16",
+        "AV-17",
+        "AV-18",
+        "AV-21"
+      ],
+      "vragen": [
+        "Q-VTB-06"
+      ]
+    },
+    {
+      "id": "REL-B-B",
+      "naam": "corrigeert of vult aan",
+      "bronobject": "OT-B",
+      "doelobject": "OT-B",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Verwijst waar nodig naar het oorspronkelijke Bericht waarop de nieuwe mededeling betrekking heeft.",
+      "bronnen": [
+        "AV-20"
+      ],
+      "vragen": [
+        "Q-VTB-01"
+      ]
+    },
+    {
+      "id": "REL-T-TS",
+      "naam": "historische toestanden",
+      "bronobject": "OT-T",
+      "doelobject": "OT-TS",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Versiehistorie van dezelfde Taak. Concrete kardinaliteit en patroonvariant ter beoordeling.",
+      "bronnen": [
+        "AV-15",
+        "AV-29"
+      ],
+      "vragen": [
+        "Q-VTB-04"
+      ]
+    },
+    {
+      "id": "REL-TS-UW",
+      "naam": "geldende uitvoeringswijze",
+      "bronobject": "OT-TS",
+      "doelobject": "OT-UW",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "De gekozen Uitvoeringswijze bij de geldende/historische voorwaarden; concrete vorm en kardinaliteit open.",
+      "bronnen": [
+        "AV-28",
+        "AV-29"
+      ],
+      "vragen": [
+        "Q-VTB-04",
+        "Q-VTB-10"
+      ]
+    }
   ],
   "operaties": [
-    {"id": "OP-V-01", "naam": "Verzoek registreren", "objecttype": "OT-V", "invoer": "Een zelfstandige interactie, oorspronkelijke opgave, toepasselijke typering en beschikbare betrokkenheid of herkomst.", "voorwaarden": "De interactie valt binnen scope; een heraanbieding van dezelfde interactie is geen nieuw Verzoek.", "bewerking": "Leg het Verzoek en de oorspronkelijke opgave vast als Geregistreerd, of behoud de bestaande registratie bij een bewezen heraanbieding.", "resultaat": "Het zelfstandige Verzoek is kenbaar vóór eventuele Zaakvorming.", "bronnen": ["BR-V-01", "BR-V-02", "AV-03", "AV-07"], "vragen": ["Q-VTB-01", "Q-VTB-03", "Q-VTB-07", "Q-VTB-10"]},
-    {"id": "OP-V-02", "naam": "Verzoekverwerking registreren", "objecttype": "OT-V", "invoer": "Het Verzoek en de door het behandelend proces bepaalde uitkomst over direct ontstane Zaken.", "voorwaarden": "Het Verzoek is geregistreerd; verwerking van de initiatie is door het behandelend proces afgehandeld.", "bewerking": "Registreer het verwerkingsfeit en de direct ontstane Zaken (nul, één of meerdere); zet de functionele toestand op Verwerkt.", "resultaat": "De initiatieverwerking is reconstrueerbaar zonder de voortgang van Zaken over te nemen.", "bronnen": ["BR-V-03", "BR-V-04", "BR-V-05", "AV-06"], "vragen": ["Q-VTB-02", "Q-VTB-03"]},
-    {"id": "OP-T-01", "naam": "Taak registreren", "objecttype": "OT-T", "invoer": "Gevraagde handeling, geadresseerde, dienstverleningscontext, voorwaarden en toepasselijke typering.", "voorwaarden": "De handeling is zelfstandig uitvoerbaar, binnen scope en heeft een Zaak of Product als context.", "bewerking": "Registreer de oorspronkelijke uitvoeringsopgave en voorwaarden in toestand Geregistreerd.", "resultaat": "Een zelfstandige Taak is vastgelegd maar nog niet opengesteld.", "bronnen": ["AV-09", "AV-11", "AV-12", "AV-18"], "vragen": ["Q-VTB-03", "Q-VTB-04", "Q-VTB-06", "Q-VTB-07", "Q-VTB-10", "Q-VTB-11"]},
-    {"id": "OP-T-02", "naam": "Taak openstellen", "objecttype": "OT-T", "invoer": "Geregistreerde Taak en een bijbehorend beschikbaar Bericht.", "voorwaarden": "Een passend Bericht is beschikbaar of wordt tegelijk beschikbaar gesteld.", "bewerking": "Maak de Taak functioneel beschikbaar in toestand Open.", "resultaat": "De geadresseerde kan kennisnemen van de Taak, onafhankelijk van succesvolle verzending.", "bronnen": ["AV-13", "AV-18"], "vragen": ["Q-VTB-06"]},
-    {"id": "OP-T-03", "naam": "Taakvoorwaarden betekenisvol wijzigen", "objecttype": "OT-T", "invoer": "Gewijzigde voorwaarden of uitvoeringswijze en bijbehorend wijzigingsbericht.", "voorwaarden": "De taakidentiteit blijft gelijk; de Taak is Open; de wijziging wordt effectief met beschikbaarstelling van het Bericht.", "bewerking": "Registreer de wijziging met behoud van historie en handhaaf toestand Open.", "resultaat": "De geldende voorwaarden en mededeling zijn onderling consistent.", "bronnen": ["AV-15", "AV-16", "AV-17", "AV-18"], "vragen": ["Q-VTB-04", "Q-VTB-06", "Q-VTB-11"]},
-    {"id": "OP-T-04", "naam": "Termijnoverschrijding vaststellen", "objecttype": "OT-T", "invoer": "De toepasselijke termijn en relevante uitvoeringstoestand.", "voorwaarden": "De termijn wordt overschreden volgens de nog te preciseren temporele betekenis.", "bewerking": "Stel overschrijding vast en maak deze kenbaar; sluit de Taak niet automatisch.", "resultaat": "Het proces kan zelfstandig beslissen over het vervolg.", "bronnen": ["AV-14"], "vragen": ["Q-VTB-04", "Q-VTB-11"]},
-    {"id": "OP-T-05", "naam": "Taakuitvoering registreren", "objecttype": "OT-T", "invoer": "Een bevoegd gemeld of vastgesteld uitvoeringsfeit bij een Taak.", "voorwaarden": "De Taak is Open en de uitvoering is bevoegd gemeld.", "bewerking": "Leg de vastgestelde uitvoering vast en zet de toestand op Uitgevoerd.", "resultaat": "Uitvoering is kenbaar voor het proces, zonder te impliceren dat het resultaat is geaccepteerd.", "bronnen": ["AV-10", "AV-18"], "vragen": ["Q-VTB-05"]},
-    {"id": "OP-T-06", "naam": "Niet-uitvoering registreren", "objecttype": "OT-T", "invoer": "Het vastgestelde feit dat een gevraagde handeling niet wordt uitgevoerd.", "voorwaarden": "De Taak is Open; de bevoegdheid en aanleiding voor de vaststelling zijn nog te specificeren.", "bewerking": "Registreer Niet uitgevoerd; termijnoverschrijding op zichzelf mag deze overgang niet veroorzaken.", "resultaat": "De niet-uitvoering is als zelfstandige functionele toestand kenbaar.", "bronnen": ["AV-14", "AV-18"], "vragen": ["Q-VTB-05"]},
-    {"id": "OP-T-07", "naam": "Taak intrekken", "objecttype": "OT-T", "invoer": "De Taak en een besluit tot intrekking.", "voorwaarden": "De Taak is Geregistreerd of Open; de precieze mededelingsverplichting bij intrekking is nog te toetsen.", "bewerking": "Registreer de toestand Ingetrokken zonder de oorspronkelijke uitvoeringsopgave te wissen.", "resultaat": "De oorspronkelijke Taak blijft reconstrueerbaar; een wezenlijk andere handeling wordt afzonderlijk geregistreerd.", "bronnen": ["AV-15", "AV-18"], "vragen": ["Q-VTB-05", "Q-VTB-06"]},
-    {"id": "OP-T-08", "naam": "Procesverwerkingsfeit registreren", "objecttype": "OT-T", "invoer": "De door het proces teruggemelde verwerking van de uitgevoerde handeling.", "voorwaarden": "De terugmelding betreft daadwerkelijke procesverwerking, geen technische ontvangstbevestiging.", "bewerking": "Leg het verwerkingsfeit afzonderlijk vast; maak Verwerkt niet tot Taakstatus.", "resultaat": "Uitvoering en verwerking blijven onderscheiden en reconstrueerbaar.", "bronnen": ["AV-10", "AV-18"], "vragen": ["Q-VTB-05"]},
-    {"id": "OP-B-01", "naam": "Bericht registreren", "objecttype": "OT-B", "invoer": "Mededeling, inhoudelijke geadresseerde, toepasselijke typering en eventuele document- of contextreferenties.", "voorwaarden": "De mededeling valt binnen scope en heeft precies één inhoudelijke geadresseerde.", "bewerking": "Registreer de mededeling in toestand Geregistreerd.", "resultaat": "Een zelfstandige mededeling is vastgelegd voorafgaand aan beschikbaarstelling.", "bronnen": ["AV-01", "AV-19", "AV-24", "AV-25"], "vragen": ["Q-VTB-01", "Q-VTB-07", "Q-VTB-10", "Q-VTB-11"]},
-    {"id": "OP-B-02", "naam": "Bericht beschikbaar stellen", "objecttype": "OT-B", "invoer": "De geregistreerde mededeling.", "voorwaarden": "Het Bericht is Geregistreerd; voorwaarden voor feitelijke verzending worden niet als functionele voorwaarde aangenomen.", "bewerking": "Zet het Bericht op Beschikbaar; wijzig de oorspronkelijke mededeling daarna niet.", "resultaat": "De mededeling kan kanaalonafhankelijk worden ontsloten; beschikbaarstelling is geen bewijs van ontvangst.", "bronnen": ["AV-17", "AV-20", "AV-24"], "vragen": ["Q-VTB-06", "Q-VTB-11"]},
-    {"id": "OP-B-03", "naam": "Correctiebericht of aanvullend bericht registreren", "objecttype": "OT-B", "invoer": "Een nieuwe zelfstandige mededeling en waar nodig het eerdere Bericht.", "voorwaarden": "De eerdere mededeling is al beschikbaar en de nieuwe mededeling corrigeert of vult die aan.", "bewerking": "Registreer een nieuw Bericht en leg waar nodig de relatie naar het origineel vast; overschrijf het origineel niet.", "resultaat": "Beide mededelingen blijven reconstrueerbaar.", "bronnen": ["AV-20", "AV-24"], "vragen": ["Q-VTB-01"]}
+    {
+      "id": "OP-V-01",
+      "naam": "Verzoek registreren",
+      "objecttype": "OT-V",
+      "invoer": "Een zelfstandige interactie, oorspronkelijke opgave, toepasselijke typering en beschikbare betrokkenheid of herkomst.",
+      "voorwaarden": "De interactie valt binnen scope; een heraanbieding van dezelfde interactie is geen nieuw Verzoek. OpenFormulieren en andere bevoegde initiatiebronnen bieden een herleidbare interactie aan; dezelfde interactie mag niet opnieuw worden geregistreerd.",
+      "bewerking": "Leg het Verzoek en de oorspronkelijke opgave vast als Geregistreerd, of behoud de bestaande registratie bij een bewezen heraanbieding.",
+      "resultaat": "Het zelfstandige Verzoek is kenbaar vóór eventuele Zaakvorming.",
+      "bronnen": [
+        "BR-V-01",
+        "BR-V-02",
+        "AV-03",
+        "AV-07",
+        "AV-27"
+      ],
+      "vragen": [
+        "Q-VTB-01",
+        "Q-VTB-03",
+        "Q-VTB-07",
+        "Q-VTB-10"
+      ]
+    },
+    {
+      "id": "OP-V-02",
+      "naam": "Verzoekverwerking registreren",
+      "objecttype": "OT-V",
+      "invoer": "Het Verzoek en de door het behandelend proces bepaalde uitkomst over direct ontstane Zaken.",
+      "voorwaarden": "Het Verzoek is geregistreerd; verwerking van de initiatie is door het behandelend proces afgehandeld.",
+      "bewerking": "Registreer het verwerkingsfeit en de direct ontstane Zaken (nul, één of meerdere); zet de functionele toestand op Verwerkt.",
+      "resultaat": "De initiatieverwerking is reconstrueerbaar zonder de voortgang van Zaken over te nemen.",
+      "bronnen": [
+        "BR-V-03",
+        "BR-V-04",
+        "BR-V-05",
+        "AV-06"
+      ],
+      "vragen": [
+        "Q-VTB-02",
+        "Q-VTB-03"
+      ]
+    },
+    {
+      "id": "OP-T-01",
+      "naam": "Taak registreren",
+      "objecttype": "OT-T",
+      "invoer": "Gevraagde handeling, geadresseerde, dienstverleningscontext, voorwaarden en toepasselijke typering.",
+      "voorwaarden": "De handeling is zelfstandig uitvoerbaar, binnen scope en heeft een Zaak of Product als context. Controleer aanwezigheid van eventuele vereiste procesvoorwaarden, niet hun inhoudelijke juistheid.",
+      "bewerking": "Registreer de oorspronkelijke uitvoeringsopgave en voorwaarden in toestand Geregistreerd.",
+      "resultaat": "Een zelfstandige Taak is vastgelegd maar nog niet opengesteld.",
+      "bronnen": [
+        "AV-09",
+        "AV-11",
+        "AV-12",
+        "AV-18",
+        "AV-33"
+      ],
+      "vragen": [
+        "Q-VTB-03",
+        "Q-VTB-04",
+        "Q-VTB-06",
+        "Q-VTB-07",
+        "Q-VTB-10",
+        "Q-VTB-11"
+      ]
+    },
+    {
+      "id": "OP-T-02",
+      "naam": "Taak openstellen",
+      "objecttype": "OT-T",
+      "invoer": "Geregistreerde Taak en een bijbehorend beschikbaar Bericht.",
+      "voorwaarden": "Een passend Bericht is beschikbaar of wordt tegelijk beschikbaar gesteld.",
+      "bewerking": "Maak de Taak functioneel beschikbaar in toestand Open.",
+      "resultaat": "De geadresseerde kan kennisnemen van de Taak, onafhankelijk van succesvolle verzending.",
+      "bronnen": [
+        "AV-13",
+        "AV-18"
+      ],
+      "vragen": [
+        "Q-VTB-06"
+      ]
+    },
+    {
+      "id": "OP-T-03",
+      "naam": "Taakvoorwaarden betekenisvol wijzigen",
+      "objecttype": "OT-T",
+      "invoer": "Gewijzigde voorwaarden of uitvoeringswijze en bijbehorend wijzigingsbericht.",
+      "voorwaarden": "De taakidentiteit blijft gelijk; de Taak is Open; de wijziging wordt effectief met beschikbaarstelling van het Bericht.",
+      "bewerking": "Registreer de wijziging met behoud van historie en handhaaf toestand Open. Bewaar voorgaande toestand en registreer gewijzigde voorwaarden en Uitvoeringswijze als nieuwe toestand zodra het bijbehorende Bericht beschikbaar is.",
+      "resultaat": "De geldende voorwaarden en mededeling zijn onderling consistent.",
+      "bronnen": [
+        "AV-15",
+        "AV-16",
+        "AV-17",
+        "AV-18",
+        "AV-29"
+      ],
+      "vragen": [
+        "Q-VTB-04",
+        "Q-VTB-06",
+        "Q-VTB-11"
+      ]
+    },
+    {
+      "id": "OP-T-04",
+      "naam": "Termijnoverschrijding vaststellen",
+      "objecttype": "OT-T",
+      "invoer": "De toepasselijke termijn en relevante uitvoeringstoestand.",
+      "voorwaarden": "De termijn wordt overschreden volgens de nog te preciseren temporele betekenis.",
+      "bewerking": "Stel overschrijding vast en maak deze kenbaar; sluit de Taak niet automatisch.",
+      "resultaat": "Het proces kan zelfstandig beslissen over het vervolg.",
+      "bronnen": [
+        "AV-14"
+      ],
+      "vragen": [
+        "Q-VTB-04",
+        "Q-VTB-11"
+      ]
+    },
+    {
+      "id": "OP-T-05",
+      "naam": "Taakuitvoering registreren",
+      "objecttype": "OT-T",
+      "invoer": "Een bevoegd gemeld of vastgesteld uitvoeringsfeit bij een Taak.",
+      "voorwaarden": "De Taak is Open en de uitvoering is bevoegd gemeld.",
+      "bewerking": "Leg de vastgestelde uitvoering vast en zet de toestand op Uitgevoerd.",
+      "resultaat": "Uitvoering is kenbaar voor het proces, zonder te impliceren dat het resultaat is geaccepteerd.",
+      "bronnen": [
+        "AV-10",
+        "AV-18"
+      ],
+      "vragen": [
+        "Q-VTB-05"
+      ]
+    },
+    {
+      "id": "OP-T-06",
+      "naam": "Niet-uitvoering registreren",
+      "objecttype": "OT-T",
+      "invoer": "Het vastgestelde feit dat een gevraagde handeling niet wordt uitgevoerd.",
+      "voorwaarden": "De Taak is Open; de bevoegdheid en aanleiding voor de vaststelling zijn nog te specificeren.",
+      "bewerking": "Registreer Niet uitgevoerd; termijnoverschrijding op zichzelf mag deze overgang niet veroorzaken.",
+      "resultaat": "De niet-uitvoering is als zelfstandige functionele toestand kenbaar.",
+      "bronnen": [
+        "AV-14",
+        "AV-18"
+      ],
+      "vragen": [
+        "Q-VTB-05"
+      ]
+    },
+    {
+      "id": "OP-T-07",
+      "naam": "Taak intrekken",
+      "objecttype": "OT-T",
+      "invoer": "De Taak en een besluit tot intrekking.",
+      "voorwaarden": "De Taak is Geregistreerd of Open; de precieze mededelingsverplichting bij intrekking is nog te toetsen.",
+      "bewerking": "Registreer de toestand Ingetrokken zonder de oorspronkelijke uitvoeringsopgave te wissen.",
+      "resultaat": "De oorspronkelijke Taak blijft reconstrueerbaar; een wezenlijk andere handeling wordt afzonderlijk geregistreerd.",
+      "bronnen": [
+        "AV-15",
+        "AV-18"
+      ],
+      "vragen": [
+        "Q-VTB-05",
+        "Q-VTB-06"
+      ]
+    },
+    {
+      "id": "OP-T-08",
+      "naam": "Procesverwerkingsfeit registreren",
+      "objecttype": "OT-T",
+      "invoer": "De door het proces teruggemelde verwerking van de uitgevoerde handeling.",
+      "voorwaarden": "De terugmelding betreft daadwerkelijke procesverwerking, geen technische ontvangstbevestiging.",
+      "bewerking": "Leg het verwerkingsfeit afzonderlijk vast; maak Verwerkt niet tot Taakstatus.",
+      "resultaat": "Uitvoering en verwerking blijven onderscheiden en reconstrueerbaar.",
+      "bronnen": [
+        "AV-10",
+        "AV-18"
+      ],
+      "vragen": [
+        "Q-VTB-05"
+      ]
+    },
+    {
+      "id": "OP-B-01",
+      "naam": "Bericht registreren",
+      "objecttype": "OT-B",
+      "invoer": "Mededeling, inhoudelijke geadresseerde, toepasselijke typering en eventuele document- of contextreferenties.",
+      "voorwaarden": "De mededeling valt binnen scope en heeft precies één inhoudelijke geadresseerde. Controleer aanwezigheid van eventuele vereiste procesvoorwaarden, niet hun inhoudelijke juistheid.",
+      "bewerking": "Registreer de mededeling in toestand Geregistreerd.",
+      "resultaat": "Een zelfstandige mededeling is vastgelegd voorafgaand aan beschikbaarstelling.",
+      "bronnen": [
+        "AV-01",
+        "AV-19",
+        "AV-24",
+        "AV-25",
+        "AV-33"
+      ],
+      "vragen": [
+        "Q-VTB-01",
+        "Q-VTB-07",
+        "Q-VTB-10",
+        "Q-VTB-11"
+      ]
+    },
+    {
+      "id": "OP-B-02",
+      "naam": "Bericht beschikbaar stellen",
+      "objecttype": "OT-B",
+      "invoer": "De geregistreerde mededeling.",
+      "voorwaarden": "Het Bericht is Geregistreerd; voorwaarden voor feitelijke verzending worden niet als functionele voorwaarde aangenomen.",
+      "bewerking": "Zet het Bericht op Beschikbaar; wijzig de oorspronkelijke mededeling daarna niet.",
+      "resultaat": "De mededeling kan kanaalonafhankelijk worden ontsloten; beschikbaarstelling is geen bewijs van ontvangst.",
+      "bronnen": [
+        "AV-17",
+        "AV-20",
+        "AV-24"
+      ],
+      "vragen": [
+        "Q-VTB-06",
+        "Q-VTB-11"
+      ]
+    },
+    {
+      "id": "OP-B-03",
+      "naam": "Correctiebericht of aanvullend bericht registreren",
+      "objecttype": "OT-B",
+      "invoer": "Een nieuwe zelfstandige mededeling en waar nodig het eerdere Bericht.",
+      "voorwaarden": "De eerdere mededeling is al beschikbaar en de nieuwe mededeling corrigeert of vult die aan.",
+      "bewerking": "Registreer een nieuw Bericht en leg waar nodig de relatie naar het origineel vast; overschrijf het origineel niet.",
+      "resultaat": "Beide mededelingen blijven reconstrueerbaar.",
+      "bronnen": [
+        "AV-20",
+        "AV-24"
+      ],
+      "vragen": [
+        "Q-VTB-01"
+      ]
+    }
   ],
   "architectuurkwalificaties": {
     "beoordelingsstatus": "Eerste toepassing, geen volledige profielvalidatie of vastgestelde patroontoepassing.",
-    "bevestigde_grondslag": ["AD-VTB-01", "AP-VTB-01", "AP-VTB-02", "AP-VTB-03", "AP-VTB-04", "AP-VTB-05", "AP-VTB-06", "AP-VTB-07", "AP-VTB-08"],
+    "bevestigde_grondslag": [
+      "AD-VTB-01",
+      "AP-VTB-01",
+      "AP-VTB-02",
+      "AP-VTB-03",
+      "AP-VTB-04",
+      "AP-VTB-05",
+      "AP-VTB-06",
+      "AP-VTB-07",
+      "AP-VTB-08"
+    ],
     "normtoets": [
-      {"norm": "IM04", "bevinding": "Authenticiteit is intern voor de VTB-interacties; externe objecten zijn alleen als referentie opgenomen."},
-      {"norm": "IM05", "bevinding": "Eén registratiegrens; de drie onderdelen blijven logisch onderscheiden."},
-      {"norm": "IM06", "bevinding": "De drie hoofdobjecten zijn voorlopige kandidaten. Definitieve aggregate-grenzen zijn nog niet bepaald."},
-      {"norm": "IM63", "bevinding": "Geen algemeen interactiesupertype, nieuw deelstatusobject, verzendstatus, eigen partij- of documentobject, of leesstatus toegevoegd. De noodzaak van verdere attributen en relaties volgt uit scenario's en concrete keuzes."},
-      {"norm": "IM64", "bevinding": "Logische operaties en relaties verwijzen naar bestaande normen en besluiten; er is geen tweede regelinventaris."}
+      {
+        "norm": "IM04",
+        "bevinding": "Authenticiteit is intern voor de VTB-interacties; externe objecten zijn alleen als referentie opgenomen."
+      },
+      {
+        "norm": "IM05",
+        "bevinding": "Eén registratiegrens; de drie onderdelen blijven logisch onderscheiden."
+      },
+      {
+        "norm": "IM06",
+        "bevinding": "De drie hoofdobjecten zijn voorlopige kandidaten. Definitieve aggregate-grenzen zijn nog niet bepaald."
+      },
+      {
+        "norm": "IM63",
+        "bevinding": "Geen algemeen interactiesupertype, nieuw deelstatusobject, verzendstatus, eigen partij- of documentobject toegevoegd. Gelezen in Portaal beperkt tot AV-31; verdere representatie open. Taakversie en Uitvoeringswijze volgens AV-28/29."
+      },
+      {
+        "norm": "IM64",
+        "bevinding": "Logische operaties en relaties verwijzen naar bestaande normen en besluiten; er is geen tweede regelinventaris."
+      },
+      {
+        "norm": "IM20/IM21",
+        "bevinding": "AV-29 verlangt Taakhistorie. Taaktoestand is voorlopige logische representatie; temporele specificatie nog uit te werken."
+      },
+      {
+        "norm": "IM22/IM23",
+        "bevinding": "Registratietijd onderscheiden van effectieve tijd bij beschikbaarstelling Bericht; logische specificatie nog open."
+      }
     ],
     "patroonkandidaten": [
-      {"id": "RP01", "vraag": "De één-registergrens is bevestigd; concrete patroonvariant blijft te bepalen."},
-      {"id": "RP02", "vraag": "Onafhankelijke identiteit vereist een herleidbare identificatiekeuze; de vorm en toepasselijke variant zijn open."},
-      {"id": "RP03", "vraag": "De functionele levenscycli zijn bekend; vorm van geregistreerde toestand en historie nog afstemmen."},
-      {"id": "RP08", "vraag": "Externe referenties zijn noodzakelijk; broncontracten, identiteit en representatie nog toetsen."},
-      {"id": "RP15", "vraag": "Contextgebonden informatiebeheer is bevestigd; toepassing bij meerdere of ontbrekende contexten is open."},
-      {"id": "RP16", "vraag": "Betekenisvolle gebeurtenissen zijn bevestigd; eventcatalogus en patroonvariant nog niet vastgesteld."},
-      {"id": "RP17", "vraag": "De kandidaatoperaties concretiseren het gedrag; patroonparameters en technische afleiding volgen pas na afstemming."}
+      {
+        "id": "RP01",
+        "vraag": "De één-registergrens is bevestigd; concrete patroonvariant blijft te bepalen."
+      },
+      {
+        "id": "RP02",
+        "vraag": "Onafhankelijke identiteit vereist een herleidbare identificatiekeuze; de vorm en toepasselijke variant zijn open."
+      },
+      {
+        "id": "RP03",
+        "vraag": "Taakversionering vereist; patroonvariant, tijd en toestandshistorie nog uitwerken."
+      },
+      {
+        "id": "RP08",
+        "vraag": "Externe referenties zijn noodzakelijk; broncontracten, identiteit en representatie nog toetsen."
+      },
+      {
+        "id": "RP15",
+        "vraag": "AV-32 leidt informatiebeheer via meest recent relevante Zaak/Product, geïsoleerd Verzoek/Bericht eigen classificatie; concrete selectie-/overgangsregels open."
+      },
+      {
+        "id": "RP16",
+        "vraag": "Betekenisvolle gebeurtenissen zijn bevestigd; eventcatalogus en patroonvariant nog niet vastgesteld."
+      },
+      {
+        "id": "RP17",
+        "vraag": "De kandidaatoperaties concretiseren het gedrag; patroonparameters en technische afleiding volgen pas na afstemming."
+      }
     ],
     "open_profieleigenschappen": {
       "register": "Terugmeldvoorziening, concrete standaardconformiteit en volledigheid van model en afwijkingstoets.",

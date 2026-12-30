@@ -60,7 +60,7 @@ VTB is de tweede zelfstandige toepassing van de [generieke AGM-ontwerpservices e
 
 ## Eerstvolgende stap
 
-Beoordeel de [scenariobeproeving en beslisvragen](toetsing/scenariobeproeving.md) en de [eerste logische ontwerpbron](ontwerp/logisch-ontwerp.yaml). Activiteit 6 is gestart; geen eindacceptatie. ‘Kanaaloverstijgende leesstatus’ blijft voorlopig; bulkmailing valt buiten scope. Activiteiten 7–8 zijn nog niet uitgevoerd.
+De 18 feedbackpunten uit de registratieviewer van 30 december 2026 zijn beoordeeld; zie de [besluiten AV-27..34](afwijkingen-en-voorstellen.md#beoordeelde-vieweriteratie-30-12-2026), [scenariobeproeving](toetsing/scenariobeproeving.md) en [logisch ontwerp 0.2.0](ontwerp/logisch-ontwerp.yaml). Beoordeel de voorlopige logische representatie van Taaktoestand en Uitvoeringswijze, de resterende broncontracten en selectie-/historisatieregels. Leesstatus is begrensd tot Gelezen in Portaal; bulkmailing blijft buiten scope. Geen eindacceptatie van activiteit 6; activiteiten 7–8 niet uitgevoerd.
 
 ## VTB-viewer
 

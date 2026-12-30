@@ -4,12 +4,14 @@ class OT_V["Verzoek"]
 OT_V : Verzoekstatus : VerzoekstatusWaarde [1]
 class OT_T["Taak"]
 OT_T : Taakstatus : TaakstatusWaarde [1]
-OT_T : Verplicht karakter : Boolean [open]
 class OT_B["Bericht"]
 OT_B : Berichtstatus : BerichtstatusWaarde [1]
 class OT_VT["VerzoekType"]
 class OT_TT["TaakType"]
 class OT_BT["BerichtType"]
+class OT_UW["Uitvoeringswijze"]
+class OT_TS["Taaktoestand"]
+OT_TS : Verplicht karakter : Boolean [open]
 class EXT_P["Partij"]
 <<extern>> EXT_P
 class EXT_Z["Zaak"]
@@ -35,3 +37,5 @@ OT_B --> EXT_D : bijbehorend document
 OT_B --> OT_V : informeert over Verzoek
 OT_B --> OT_T : informeert over Taak
 OT_B --> OT_B : corrigeert of vult aan
+OT_T --> OT_TS : historische toestanden
+OT_TS --> OT_UW : geldende uitvoeringswijze

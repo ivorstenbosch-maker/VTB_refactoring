@@ -2,10 +2,12 @@ classDiagram
 direction LR
 class OT_T["Taak"]
 OT_T : Taakstatus : TaakstatusWaarde [1]
-OT_T : Verplicht karakter : Boolean [open]
 class OT_B["Bericht"]
 OT_B : Berichtstatus : BerichtstatusWaarde [1]
 class OT_TT["TaakType"]
+class OT_UW["Uitvoeringswijze"]
+class OT_TS["Taaktoestand"]
+OT_TS : Verplicht karakter : Boolean [open]
 class EXT_P["Partij"]
 <<extern>> EXT_P
 class EXT_Z["Zaak"]
@@ -17,3 +19,5 @@ OT_T --> EXT_Z : Zaakcontext
 OT_T --> EXT_PR : Productcontext
 OT_T --> EXT_P : geadresseerde
 OT_B --> OT_T : informeert over Taak
+OT_T --> OT_TS : historische toestanden
+OT_TS --> OT_UW : geldende uitvoeringswijze

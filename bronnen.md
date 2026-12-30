@@ -1,12 +1,12 @@
 # Bronnenregister — Proof of concept VTB
 
-**Status:** voorlopige registratie van door de gebruiker aangedragen bronnen; geen inhoudelijke acceptatie of volledige bronreview. **Bijgewerkt:** 22 december 2026.
+**Status:** voorlopige registratie van door de gebruiker aangedragen bronnen; geen inhoudelijke acceptatie of volledige bronreview. **Bijgewerkt:** 30 december 2026 (gerichte B03-actualiteitsvergelijking).
 
 | ID | Bron | Versie/datum of peildatum | Rol en status in de proef |
 | --- | --- | --- | --- |
 | B01 | Enterprise Architectuur Common Ground & Platform Dienstverlening (door gebruiker aangeleverde `Enterprisearchitectuur-GPT.md`) | v2.0, oktober 2026, definitief volgens de bron | Richtinggevend architectuurkader; integraal bronbestand in gesprek aangeleverd; niet gekopieerd. |
 | B02 | [Open VTB — Maykin Media](https://github.com/maykinmedia/open-vtb) | Repository noemt release 0.2.0 d.d. 6 oktober 2026; onderzochte commit `2aca532aaae817e60391a7c8129c63bc05e4c1c1` | Bestaande implementatie en API-specificaties; **bron van feitelijk ontwerp**, geen bewijs voor gewenste semantiek of acceptatie. |
-| B03 | [VNG MijnTaken ReSpec](https://vng-realisatie.github.io/MijnTaken-Respec/) | Informatiemodel 0.7.0 d.d. 8 december 2026; onderzochte Git-blob `10c53f52ce0548eb7d13b0dbe428d3940fed923f` | Model voor MijnTaken-ontsluiting; reikwijdte en status onderscheiden van VTB-registratiemodel. |
+| B03 | [VNG MijnTaken ReSpec](https://vng-realisatie.github.io/MijnTaken-Respec/) | Informatiemodel 0.7.0 d.d. 8 december 2026; onderzochte Git-blob `10c53f52ce0548eb7d13b0dbe428d3940fed923f`; op 30-12-2026 opnieuw gelezen via [commit d2235e85](https://github.com/VNG-Realisatie/MijnTaken-Respec/blob/d2235e852a8286af0ef681745abb5c1bda3ec09c/SIM-MijnTaken.respec.html) | Model voor MijnTaken-ontsluiting; reikwijdte en status onderscheiden van VTB-registratiemodel. |
 | B04 | [VNG MijnBerichten ReSpec](https://vng-realisatie.github.io/MijnBerichten-Respec/) | Onderzochte Git-blob `4c9a9ec6c54d3ffca0ef77fe03b5c9e350645b20`; versie niet vastgesteld | Door gebruiker aangewezen bron voor MijnBerichten; inhoud via onderliggende Git-bron beoordeeld; versie en publicatiestatus nog controleren. |
 | B05 | Eindrapport OWC ‘Beproeving Klanten, Taken en Berichten standaarden’ (aangeleverde PDF) | v1.0, 21 juli 2026, definitief; onderzochte OpenVTB-peildatum begin april 2026 | Kritisch extern onderzoeksrapport met twee eigen toetsingskaders, codebeoordeling en fieldlab; bevindingen onderscheiden van gevalideerde behoeften. Rapport vermeldt uitdrukkelijk dat het geen OWC-standaard en geen juridisch advies is. |
 | B06 | ‘11. Toegepaste patronen’ (aangeleverde tekstbijlage) | Datum/versie niet vastgesteld | Platformpatronen voor notificaties, verzoeken, taken, berichten en hun serviceverdeling; herkomst hoofdstuk platformarchitectuur; exacte documentversie nog controleren. |
