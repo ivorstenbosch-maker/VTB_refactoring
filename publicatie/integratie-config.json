@@ -1,0 +1,44 @@
+{
+  "contract": "agm.integratie/1.0",
+  "repositories": {
+    "vtb": {
+      "repo": "ivorstenbosch-maker/VTB_refactoring",
+      "sha": "f8a81a156e7407025ba63b487d8955db17571b21"
+    }
+  },
+  "files": [
+    {
+      "repository": "vtb",
+      "path": "publicatie/integratie-projectie.json",
+      "blob": "84fe603da16415337753b8a73b2b4ed4d641db89"
+    }
+  ],
+  "models": [
+    {
+      "id": "vtb",
+      "name": "Verzoeken, Taken en Berichten",
+      "adapter": "agm-projectie",
+      "repository": "vtb",
+      "project": "vtb",
+      "projectie": "publicatie/integratie-projectie.json",
+      "viewer": {
+        "label": "Actuele registratieviewer",
+        "url": "index.html#home"
+      }
+    }
+  ],
+  "links": [],
+  "publicatie": {
+    "titel": "VTB / Platform Dienstverlening",
+    "scope": "Actueel conceptueel ontwerp van Verzoeken, Taken en Berichten en de gekoppelde registratieverantwoordelijkheden. Geen vastgestelde koppelingen met andere domeinmodellen.",
+    "registratieviewer": {
+      "label": "Actuele registratieviewer",
+      "url": "index.html"
+    },
+    "methodeviewer": {
+      "label": "AGM-methodeviewer",
+      "url": "https://ivorstenbosch-maker.github.io/Modelviewer-Sociaal-Domein/methodeviewer.html"
+    },
+    "configurl": "https://github.com/ivorstenbosch-maker/VTB_refactoring/tree/main/publicatie"
+  }
+}

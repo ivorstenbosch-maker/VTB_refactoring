@@ -7,7 +7,7 @@ VTB wordt ontsloten door dezelfde generieke AGM 2.0-services als Sociaal Domein;
 - **Home / Raadplegen:** methode, scope, registratiearchitectuur en herleidbare beschikbare resultaten van activiteiten 1–5. De actuele ontwerpscope is externe dienstverlening. De drie kernconcepten Verzoek, Taak en Bericht vormen één VTB-registratie met drie logisch onderscheiden onderdelen; geen drie zelfstandig ontworpen registraties.
 - **Gekoppelde registraties:** OpenKlant (partijen, vertegenwoordiging, contactmomenten), Zaak en individueel Product als dienstverleningscontext, DRC (Documentenregistratiecomponent). Toon bestaande bronverantwoordelijkheden en open hergebruiksvragen volgens [registratiearchitectuur](../registratiearchitectuur.md) en [hergebruik](../hergebruik.md); geen fictieve live GET of vastgestelde technische koppelingen.
 - **Itereren:** generieke feedbackmodus met JSON-export; broncontext en projectidentiteit VTB, methode, scope, bronversie en recordidentiteit blijven herleidbaar. Niet automatisch verwerken in bronbestanden.
-- **Integreren:** aansluiting op expliciet geselecteerde andere ontwerpbronnen indien een concrete architectuursamenhang is vastgelegd. Geen veronderstelde koppeling met Sociaal Domein vanwege alleen een gedeelde dienstverleningscontext.
+- **Integreren:** de [integrale viewer](../integraal.html) toont de expliciete samenhang binnen VTB; aansluiting op andere ontwerpbronnen is mogelijk zodra concrete, expliciete koppelingen zijn vastgelegd. Geen veronderstelde koppeling met Sociaal Domein vanwege alleen een gedeelde dienstverleningscontext.
 
 ## Status en vervolgstap
 
@@ -34,3 +34,23 @@ python3 ../AGM2.0/activiteiten/Subtooling/modelviewer/genereer-compact.py --conf
 ```
 
 Actualiseer bij inhoudelijke iteratie eerst de Markdown-bronnen en controleer de bronselecties. Commit die bronnen en leesindex, wijs de configuratie naar de nieuwe broncommit, gebruik `--lock`, genereer en publiceer daarna opnieuw. De viewer neemt geen privébronbestanden op. Activiteiten 6–8 blijven nog uit te voeren; dit is geen formele 0.45-migratie of volledige bronvalidatie.
+
+## Integreren
+
+- [Integrale viewer](https://ivorstenbosch-maker.github.io/VTB_refactoring/integraal.html): 102 bronrecords en vier expliciete registratierelaties vanuit dezelfde bronselectie als de registratieviewer.
+- [integratie-projectie.json](integratie-projectie.json): afgeleide leesprojectie van de gepinde ontwerpbronnen; geen gezaghebbend ontwerpbestand.
+- [integratie-config.json](integratie-config.json): selecteert de gepinde projectie, modelnamespace en scope. Geen koppeling met andere domeinmodellen geconfigureerd.
+- De [generieke integratieservice](https://github.com/ivorstenbosch-maker/AGM2.0/tree/main/activiteiten/Subtooling/integratie) bezit de implementatie.
+
+Met de naastgelegen AGM-checkout:
+
+```sh
+python3 ../AGM2.0/activiteiten/Subtooling/integratie/projectie.py --config publicatie/modelviewer.json --output publicatie/integratie-projectie.json
+```
+
+Commit de projectie, actualiseer de commit en blob in de integratieconfiguratie, en genereer:
+
+```sh
+node ../AGM2.0/activiteiten/Subtooling/integratie/genereer.mjs --config publicatie/integratie-config.json --output . --repo vtb=.
+node ../AGM2.0/activiteiten/Subtooling/integratie/genereer.mjs --config publicatie/integratie-config.json --output . --repo vtb=. --check
+```
