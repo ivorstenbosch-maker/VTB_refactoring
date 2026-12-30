@@ -1,0 +1,111 @@
+{
+  "start": {
+    "pagina": "begrippen",
+    "diagram": "",
+    "specificatie": ""
+  },
+  "modellen": [
+    {
+      "id": "vtb",
+      "naam": "VTB",
+      "actief": true
+    }
+  ],
+  "methodeviewerUrl": "https://ivorstenbosch-maker.github.io/Modelviewer-Sociaal-Domein/methodeviewer.html",
+  "navigatie": {
+    "groepen": [
+      [
+        "Onderbouwing",
+        [
+          "bronkennis",
+          "begrippen",
+          "behoeften",
+          "regels",
+          "hergebruik"
+        ]
+      ],
+      [
+        "Ontwerp",
+        [
+          "registraties",
+          "samenhang",
+          "besluiten",
+          "modellen",
+          "open-vragen"
+        ]
+      ],
+      [
+        "Nog uit te werken",
+        [
+          "api",
+          "objecttypen",
+          "specificaties"
+        ]
+      ]
+    ],
+    "onderaan": [
+      "overige-output"
+    ],
+    "labels": {
+      "behoeften": "Behoeften",
+      "bronkennis": "Bronnen en kennisbasis",
+      "hergebruik": "Hergebruik",
+      "besluiten": "Besluiten en voorstellen",
+      "registraties": "Situering",
+      "open-vragen": "Open ontwerpvragen"
+    }
+  },
+  "paginaActiviteiten": {
+    "bronkennis": [
+      1
+    ],
+    "behoeften": [
+      2
+    ],
+    "hergebruik": [
+      3
+    ],
+    "open-vragen": [
+      5
+    ],
+    "modellen": [
+      5
+    ],
+    "besluiten": [
+      4,
+      5
+    ],
+    "samenhang": [
+      5
+    ]
+  },
+  "beschrijvingen": {
+    "bronkennis": "Bronregistratie, bronbeoordeling en vergelijking met bestaande modellen. Dit is geen acceptatie van bestaande implementatie.",
+    "behoeften": "De zes geaccepteerde behoeften uit de consolidatie van activiteit 2. De bron onderscheidt nog geen afzonderlijke registratie- en handelingsbehoeften; de viewer dwingt die splitsing niet af.",
+    "hergebruik": "Aangewezen hergebruik en open geschiktheidsonderzoeken; geen technische koppelingen.",
+    "open-vragen": "Nog te onderzoeken en te beproeven ontwerpvragen, met originele bronverwijzing.",
+    "besluiten": "Geaccepteerde VTB-besluiten, architectuurprincipes en voorstellen voor MijnServices. Voorlopige voorstellen blijven afzonderlijk herkenbaar.",
+    "samenhang": "Het actuele conceptuele ontwerp. De kernweergave en levenscycli komen uit de bestaande bron; de formele kardinaliteiten en het logische ontwerp zijn nog niet uitgewerkt."
+  },
+  "diagramlayout": {
+    "vtb-kernmodel": {
+      "richting": "TB",
+      "rijen": [
+        [
+          "Verzoek",
+          "Taak",
+          "Bericht"
+        ],
+        [
+          "Zaak",
+          "Product",
+          "Partij",
+          "Document"
+        ]
+      ]
+    }
+  },
+  "teksten": {
+    "outputStatus": "Nog niet uitgewerkt — activiteiten 6–8"
+  }
+}

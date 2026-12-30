@@ -60,3 +60,7 @@ VTB is de tweede zelfstandige toepassing van de [generieke AGM-ontwerpservices e
 ## Eerstvolgende stap
 
 Beproef de samenhang met scenario’s voor aanvragen, procesinitiatie, termijnoverschrijding, vertegenwoordiging, formele mededelingen en correcties. ‘Kanaaloverstijgende leesstatus’ blijft voorlopig; bulkmailing valt buiten scope. Activiteiten 6–8 zijn nog niet uitgevoerd.
+
+## VTB-viewer
+
+[Open de VTB-registratieviewer (GitHub Pages)](https://ivorstenbosch-maker.github.io/VTB_refactoring/). De [zelfstandige HTML](index.html) kan ook lokaal worden geopend. De publieke viewer is afgeleid uit de aanwezige ontwerpbronnen; zie [configuratie en regeneratie](publicatie/README.md).

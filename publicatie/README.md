@@ -11,8 +11,26 @@ VTB wordt ontsloten door dezelfde generieke AGM 2.0-services als Sociaal Domein;
 
 ## Status en vervolgstap
 
-De bronbestanden bevatten de geaccepteerde kern van het conceptueel ontwerp, voorlopige uitwerkingen en open vragen. Activiteiten 6–8 zijn nog niet uitgevoerd. De compacte 0.45-viewergenerator vraagt vandaag nog structurele bronrollen die VTB niet allemaal levert. Maak de generieke service geschikt voor gedeeltelijke ontwerpen en structureer de al beschikbare kennis volgens het AGM-outputcontract, met behoud van bron-ID's, herkomst en status. Leg geen lege of verzonnen logische ontwerpresultaten vast om te kunnen genereren.
+De bronbestanden bevatten de geaccepteerde kern van het conceptueel ontwerp, voorlopige uitwerkingen en open vragen. Activiteiten 6–8 zijn nog niet uitgevoerd. De compacte 0.45-viewergenerator vraagt vandaag nog structurele bronrollen die VTB niet allemaal levert. De generieke service ondersteunt gedeeltelijke ontwerpen nu via de expliciete Markdown-leesindex. De leesindex structureert de raadpleegbare passages, maar migreert de ontwerpkennis niet naar een tweede gezaghebbende bron. Leg geen lege of verzonnen logische ontwerpresultaten vast om te kunnen genereren.
 
-De VTB-publicatieconfiguratie, bronvergrendeling en afgeleide HTML worden bij realisatie hier beheerd. Een afzonderlijke openbare publicatiebestemming kan uitsluitend afgeleide uitvoer bevatten; deze repository blijft gezaghebbend. De actieve VTB-viewer is nog niet gegenereerd.
+De VTB-publicatieconfiguratie en bronvergrendeling worden hier beheerd; de afgeleide zelfstandige HTML staat als `../index.html` in de openbare projectrepository. Geen extra publicatierepository nodig. GitHub Pages kan vanaf `main` / `/` worden geactiveerd. De bronrepository blijft gezaghebbend.
 
 De publicatie mag alleen openbaar beschikbare VTB-inhoud en toegestane generieke presentatielogica bevatten. Externe private bronnen worden niet ingebed zonder afzonderlijke toestemming.
+
+
+
+## Genereren en onderhouden
+
+- [leesindex.json](leesindex.json): expliciete bronselecties (identiteiten, regelbereiken en tabelcellen); uitsluitend publicatie-index, geen ontwerpbron.
+- [modelviewer.json](modelviewer.json), [presentatie.json](presentatie.json) en [bronvergrendeling.json](bronvergrendeling.json): generieke configuratie, scope/navigatie en gepinde versie.
+- [Gegenereerde viewer](../index.html): raadplegen en itereren, met drie bestaande Mermaid-diagrammen. De Taak-levenscyclus staat als tekst in de bron en wordt als tekst getoond.
+- De geaccepteerde VTB-besluiten worden onderscheiden van voorlopige voorstellen en hun status bij MijnServices; alle bronverwijzingen bevatten commit en regelnummer.
+
+Met naastgelegen AGM2.0-checkout (Python, PyYAML, jsonschema en Graphviz):
+
+```sh
+python3 ../AGM2.0/activiteiten/Subtooling/modelviewer/genereer-compact.py --config publicatie/modelviewer.json
+python3 ../AGM2.0/activiteiten/Subtooling/modelviewer/genereer-compact.py --config publicatie/modelviewer.json --check
+```
+
+Actualiseer bij inhoudelijke iteratie eerst de Markdown-bronnen en controleer de bronselecties. Commit die bronnen en leesindex, wijs de configuratie naar de nieuwe broncommit, gebruik `--lock`, genereer en publiceer daarna opnieuw. De viewer neemt geen privébronbestanden op. Activiteiten 6–8 blijven nog uit te voeren; dit is geen formele 0.45-migratie of volledige bronvalidatie.

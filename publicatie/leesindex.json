@@ -1,0 +1,1892 @@
+{
+  "schema": "agm.markdown-leesindex/1.0",
+  "status": {
+    "pad": "../README.md",
+    "van": 22
+  },
+  "kern": {
+    "pad": "../behoeften.md",
+    "van": 6
+  },
+  "categorieen": [
+    {
+      "id": "begrippen",
+      "naam": "Begrippen",
+      "records": [
+        {
+          "id": "Verzoek",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 9
+          },
+          "status": "Geaccepteerd kernmodel",
+          "modelgebruik": "informatieconcept",
+          "details": {
+            "Conceptuele verdieping": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 46,
+              "tot": 54
+            }
+          }
+        },
+        {
+          "id": "Taak",
+          "naam": "Taak",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 12
+          },
+          "status": "Geaccepteerd kernmodel",
+          "modelgebruik": "informatieconcept",
+          "details": {
+            "TaakType en uitvoeringswijze": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 75
+            }
+          }
+        },
+        {
+          "id": "Bericht",
+          "naam": "Bericht",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 15
+          },
+          "status": "Geaccepteerd voor VTB (AV-01)",
+          "modelgebruik": "informatieconcept",
+          "details": {
+            "Bronafwijking": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 17
+            }
+          }
+        },
+        {
+          "id": "Taakstatus",
+          "naam": "Taakstatus",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 79
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 8,
+            "kolom": 3
+          },
+          "modelgebruik": "context",
+          "details": {
+            "Waarom": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 81
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "behoeften",
+      "naam": "Behoeften",
+      "records": [
+        {
+          "id": "B-VTB-01",
+          "naam": "Initiatie dienstverlening",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 60,
+            "kolom": 2
+          },
+          "status": "Geaccepteerde consolidatie",
+          "details": {
+            "Scope": {
+              "pad": "../behoeften.md",
+              "van": 56
+            },
+            "Statusgrondslag": {
+              "pad": "../behoeften.md",
+              "van": 67
+            }
+          }
+        },
+        {
+          "id": "B-VTB-02",
+          "naam": "Gevraagde handelingen",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 61,
+            "kolom": 2
+          },
+          "status": "Geaccepteerde consolidatie",
+          "details": {
+            "Scope": {
+              "pad": "../behoeften.md",
+              "van": 56
+            },
+            "Statusgrondslag": {
+              "pad": "../behoeften.md",
+              "van": 67
+            }
+          }
+        },
+        {
+          "id": "B-VTB-03",
+          "naam": "Inhoudelijke mededelingen",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 62,
+            "kolom": 2
+          },
+          "status": "Geaccepteerde consolidatie",
+          "details": {
+            "Scope": {
+              "pad": "../behoeften.md",
+              "van": 56
+            },
+            "Statusgrondslag": {
+              "pad": "../behoeften.md",
+              "van": 67
+            }
+          }
+        },
+        {
+          "id": "B-VTB-04",
+          "naam": "Choreografie",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 63,
+            "kolom": 2
+          },
+          "status": "Geaccepteerde consolidatie",
+          "details": {
+            "Scope": {
+              "pad": "../behoeften.md",
+              "van": 56
+            },
+            "Statusgrondslag": {
+              "pad": "../behoeften.md",
+              "van": 67
+            }
+          }
+        },
+        {
+          "id": "B-VTB-05",
+          "naam": "Kanaalonafhankelijke toegang",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 64,
+            "kolom": 2
+          },
+          "status": "Geaccepteerde consolidatie",
+          "details": {
+            "Scope": {
+              "pad": "../behoeften.md",
+              "van": 56
+            },
+            "Statusgrondslag": {
+              "pad": "../behoeften.md",
+              "van": 67
+            }
+          }
+        },
+        {
+          "id": "B-VTB-06",
+          "naam": "Reconstructie en informatiebeheer",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 65,
+            "kolom": 2
+          },
+          "status": "Geaccepteerde consolidatie",
+          "details": {
+            "Scope": {
+              "pad": "../behoeften.md",
+              "van": 56
+            },
+            "Statusgrondslag": {
+              "pad": "../behoeften.md",
+              "van": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "regels",
+      "naam": "Bedrijfsregels",
+      "records": [
+        {
+          "id": "BR-V-01",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 65,
+            "kolom": 2
+          },
+          "status": "Conceptuele uitwerking",
+          "details": {
+            "Context": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 71
+            }
+          }
+        },
+        {
+          "id": "BR-V-02",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 66,
+            "kolom": 2
+          },
+          "status": "Conceptuele uitwerking",
+          "details": {
+            "Context": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 71
+            }
+          }
+        },
+        {
+          "id": "BR-V-03",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 67,
+            "kolom": 2
+          },
+          "status": "Conceptuele uitwerking",
+          "details": {
+            "Context": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 71
+            }
+          }
+        },
+        {
+          "id": "BR-V-04",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 68,
+            "kolom": 2
+          },
+          "status": "Conceptuele uitwerking",
+          "details": {
+            "Context": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 71
+            }
+          }
+        },
+        {
+          "id": "BR-V-05",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 69,
+            "kolom": 2
+          },
+          "status": "Conceptuele uitwerking",
+          "details": {
+            "Context": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 71
+            }
+          }
+        },
+        {
+          "id": "taak-bericht",
+          "naam": "Iedere taak heeft een bericht",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 30
+          },
+          "status": "Bevestigd ontwerpprincipe"
+        },
+        {
+          "id": "taak-beschikbaarstelling",
+          "naam": "Beschikbaarstelling Taak",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 36
+          },
+          "status": "Bevestigd"
+        },
+        {
+          "id": "informatiebeheer",
+          "naam": "Informatiebeheer",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 53
+          },
+          "status": "Bevestigd gemeenschappelijk principe"
+        }
+      ]
+    },
+    {
+      "id": "samenhang",
+      "naam": "Conceptuele samenhang",
+      "records": [
+        {
+          "id": "kernmodel",
+          "naam": "Kernmodel: Verzoek, Taak, Bericht",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 6
+          },
+          "status": "Geaccepteerd kernmodel",
+          "diagram": "vtb-kernmodel",
+          "details": {
+            "Verantwoordelijkheden": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 43
+            }
+          }
+        },
+        {
+          "id": "verzoek",
+          "naam": "Verzoek — partijbetrokkenheid en onveranderlijkheid",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 46,
+            "tot": 48
+          },
+          "status": "Bevestigd"
+        },
+        {
+          "id": "verzoektype",
+          "naam": "VerzoekType",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 51
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 11,
+            "kolom": 3
+          }
+        },
+        {
+          "id": "verzoek-levenscyclus",
+          "naam": "Verzoek — functionele levenscyclus",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 54
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 12,
+            "kolom": 3
+          }
+        },
+        {
+          "id": "taaktype",
+          "naam": "TaakType en uitvoeringswijze",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 75
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 14,
+            "kolom": 3
+          }
+        },
+        {
+          "id": "taak-levenscyclus",
+          "naam": "Taak — functionele levenscyclus",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 129
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 24,
+            "kolom": 3
+          },
+          "details": {
+            "Open ontwerpvraag": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 133
+            }
+          }
+        },
+        {
+          "id": "taak-bericht-samenhang",
+          "naam": "Samenhang Taken en Berichten",
+          "tekst": {
+            "pad": "../behoeften.md",
+            "van": 33
+          },
+          "status": "Bevestigde functionele behoefte"
+        },
+        {
+          "id": "bericht-levenscyclus",
+          "naam": "Bericht — functionele levenscyclus",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 167
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 30,
+            "kolom": 3
+          }
+        },
+        {
+          "id": "berichttype",
+          "naam": "BerichtType en kandidaatstructuur",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 190
+          },
+          "status": "Kandidaatstructuur; activiteit 5"
+        }
+      ]
+    },
+    {
+      "id": "registraties",
+      "naam": "Registraties",
+      "records": [
+        {
+          "id": "VTB",
+          "naam": "VTB — Verzoeken, Taken en Berichten",
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 6
+          },
+          "status": "Consolidatie geaccepteerd",
+          "details": {
+            "Doel": {
+              "pad": "../kennisbasis.md",
+              "van": 10
+            },
+            "Functionele autonomie": {
+              "pad": "../registratiearchitectuur.md",
+              "van": 6
+            },
+            "Afbakening": {
+              "pad": "../registratiearchitectuur.md",
+              "van": 29
+            },
+            "Choreografie": {
+              "pad": "../registratiearchitectuur.md",
+              "van": 9
+            },
+            "Realisatierichting": {
+              "pad": "../kennisbasis.md",
+              "van": 16
+            },
+            "Open vragen": {
+              "pad": "../registratiearchitectuur.md",
+              "van": 32
+            }
+          },
+          "samenhang": {
+            "OpenKlant": {
+              "pad": "../hergebruik.md",
+              "van": 6
+            },
+            "Zaak": {
+              "pad": "../hergebruik.md",
+              "van": 9
+            },
+            "Product": {
+              "pad": "../hergebruik.md",
+              "van": 9
+            },
+            "DRC": {
+              "pad": "../hergebruik.md",
+              "van": 12
+            }
+          }
+        },
+        {
+          "id": "OpenKlant",
+          "naam": "OpenKlant",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 6
+          },
+          "status": "Aangewezen; specificaties nog niet getoetst",
+          "details": {
+            "Afbakening": {
+              "pad": "../registratiearchitectuur.md",
+              "van": 12
+            }
+          }
+        },
+        {
+          "id": "Zaak",
+          "naam": "Zaakregistratie",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 9
+          },
+          "status": "Aangewezen contextregistratie",
+          "details": {
+            "Open vragen": {
+              "pad": "../hergebruik.md",
+              "van": 24
+            }
+          }
+        },
+        {
+          "id": "Product",
+          "naam": "Productregistratie",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 9
+          },
+          "status": "Aangewezen contextregistratie",
+          "details": {
+            "Open vragen": {
+              "pad": "../hergebruik.md",
+              "van": 24
+            }
+          }
+        },
+        {
+          "id": "DRC",
+          "naam": "Documentenregistratie (DRC)",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 12
+          },
+          "status": "Aangewezen authentieke registratie"
+        }
+      ]
+    },
+    {
+      "id": "besluiten",
+      "naam": "Besluiten en voorstellen",
+      "records": [
+        {
+          "id": "AD-VTB-01",
+          "naam": "Eén zelfstandige VTB-registratie",
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 10
+          },
+          "status": "Bindend bevestigd",
+          "details": {
+            "Waarom": {
+              "pad": "../kennisbasis.md",
+              "van": 12
+            },
+            "Herkomst en status": {
+              "pad": "../kennisbasis.md",
+              "van": 14
+            },
+            "Reikwijdte": {
+              "pad": "../kennisbasis.md",
+              "van": 16
+            }
+          }
+        },
+        {
+          "id": "AP-VTB-01",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 20,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 20,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-02",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 21,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 21,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-03",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 22,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 22,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-04",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 23,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 23,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-05",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 24,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 24,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-06",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 25,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 25,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-07",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 26,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 26,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AP-VTB-08",
+          "naam": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 27,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 27,
+            "kolom": 2
+          },
+          "status": "Geaccepteerd architectuurprincipe"
+        },
+        {
+          "id": "AV-01",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 7,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 36,
+            "tot": 44
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 7,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 7,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-02",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 8,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 72,
+            "tot": 74
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 8,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 8,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-03",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 9,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 53,
+            "tot": 53
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 9,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 9,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-04",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 10,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 56,
+            "tot": 56
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 10,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 10,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-05",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 11,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 59,
+            "tot": 59
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 11,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 11,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-06",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 12,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 62,
+            "tot": 62
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 12,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 12,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-07",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 13,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 65,
+            "tot": 65
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 13,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 13,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-08",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 14,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 68,
+            "tot": 68
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 14,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 14,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-09",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 15,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 77,
+            "tot": 79
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 15,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 15,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-10",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 16,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 82,
+            "tot": 84
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 16,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 16,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-11",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 17,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 87,
+            "tot": 89
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 17,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 17,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-12",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 18,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 92,
+            "tot": 94
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 18,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 18,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-13",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 19,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 97,
+            "tot": 99
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 19,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 19,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-14",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 20,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 102,
+            "tot": 104
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 20,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 20,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-15",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 21,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 107,
+            "tot": 109
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 21,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 21,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-16",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 22,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 112,
+            "tot": 114
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 22,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 22,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-17",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 23,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 117,
+            "tot": 119
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 23,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 23,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-18",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 24,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 122,
+            "tot": 124
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 24,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 24,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-19",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 25,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 130,
+            "tot": 133
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 25,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 25,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-20",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 26,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 136,
+            "tot": 139
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 26,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 26,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-21",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 27,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 142,
+            "tot": 145
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 27,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 27,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-22",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 28,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 148,
+            "tot": 151
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 28,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 28,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-23",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 29,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 154,
+            "tot": 157
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 29,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 29,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-24",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 30,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 160,
+            "tot": 163
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 30,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 30,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-25",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 31,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 166,
+            "tot": 169
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 31,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 31,
+              "kolom": 4
+            }
+          }
+        },
+        {
+          "id": "AV-26",
+          "naam": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 32,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 172,
+            "tot": 175
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 32,
+            "kolom": 3
+          },
+          "details": {
+            "Status MijnServices": {
+              "pad": "../afwijkingen-en-voorstellen.md",
+              "van": 32,
+              "kolom": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hergebruik",
+      "naam": "Hergebruik",
+      "records": [
+        {
+          "id": "hergebruik-1",
+          "naam": "OpenKlant",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 6
+          }
+        },
+        {
+          "id": "hergebruik-2",
+          "naam": "Dienstverleningscontext",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 9
+          }
+        },
+        {
+          "id": "hergebruik-3",
+          "naam": "Documenten",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 12
+          }
+        },
+        {
+          "id": "hergebruik-4",
+          "naam": "Betalingen",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 15
+          }
+        },
+        {
+          "id": "hergebruik-5",
+          "naam": "Typering",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 18
+          }
+        },
+        {
+          "id": "hergebruik-6",
+          "naam": "Juridische grondslag",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 21
+          }
+        },
+        {
+          "id": "hergebruik-7",
+          "naam": "Informatiebeheer",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 24
+          }
+        },
+        {
+          "id": "hergebruik-8",
+          "naam": "MijnServices",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 27
+          }
+        },
+        {
+          "id": "hergebruik-9",
+          "naam": "OpenVTB",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "open-vragen",
+      "naam": "Open ontwerpvragen",
+      "records": [
+        {
+          "id": "scenario-beproeving",
+          "naam": "Volgende stap — scenario’s",
+          "tekst": {
+            "pad": "../README.md",
+            "van": 62
+          }
+        },
+        {
+          "id": "leesstatus",
+          "naam": "Kanaaloverstijgende leesstatus (AV-23)",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 161
+          },
+          "status": {
+            "pad": "../afwijkingen-en-voorstellen.md",
+            "van": 29,
+            "kolom": 3
+          }
+        },
+        {
+          "id": "verzoek-uitwerking",
+          "naam": "Verzoek — technische uitwerking en kardinaliteit",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 71
+          }
+        },
+        {
+          "id": "taak-uitvoering",
+          "naam": "Taak — technische uitwerking en implementatievergelijking",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 133
+          }
+        },
+        {
+          "id": "uitvoeringswijze",
+          "naam": "Taak — modelleringsvorm uitvoeringswijze",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 75
+          }
+        },
+        {
+          "id": "betalingen",
+          "naam": "Authentieke bron van betalingen",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 15
+          }
+        },
+        {
+          "id": "documenten",
+          "naam": "Authentieke bron van gestructureerde aanvraaginhoud",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 12
+          }
+        },
+        {
+          "id": "informatiebeheer",
+          "naam": "Informatiebeheer bij meerdere contexten",
+          "tekst": {
+            "pad": "../hergebruik.md",
+            "van": 24
+          }
+        },
+        {
+          "id": "bulkmailing",
+          "naam": "Bulkmailing — positionering",
+          "tekst": {
+            "pad": "../registratiearchitectuur.md",
+            "van": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "bronkennis",
+      "naam": "Bronnen en kennisbasis",
+      "records": [
+        {
+          "id": "B01",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 7,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 7,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 7,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B02",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 8,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 8,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 8,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B03",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 9,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 9,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 9,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B04",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 10,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 10,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 10,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B05",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 11,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 11,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 11,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B06",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 12,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 12,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 12,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B07",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 13,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 13,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 13,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "B08",
+          "naam": {
+            "pad": "../bronnen.md",
+            "van": 14,
+            "kolom": 2
+          },
+          "tekst": {
+            "pad": "../bronnen.md",
+            "van": 14,
+            "kolom": 4
+          },
+          "details": {
+            "Versie/datum of peildatum": {
+              "pad": "../bronnen.md",
+              "van": 14,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "bronbeoordeling",
+          "naam": "Architectuur en patronen",
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 7
+          },
+          "details": {
+            "Bronlocaties": {
+              "pad": "../kennisbasis.md",
+              "van": 27
+            }
+          }
+        },
+        {
+          "id": "confrontatie",
+          "naam": "Confrontatie bestaande modellen",
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 45
+          },
+          "details": {
+            "Beperking": {
+              "pad": "../kennisbasis.md",
+              "van": 57
+            }
+          }
+        },
+        {
+          "id": "confrontatie-0",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 49,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 49,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 49,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "confrontatie-1",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 50,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 50,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 50,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "confrontatie-2",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 51,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 51,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 51,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "confrontatie-3",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 52,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 52,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 52,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "confrontatie-4",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 53,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 53,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 53,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "confrontatie-5",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 54,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 54,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 54,
+              "kolom": 3
+            }
+          }
+        },
+        {
+          "id": "confrontatie-6",
+          "naam": {
+            "pad": "../kennisbasis.md",
+            "van": 55,
+            "kolom": 1
+          },
+          "tekst": {
+            "pad": "../kennisbasis.md",
+            "van": 55,
+            "kolom": 2
+          },
+          "details": {
+            "Beoordeling / open vraag": {
+              "pad": "../kennisbasis.md",
+              "van": 55,
+              "kolom": 3
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "diagrammen": [
+    {
+      "id": "vtb-kernmodel",
+      "titel": "VTB — conceptueel kernmodel en externe context",
+      "perspectief": "conceptueel-samenhang",
+      "registraties": [
+        "VTB",
+        "Zaak",
+        "Product",
+        "OpenKlant",
+        "DRC"
+      ],
+      "bron": {
+        "pad": "../conceptueel-ontwerp.md",
+        "van": 21,
+        "tot": 40
+      }
+    },
+    {
+      "id": "verzoek-levenscyclus",
+      "titel": "Functionele levenscyclus Verzoek",
+      "perspectief": "levenscyclus",
+      "registraties": [
+        "VTB"
+      ],
+      "bron": {
+        "pad": "../conceptueel-ontwerp.md",
+        "van": 57,
+        "tot": 59
+      }
+    },
+    {
+      "id": "bericht-levenscyclus",
+      "titel": "Functionele levenscyclus Bericht",
+      "perspectief": "levenscyclus",
+      "registraties": [
+        "VTB"
+      ],
+      "bron": {
+        "pad": "../conceptueel-ontwerp.md",
+        "van": 185,
+        "tot": 187
+      }
+    }
+  ]
+}
