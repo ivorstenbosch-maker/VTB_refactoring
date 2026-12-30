@@ -3,14 +3,14 @@
   "repositories": {
     "vtb": {
       "repo": "ivorstenbosch-maker/VTB_refactoring",
-      "sha": "f8a81a156e7407025ba63b487d8955db17571b21"
+      "sha": "fb929e201dffd99abf7405934cc8cdf0ed02c4b4"
     }
   },
   "files": [
     {
       "repository": "vtb",
       "path": "publicatie/integratie-projectie.json",
-      "blob": "84fe603da16415337753b8a73b2b4ed4d641db89"
+      "blob": "fa8b26206f8bd97454e4ce76c4934a61229aaa51"
     }
   ],
   "models": [
@@ -30,7 +30,7 @@
   "links": [],
   "publicatie": {
     "titel": "VTB / Platform Dienstverlening",
-    "scope": "Actueel conceptueel ontwerp van Verzoeken, Taken en Berichten en de gekoppelde registratieverantwoordelijkheden. Geen vastgestelde koppelingen met andere domeinmodellen.",
+    "scope": "Geaccepteerd conceptueel kernmodel van Verzoeken, Taken en Berichten, scenariobeproeving en eerste voorlopig logisch ontwerp. De gekoppelde registratieverantwoordelijkheden worden uit de bron getoond; er zijn geen vastgestelde koppelingen met andere domeinmodellen.",
     "registratieviewer": {
       "label": "Actuele registratieviewer",
       "url": "index.html"
