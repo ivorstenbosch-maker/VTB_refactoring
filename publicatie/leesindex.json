@@ -25,8 +25,8 @@
           "details": {
             "Conceptuele verdieping": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 46,
-              "tot": 54
+              "van": 47,
+              "tot": 55
             }
           }
         },
@@ -42,7 +42,7 @@
           "details": {
             "TaakType en uitvoeringswijze": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 75
+              "van": 76
             }
           }
         },
@@ -67,7 +67,7 @@
           "naam": "Taakstatus",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 79
+            "van": 80
           },
           "status": {
             "pad": "../afwijkingen-en-voorstellen.md",
@@ -78,7 +78,7 @@
           "details": {
             "Waarom": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 81
+              "van": 82
             }
           }
         }
@@ -219,22 +219,6 @@
           "naam": "Verzoek",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 65,
-            "kolom": 2
-          },
-          "status": "Conceptuele uitwerking",
-          "details": {
-            "Context": {
-              "pad": "../conceptueel-ontwerp.md",
-              "van": 71
-            }
-          }
-        },
-        {
-          "id": "BR-V-02",
-          "naam": "Verzoek",
-          "tekst": {
-            "pad": "../conceptueel-ontwerp.md",
             "van": 66,
             "kolom": 2
           },
@@ -242,12 +226,12 @@
           "details": {
             "Context": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 71
+              "van": 72
             }
           }
         },
         {
-          "id": "BR-V-03",
+          "id": "BR-V-02",
           "naam": "Verzoek",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
@@ -258,12 +242,12 @@
           "details": {
             "Context": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 71
+              "van": 72
             }
           }
         },
         {
-          "id": "BR-V-04",
+          "id": "BR-V-03",
           "naam": "Verzoek",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
@@ -274,12 +258,12 @@
           "details": {
             "Context": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 71
+              "van": 72
             }
           }
         },
         {
-          "id": "BR-V-05",
+          "id": "BR-V-04",
           "naam": "Verzoek",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
@@ -290,7 +274,23 @@
           "details": {
             "Context": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 71
+              "van": 72
+            }
+          }
+        },
+        {
+          "id": "BR-V-05",
+          "naam": "Verzoek",
+          "tekst": {
+            "pad": "../conceptueel-ontwerp.md",
+            "van": 70,
+            "kolom": 2
+          },
+          "status": "Conceptuele uitwerking",
+          "details": {
+            "Context": {
+              "pad": "../conceptueel-ontwerp.md",
+              "van": 72
             }
           }
         },
@@ -339,7 +339,7 @@
           "details": {
             "Verantwoordelijkheden": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 43
+              "van": 44
             }
           }
         },
@@ -348,8 +348,8 @@
           "naam": "Verzoek — partijbetrokkenheid en onveranderlijkheid",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 46,
-            "tot": 48
+            "van": 47,
+            "tot": 49
           },
           "status": "Bevestigd"
         },
@@ -358,7 +358,7 @@
           "naam": "VerzoekType",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 51
+            "van": 52
           },
           "status": {
             "pad": "../afwijkingen-en-voorstellen.md",
@@ -371,7 +371,7 @@
           "naam": "Verzoek — functionele levenscyclus",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 54
+            "van": 55
           },
           "status": {
             "pad": "../afwijkingen-en-voorstellen.md",
@@ -384,7 +384,7 @@
           "naam": "TaakType en uitvoeringswijze",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 75
+            "van": 76
           },
           "status": {
             "pad": "../afwijkingen-en-voorstellen.md",
@@ -397,7 +397,7 @@
           "naam": "Taak — functionele levenscyclus",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 129
+            "van": 130
           },
           "status": {
             "pad": "../afwijkingen-en-voorstellen.md",
@@ -407,7 +407,7 @@
           "details": {
             "Open ontwerpvraag": {
               "pad": "../conceptueel-ontwerp.md",
-              "van": 133
+              "van": 134
             }
           }
         },
@@ -425,7 +425,7 @@
           "naam": "Bericht — functionele levenscyclus",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 167
+            "van": 168
           },
           "status": {
             "pad": "../afwijkingen-en-voorstellen.md",
@@ -438,7 +438,7 @@
           "naam": "BerichtType en kandidaatstructuur",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 190
+            "van": 191
           },
           "status": "Kandidaatstructuur; activiteit 5"
         }
@@ -1579,7 +1579,7 @@
           "naam": "Leesstatus — Gelezen in Portaal (AV-31)",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 161
+            "van": 162
           },
           "status": "Begrensd — AV-31"
         },
@@ -1588,7 +1588,7 @@
           "naam": "Verzoek — technische uitwerking en kardinaliteit",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 71
+            "van": 72
           },
           "status": "Richting akkoord — contract open"
         },
@@ -1597,7 +1597,7 @@
           "naam": "Taak — technische uitwerking en implementatievergelijking",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 133
+            "van": 134
           },
           "status": "ReSpec vergeleken — implementatie nog te toetsen"
         },
@@ -1606,7 +1606,7 @@
           "naam": "Taak — modelleringsvorm uitvoeringswijze",
           "tekst": {
             "pad": "../conceptueel-ontwerp.md",
-            "van": 75
+            "van": 76
           },
           "status": "Conceptkeuze akkoord — logisch verder uitwerken"
         },
@@ -3320,8 +3320,8 @@
           }
         },
         {
-          "id": "REL-B-BT",
-          "naam": "Bericht — typering",
+          "id": "REL-T-D",
+          "naam": "Taak — bijbehorend document",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 227
@@ -3367,8 +3367,8 @@
           }
         },
         {
-          "id": "REL-B-P",
-          "naam": "Bericht — geadresseerde",
+          "id": "REL-B-BT",
+          "naam": "Bericht — typering",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 239
@@ -3414,8 +3414,8 @@
           }
         },
         {
-          "id": "REL-B-Z",
-          "naam": "Bericht — Zaakcontext",
+          "id": "REL-B-P",
+          "naam": "Bericht — geadresseerde",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 251
@@ -3461,8 +3461,8 @@
           }
         },
         {
-          "id": "REL-B-PR",
-          "naam": "Bericht — Productcontext",
+          "id": "REL-B-Z",
+          "naam": "Bericht — Zaakcontext",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 263
@@ -3508,8 +3508,8 @@
           }
         },
         {
-          "id": "REL-B-D",
-          "naam": "Bericht — bijbehorend document",
+          "id": "REL-B-PR",
+          "naam": "Bericht — Productcontext",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 275
@@ -3555,8 +3555,8 @@
           }
         },
         {
-          "id": "REL-B-V",
-          "naam": "Bericht — informeert over Verzoek",
+          "id": "REL-B-D",
+          "naam": "Bericht — bijbehorend document",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 287
@@ -3602,8 +3602,8 @@
           }
         },
         {
-          "id": "REL-B-T",
-          "naam": "Bericht — informeert over Taak",
+          "id": "REL-B-V",
+          "naam": "Bericht — informeert over Verzoek",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 299
@@ -3649,8 +3649,8 @@
           }
         },
         {
-          "id": "REL-B-B",
-          "naam": "Bericht — corrigeert of vult aan",
+          "id": "REL-B-T",
+          "naam": "Bericht — informeert over Taak",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 311
@@ -3696,8 +3696,8 @@
           }
         },
         {
-          "id": "REL-T-TS",
-          "naam": "Taak — historische toestanden",
+          "id": "REL-B-B",
+          "naam": "Bericht — corrigeert of vult aan",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 323
@@ -3743,8 +3743,8 @@
           }
         },
         {
-          "id": "REL-TS-UW",
-          "naam": "Taaktoestand — geldende uitvoeringswijze",
+          "id": "REL-T-TS",
+          "naam": "Taak — historische toestanden",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
             "van": 335
@@ -3790,29 +3790,76 @@
           }
         },
         {
+          "id": "REL-TS-UW",
+          "naam": "Taaktoestand — geldende uitvoeringswijze",
+          "tekst": {
+            "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+            "van": 347
+          },
+          "status": "Voorlopig logisch ontwerp",
+          "details": {
+            "Bronobject": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 348
+            },
+            "Doelobject": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 349
+            },
+            "Relatiesoort": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 350
+            },
+            "Kardinaliteit aan doelzijde": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 351
+            },
+            "Kardinaliteit aan bronzijde": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 352
+            },
+            "Bronlocatie": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 353
+            },
+            "Herkomst": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 354
+            },
+            "Beoordeelde vragen en open uitwerking": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 355
+            },
+            "Gezaghebbende bron": {
+              "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
+              "van": 356
+            }
+          }
+        },
+        {
           "id": "EXT-P",
           "naam": "Externe referentie — Partij",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 347
+            "van": 359
           },
           "status": "Aangewezen bron; contract niet gevalideerd",
           "details": {
             "Aangewezen bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 348
+              "van": 360
             },
             "Bronverwijzing": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 349
+              "van": 361
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 350
+              "van": 362
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 351
+              "van": 363
             }
           }
         },
@@ -3821,25 +3868,25 @@
           "naam": "Externe referentie — Zaak",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 354
+            "van": 366
           },
           "status": "Aangewezen bron; contract niet gevalideerd",
           "details": {
             "Aangewezen bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 355
+              "van": 367
             },
             "Bronverwijzing": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 356
+              "van": 368
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 357
+              "van": 369
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 358
+              "van": 370
             }
           }
         },
@@ -3848,25 +3895,25 @@
           "naam": "Externe referentie — Product",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 361
+            "van": 373
           },
           "status": "Aangewezen bron; contract niet gevalideerd",
           "details": {
             "Aangewezen bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 362
+              "van": 374
             },
             "Bronverwijzing": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 363
+              "van": 375
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 364
+              "van": 376
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 365
+              "van": 377
             }
           }
         },
@@ -3875,25 +3922,25 @@
           "naam": "Externe referentie — Document",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 368
+            "van": 380
           },
           "status": "Aangewezen bron; contract niet gevalideerd",
           "details": {
             "Aangewezen bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 369
+              "van": 381
             },
             "Bronverwijzing": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 370
+              "van": 382
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 371
+              "van": 383
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 372
+              "van": 384
             }
           }
         }
@@ -3908,37 +3955,37 @@
           "naam": "Verzoek registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 377
+            "van": 389
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 378
+              "van": 390
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 379
+              "van": 391
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 380
+              "van": 392
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 381
+              "van": 393
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 382
+              "van": 394
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 383
+              "van": 395
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 384
+              "van": 396
             }
           }
         },
@@ -3947,37 +3994,37 @@
           "naam": "Verzoekverwerking registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 387
+            "van": 399
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 388
+              "van": 400
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 389
+              "van": 401
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 390
+              "van": 402
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 391
+              "van": 403
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 392
+              "van": 404
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 393
+              "van": 405
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 394
+              "van": 406
             }
           }
         },
@@ -3986,37 +4033,37 @@
           "naam": "Taak registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 397
+            "van": 409
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 398
+              "van": 410
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 399
+              "van": 411
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 400
+              "van": 412
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 401
+              "van": 413
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 402
+              "van": 414
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 403
+              "van": 415
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 404
+              "van": 416
             }
           }
         },
@@ -4025,37 +4072,37 @@
           "naam": "Taak openstellen",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 407
+            "van": 419
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 408
+              "van": 420
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 409
+              "van": 421
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 410
+              "van": 422
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 411
+              "van": 423
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 412
+              "van": 424
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 413
+              "van": 425
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 414
+              "van": 426
             }
           }
         },
@@ -4064,37 +4111,37 @@
           "naam": "Taakvoorwaarden betekenisvol wijzigen",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 417
+            "van": 429
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 418
+              "van": 430
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 419
+              "van": 431
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 420
+              "van": 432
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 421
+              "van": 433
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 422
+              "van": 434
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 423
+              "van": 435
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 424
+              "van": 436
             }
           }
         },
@@ -4103,37 +4150,37 @@
           "naam": "Termijnoverschrijding vaststellen",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 427
+            "van": 439
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 428
+              "van": 440
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 429
+              "van": 441
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 430
+              "van": 442
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 431
+              "van": 443
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 432
+              "van": 444
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 433
+              "van": 445
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 434
+              "van": 446
             }
           }
         },
@@ -4142,37 +4189,37 @@
           "naam": "Taakuitvoering registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 437
+            "van": 449
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 438
+              "van": 450
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 439
+              "van": 451
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 440
+              "van": 452
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 441
+              "van": 453
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 442
+              "van": 454
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 443
+              "van": 455
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 444
+              "van": 456
             }
           }
         },
@@ -4181,37 +4228,37 @@
           "naam": "Niet-uitvoering registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 447
+            "van": 459
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 448
+              "van": 460
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 449
+              "van": 461
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 450
+              "van": 462
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 451
+              "van": 463
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 452
+              "van": 464
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 453
+              "van": 465
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 454
+              "van": 466
             }
           }
         },
@@ -4220,37 +4267,37 @@
           "naam": "Taak intrekken",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 457
+            "van": 469
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 458
+              "van": 470
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 459
+              "van": 471
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 460
+              "van": 472
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 461
+              "van": 473
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 462
+              "van": 474
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 463
+              "van": 475
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 464
+              "van": 476
             }
           }
         },
@@ -4259,37 +4306,37 @@
           "naam": "Procesverwerkingsfeit registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 467
+            "van": 479
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 468
+              "van": 480
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 469
+              "van": 481
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 470
+              "van": 482
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 471
+              "van": 483
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 472
+              "van": 484
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 473
+              "van": 485
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 474
+              "van": 486
             }
           }
         },
@@ -4298,37 +4345,37 @@
           "naam": "Bericht registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 477
+            "van": 489
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 478
+              "van": 490
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 479
+              "van": 491
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 480
+              "van": 492
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 481
+              "van": 493
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 482
+              "van": 494
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 483
+              "van": 495
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 484
+              "van": 496
             }
           }
         },
@@ -4337,37 +4384,37 @@
           "naam": "Bericht beschikbaar stellen",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 487
+            "van": 499
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 488
+              "van": 500
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 489
+              "van": 501
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 490
+              "van": 502
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 491
+              "van": 503
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 492
+              "van": 504
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 493
+              "van": 505
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 494
+              "van": 506
             }
           }
         },
@@ -4376,37 +4423,37 @@
           "naam": "Correctiebericht of aanvullend bericht registreren",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 497
+            "van": 509
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 498
+              "van": 510
             },
             "Invoer": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 499
+              "van": 511
             },
             "Voorwaarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 500
+              "van": 512
             },
             "Gegevensbewerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 501
+              "van": 513
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 502
+              "van": 514
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 503
+              "van": 515
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 504
+              "van": 516
             }
           }
         }
@@ -4421,29 +4468,29 @@
           "naam": "VerzoekstatusWaarde",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 509
+            "van": 521
           },
           "status": "Voorlopige enumeratie; intrekking niet ingevuld",
           "details": {
             "Datatype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 510
+              "van": 522
             },
             "Waarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 511
+              "van": 523
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 512
+              "van": 524
             },
             "Beoordeelde vragen en open uitwerking": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 513
+              "van": 525
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 514
+              "van": 526
             }
           }
         },
@@ -4452,25 +4499,25 @@
           "naam": "TaakstatusWaarde",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 517
+            "van": 529
           },
           "status": "Waarden ontleend aan geaccepteerde levenscyclus; logische vorm voorlopig",
           "details": {
             "Datatype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 518
+              "van": 530
             },
             "Waarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 519
+              "van": 531
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 520
+              "van": 532
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 521
+              "van": 533
             }
           }
         },
@@ -4479,25 +4526,25 @@
           "naam": "BerichtstatusWaarde",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 524
+            "van": 536
           },
           "status": "Waarden ontleend aan geaccepteerde levenscyclus; logische vorm voorlopig",
           "details": {
             "Datatype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 525
+              "van": 537
             },
             "Waarden": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 526
+              "van": 538
             },
             "Herkomst": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 527
+              "van": 539
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 528
+              "van": 540
             }
           }
         },
@@ -4506,45 +4553,45 @@
           "naam": "Toepassing ontwerpstandaard",
           "tekst": {
             "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-            "van": 531
+            "van": 543
           },
           "status": "Voorlopig logisch ontwerp",
           "details": {
             "Versie": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 532
+              "van": 544
             },
             "Normtoets": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 533
+              "van": 545
             },
             "Patroonkandidaten": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 534
+              "van": 546
             },
             "Open — register": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 535
+              "van": 547
             },
             "Open — objecttype": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 536
+              "van": 548
             },
             "Open — attribuut": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 537
+              "van": 549
             },
             "Open — relatie": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 538
+              "van": 550
             },
             "Open — operatie": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 539
+              "van": 551
             },
             "Gezaghebbende bron": {
               "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-              "van": 540
+              "van": 552
             }
           }
         }
@@ -4566,7 +4613,7 @@
       "bron": {
         "pad": "../conceptueel-ontwerp.md",
         "van": 21,
-        "tot": 40
+        "tot": 41
       }
     },
     {
@@ -4578,8 +4625,8 @@
       ],
       "bron": {
         "pad": "../conceptueel-ontwerp.md",
-        "van": 57,
-        "tot": 59
+        "van": 58,
+        "tot": 60
       }
     },
     {
@@ -4591,8 +4638,8 @@
       ],
       "bron": {
         "pad": "../conceptueel-ontwerp.md",
-        "van": 185,
-        "tot": 187
+        "van": 186,
+        "tot": 188
       }
     },
     {
@@ -4604,8 +4651,8 @@
       ],
       "bron": {
         "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-        "van": 545,
-        "tot": 585
+        "van": 557,
+        "tot": 598
       }
     },
     {
@@ -4617,8 +4664,8 @@
       ],
       "bron": {
         "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-        "van": 591,
-        "tot": 609
+        "van": 604,
+        "tot": 622
       }
     },
     {
@@ -4630,8 +4677,8 @@
       ],
       "bron": {
         "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-        "van": 615,
-        "tot": 637
+        "van": 628,
+        "tot": 653
       }
     },
     {
@@ -4643,8 +4690,8 @@
       ],
       "bron": {
         "pad": "../publicatie/logisch-ontwerp-leesweergave.md",
-        "van": 643,
-        "tot": 667
+        "van": 659,
+        "tot": 683
       }
     }
   ]

@@ -541,6 +541,24 @@
       ]
     },
     {
+      "id": "REL-T-D",
+      "naam": "bijbehorend document",
+      "bronobject": "OT-T",
+      "doelobject": "EXT-D",
+      "soort": "Associatie",
+      "kardinaliteit_doel": null,
+      "kardinaliteit_bron": null,
+      "betekenis": "Een Taak kan verwijzen naar een bijbehorend extern Document; de authentieke documentinhoud en het documentbeheer blijven bij de aangewezen documentregistratie.",
+      "bronnen": [
+        "AV-11",
+        "AP-VTB-06",
+        "conceptueel-ontwerp.md#kernweergave"
+      ],
+      "vragen": [
+        "Q-VTB-01"
+      ]
+    },
+    {
       "id": "REL-B-BT",
       "naam": "typering",
       "bronobject": "OT-B",

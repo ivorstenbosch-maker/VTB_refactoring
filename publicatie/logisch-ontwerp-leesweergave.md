@@ -2,7 +2,7 @@
 
 Afgeleide, reproduceerbare leesweergave; geen tweede gezaghebbend ontwerp. Zie [logische ontwerpbron](../ontwerp/logisch-ontwerp.yaml).
 Status: Voorlopig ontwerp — activiteit 6; feedback 30-12-2026 verwerkt, detailuitwerking ter beoordeling.
-Bronbestand SHA-256: cd6130c1ebe658df8662364c29d64817c0656080bc4b229308634da4c6536c6b.
+Bronbestand SHA-256: 6bb4b0107d3ab8dee51f02b881b2b79f638ee0174d9335e3b6f478e828cb894a.
 Bekende kardinaliteiten worden expliciet getoond. Niet ingevulde waarden zijn open; geen automatische default of technische opslagkeuze.
 De bestaande conceptuele definities en normen blijven leidend. De modelrepresentaties, attributen en operaties zijn voorstellen ter beoordeling.
 
@@ -222,6 +222,18 @@ Extern
 AV-15
 Q-VTB-07
 ontwerp/logisch-ontwerp.yaml · REL-T-P
+
+### REL-T-D — Taak — bijbehorend document
+Een Taak kan verwijzen naar een bijbehorend extern Document; de authentieke documentinhoud en het documentbeheer blijven bij de aangewezen documentregistratie.
+Taak
+Document
+Associatie
+Open
+Open
+Extern
+AV-11 · AP-VTB-06 · conceptueel-ontwerp.md#kernweergave
+Q-VTB-01
+ontwerp/logisch-ontwerp.yaml · REL-T-D
 
 ### REL-B-BT — Bericht — typering
 Verwijst naar de aard en toepasselijke specificatie van het Bericht.
@@ -573,6 +585,7 @@ OT_T --> OT_TT : typering
 OT_T --> EXT_Z : Zaakcontext
 OT_T --> EXT_PR : Productcontext
 OT_T --> EXT_P : geadresseerde
+OT_T --> EXT_D : bijbehorend document
 OT_B --> OT_BT : typering
 OT_B --> "1" EXT_P : geadresseerde
 OT_B --> EXT_Z : Zaakcontext
@@ -628,10 +641,13 @@ class EXT_Z["Zaak"]
 <<extern>> EXT_Z
 class EXT_PR["Product"]
 <<extern>> EXT_PR
+class EXT_D["Document"]
+<<extern>> EXT_D
 OT_T --> OT_TT : typering
 OT_T --> EXT_Z : Zaakcontext
 OT_T --> EXT_PR : Productcontext
 OT_T --> EXT_P : geadresseerde
+OT_T --> EXT_D : bijbehorend document
 OT_B --> OT_T : informeert over Taak
 OT_T --> OT_TS : historische toestanden
 OT_TS --> OT_UW : geldende uitvoeringswijze

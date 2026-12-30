@@ -14,10 +14,13 @@ class EXT_Z["Zaak"]
 <<extern>> EXT_Z
 class EXT_PR["Product"]
 <<extern>> EXT_PR
+class EXT_D["Document"]
+<<extern>> EXT_D
 OT_T --> OT_TT : typering
 OT_T --> EXT_Z : Zaakcontext
 OT_T --> EXT_PR : Productcontext
 OT_T --> EXT_P : geadresseerde
+OT_T --> EXT_D : bijbehorend document
 OT_B --> OT_T : informeert over Taak
 OT_T --> OT_TS : historische toestanden
 OT_TS --> OT_UW : geldende uitvoeringswijze

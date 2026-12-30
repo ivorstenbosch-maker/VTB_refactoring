@@ -70,3 +70,6 @@ python3 publicatie/genereer-ontwerpweergave.py --check
 ```
 
 Dit is projectspecifieke publicatiewiring (geen tweede viewerimplementatie). De bestaande Markdown-adapter leest de afgeleide tekst en de expliciete leesindex; het logische YAML-bestand blijft gezaghebbend. De viewer toont open eigenschappen in details, niet als volledig gevalideerd specificatieprofiel. Genereer de bronvergrendeling, compacte viewer en integratieprojectie opnieuw volgens bovenstaande instructies. Behoud de originele broncommit van eerdere publicaties in Git-historie.
+
+### Iteratieafhandeling
+De cumulatieve `feedbackafhandeling.json` bevat uitsluitend bevestigde feedback-ID's en hun oorspronkelijke ontwerpcontext. De generieke AGM-iteratieservice verwijdert deze automatisch uit de lokale feedbackverzameling bij het laden van de nieuwe publicatie. Een export op zichzelf verwijdert niets. Voeg na verificatie van iedere volgende iteratie de afgehandelde ID/contextId-paren toe; publiceer niet de feedbacktekst.

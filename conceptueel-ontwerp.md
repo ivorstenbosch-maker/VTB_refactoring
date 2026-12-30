@@ -32,6 +32,7 @@ classDiagram
  Taak --> Zaak : context
  Taak --> Product : context
  Taak --> Partij : gericht aan
+ Taak --> Document : bijbehorend
  Bericht --> Taak : informeert over
  Bericht --> Verzoek : informeert over
  Bericht --> Zaak : context

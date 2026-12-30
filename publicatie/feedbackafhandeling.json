@@ -1,0 +1,106 @@
+{
+  "schema": "agm.iteratie-afhandeling/1.0",
+  "project": "vtb",
+  "afgehandeld": [
+    {
+      "id": "bbb039d7-8a84-430f-9d78-0f07405ae897",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "47cf0ff5-9538-425d-adea-33b7eee78413",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "b9b93bb2-442e-4ff0-81c1-2b7fc21da6bb",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "a1cdcc45-957e-41a4-b127-d00161511044",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "70a40622-331b-4bcd-96f7-5a640f7597a5",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "9e6325ed-0e09-41ec-b3ae-e8a8a58a11cf",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "754ad75a-0a02-4fa0-96b5-4ab039230403",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "a44ef462-4e73-47af-a7d5-90893b8c1dfe",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "88b9b43f-3e64-49b2-a69d-478ff444d8e7",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "fc0337b3-e2a9-4d18-8fff-51e1a4078710",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "4eb9823d-d389-4a87-98d6-b12f4dc7d080",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "fbf9c6dd-4098-49f1-aabc-ec87dfd29325",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "140a51a6-a3cb-4d56-b6ff-9576945e0a76",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "718e1633-cb91-4bde-8c9d-871b90ce2f4c",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "3296b292-74ba-4314-b213-95e300bcb169",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "43988391-9921-408a-afc0-f6b356497b2c",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "b65e3109-dd27-4ec4-a11f-ac3c533c4edc",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "a739574b-188f-4b48-a297-d4e82ea1ccc5",
+      "contextId": "[\"vtb\",\"72dd862cea6f3162d3ca155b7a15dec109ad7e5b\",\"20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "7cddd179-a64d-45c1-b5a1-4f47bc9062e3",
+      "contextId": "[\"vtb\",\"838cb8d5984e7d3bf4e98a9e757e6f24889562d9\",\"5794eecf22cb2a0243b728709c00d51514e3b83b2fea025397e256603e694ddf\"]",
+      "status": "verwerkt"
+    },
+    {
+      "id": "267ae61a-53b5-4c48-845c-831a82ece16f",
+      "contextId": "[\"vtb\",\"838cb8d5984e7d3bf4e98a9e757e6f24889562d9\",\"5794eecf22cb2a0243b728709c00d51514e3b83b2fea025397e256603e694ddf\"]",
+      "status": "verwerkt"
+    }
+  ]
+}
