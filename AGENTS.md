@@ -5,4 +5,4 @@
 - Indien architectuuropdrachten voor dit project worden gegeven, volg de [AI-Commando-regie](https://github.com/ivorstenbosch-maker/AI-COMMAND-CENTER/blob/main/AGENTS.md) en leg de resultaten in deze projectrepository vast. Dupliceer geen generieke kennis of andere projectbronnen.
 - Bewaar de vastgelegde bronstatussen, besluitidentificaties, afwijkingen en open vragen; de mens beslist over betekenisvolle inhoudelijke wijzigingen. Een voorlopige uitwerking is geen vastgesteld realisatieontwerp.
 - Werk lokaal desgewenst met naast elkaar geplaatste checkouts `VTB_refactoring`, `AGM2.0` en `AI-COMMAND-CENTER`. Commit en push projectspecifieke wijzigingen uitsluitend hier, controleer bronverwijzingen en toepasselijke controles.
-- De repository is privé. Publiceer afgeleide weergaven alleen naar een vooraf afgesproken bestemming voor de beoogde doelgroep.
+- De repository is openbaar gemaakt op 30 december 2026. De VTB-viewer mag uit openbare VTB-bronnen worden afgeleid; publiceer alleen naar een afgesproken bestemming en neem geen inhoud van niet-openbare externe bronnen op zonder afzonderlijke toestemming. Zie [publicatie](publicatie/README.md).

@@ -35,7 +35,7 @@ Een import of overname van een model is geen inhoudelijke acceptatie. Zoek bij t
 
 ## Scheiding van de praktijkproeven
 
-Deze private projectrepository bevat de gezaghebbende casusspecifieke bronnen, context en ontwerpresultaten van VTB. De generieke AGM 2.0-methodiek blijft in de methoderepository. De eerste proof of concept wordt niet aangepast. Generieke methodische inzichten worden afzonderlijk beoordeeld en, na inhoudelijke besluitvorming, verwerkt in de [methode](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/README.md) of de autonome [ontwerpstandaard](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/architectuurkader/ontwerpstandaard.yaml), niet stilzwijgend in een andere casus.
+Deze openbare projectrepository bevat de gezaghebbende casusspecifieke bronnen, context en ontwerpresultaten van VTB. De generieke AGM 2.0-methodiek blijft in de methoderepository. De eerste proof of concept wordt niet aangepast. Generieke methodische inzichten worden afzonderlijk beoordeeld en, na inhoudelijke besluitvorming, verwerkt in de [methode](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/README.md) of de autonome [ontwerpstandaard](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/architectuurkader/ontwerpstandaard.yaml), niet stilzwijgend in een andere casus.
 
 ## Projectregie
 
@@ -52,6 +52,10 @@ Zie [bronnenregister](bronnen.md). Openbare implementatiecode, VNG-informatiemod
 - [Hergebruik](hergebruik.md): activiteit 3 voorlopig afgerond; geschiktheidstoetsen open.
 - [Registratiearchitectuur](registratiearchitectuur.md): activiteit 4 geaccepteerd.
 - [Conceptueel ontwerp](conceptueel-ontwerp.md) en [voorstellenlog](afwijkingen-en-voorstellen.md): activiteit 5 in uitvoering.
+
+## Modelviewer en integratie
+
+VTB is de tweede zelfstandige toepassing van de [generieke AGM-ontwerpservices en hun visuele doelarchitectuur](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/activiteiten/Subtooling/DOELARCHITECTUUR.md). Er komt geen VTB-specifieke kopie van de viewer of de integratieservice. Zie [publicatie](publicatie/README.md) voor de projectgrens, actuele ontwerpvolwassenheid en publicatieaanpak.
 
 ## Eerstvolgende stap
 
