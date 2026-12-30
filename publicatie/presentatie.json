@@ -66,7 +66,7 @@
       "hergebruik": "Hergebruik",
       "besluiten": "Besluiten en voorstellen",
       "registraties": "Situering",
-      "open-vragen": "Open ontwerp- en besluitvragen",
+      "open-vragen": "Beoordeelde en open ontwerpvragen",
       "scenario-toetsing": "Scenariobeproeving",
       "objecttypen": "Objecttypen",
       "logische-relaties": "Relaties en referenties",
@@ -162,7 +162,11 @@
           "EXT_Z",
           "EXT_PR",
           "OT_BT",
-          "OT_TT"
+          "OT_TT",
+          "OT_TS"
+        ],
+        [
+          "OT_UW"
         ]
       ]
     },
@@ -196,7 +200,11 @@
           "OT_TT",
           "EXT_P",
           "EXT_Z",
-          "EXT_PR"
+          "EXT_PR",
+          "OT_TS"
+        ],
+        [
+          "OT_UW"
         ]
       ]
     },

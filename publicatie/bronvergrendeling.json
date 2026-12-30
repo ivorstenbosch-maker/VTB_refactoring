@@ -1,16 +1,16 @@
 {
-  "broncommit": "72dd862cea6f3162d3ca155b7a15dec109ad7e5b",
   "bestanden": {
-    "publicatie/leesindex.json": "6f72f8c375a989c62dff1ec5d593a4beb3881025abc1579ed462f8cf245e9b73",
-    "conceptueel-ontwerp.md": "457b85a1c63cb7627dbadda2563d98d7371ce40d0c372d8b15a3e660e16236c0",
-    "afwijkingen-en-voorstellen.md": "8247ec21214e4524bbe280c48f9a7513f76cee8ae6b419556d8b126ef59c83b7",
+    "README.md": "d626a824f9711785045bc33758d2b728bf77056cd7e68616352149347a8b6466",
+    "afwijkingen-en-voorstellen.md": "38f3210a1150ae17414115c922e97e4490f0c0d90e400bb7aa3cfdad35496697",
     "behoeften.md": "e342a2fc4e3e7c681f9b8650dd7c5b3b0c8dcf0c34c6a9a41b4ced0af048ceb8",
-    "registratiearchitectuur.md": "fdfeebb51814324a24b04e0493470e91ea9cd447a2dde28ccbd2c94b6a118b1a",
-    "kennisbasis.md": "f0bdb911b454b9c450a720cd798932f1ec6a264d0a25d9600a27d65f608724ca",
-    "hergebruik.md": "0239200e23c47c240d18d5180f5e2ece0f8929a85680fe4a2aba43e988df150b",
-    "toetsing/scenariobeproeving.md": "2d0471a00cd11361a7f12a5c8daedf3977d35100244df25497cc85f3589104e1",
-    "bronnen.md": "6b516f1b85e1c2ed97ec1976297eb5f302ee5dae714e97eeeced1d6be2316ad6",
-    "publicatie/logisch-ontwerp-leesweergave.md": "f5f9fe8a8a01db199482276857db8de72693f71ce662b7ca9054ddf1e890fd9a",
-    "README.md": "06f7537329a95cbab47ba7570629b98012eee43b479a15a6efeb45da2f66e6fb"
-  }
+    "bronnen.md": "66c229423d68e4645dae34ea02543045793691aee588e212bfc022c4856a07a8",
+    "conceptueel-ontwerp.md": "aef0f94732fd77e405318a4e1459457c604e018fd2d17d33fc29945c1364f61a",
+    "hergebruik.md": "f663d2de0d9ba61715611c0d2d745295326bac8f96986a8bd6dd91ba17bda7b6",
+    "kennisbasis.md": "200b42949ae9dd3a4909e7e5fae3b0bbf30d034e9943afac54708769443aa042",
+    "publicatie/leesindex.json": "3330932ddb9f0d74a3ee1c97580a463fac03a2e2f9311ce9afc7f19e8d855f0e",
+    "publicatie/logisch-ontwerp-leesweergave.md": "a31ead71c0f906b9b6e5eab517abadf06b2dd58c7be2875c65a904fa41f1038f",
+    "registratiearchitectuur.md": "f66d406655718fba017e6d3f8cb1f5c740f8ca3bbdc3a0355c1de589126ca634",
+    "toetsing/scenariobeproeving.md": "b315f6db0dc26b7a8483ecd48ad1b2e39e2eb541c429a0edd4c8b8195db5c43d"
+  },
+  "broncommit": "838cb8d5984e7d3bf4e98a9e757e6f24889562d9"
 }
