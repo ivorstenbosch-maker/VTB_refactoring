@@ -4,13 +4,14 @@
     "afwijkingen-en-voorstellen.md": "38f3210a1150ae17414115c922e97e4490f0c0d90e400bb7aa3cfdad35496697",
     "behoeften.md": "e342a2fc4e3e7c681f9b8650dd7c5b3b0c8dcf0c34c6a9a41b4ced0af048ceb8",
     "bronnen.md": "66c229423d68e4645dae34ea02543045793691aee588e212bfc022c4856a07a8",
-    "conceptueel-ontwerp.md": "aef0f94732fd77e405318a4e1459457c604e018fd2d17d33fc29945c1364f61a",
+    "conceptueel-ontwerp.md": "81f87c8507e830869aaef7fd931ab74022656c15fd5ef76cf7f080a17c958f1f",
     "hergebruik.md": "f663d2de0d9ba61715611c0d2d745295326bac8f96986a8bd6dd91ba17bda7b6",
     "kennisbasis.md": "200b42949ae9dd3a4909e7e5fae3b0bbf30d034e9943afac54708769443aa042",
-    "publicatie/leesindex.json": "3330932ddb9f0d74a3ee1c97580a463fac03a2e2f9311ce9afc7f19e8d855f0e",
-    "publicatie/logisch-ontwerp-leesweergave.md": "a31ead71c0f906b9b6e5eab517abadf06b2dd58c7be2875c65a904fa41f1038f",
+    "publicatie/feedbackafhandeling.json": "b76f59ab72c164ca6b78d893f787d1f7302fc3a9e1399c11ab2b834e8dd973ec",
+    "publicatie/leesindex.json": "81674e3901e20422e8ca361deac2eeb9091c131f02d79680b60c67e5afc0bbb0",
+    "publicatie/logisch-ontwerp-leesweergave.md": "e1915008a8833a4722589227cbe05669fc59c6298155dc1bac9fbc875e6fa81b",
     "registratiearchitectuur.md": "f66d406655718fba017e6d3f8cb1f5c740f8ca3bbdc3a0355c1de589126ca634",
     "toetsing/scenariobeproeving.md": "b315f6db0dc26b7a8483ecd48ad1b2e39e2eb541c429a0edd4c8b8195db5c43d"
   },
-  "broncommit": "838cb8d5984e7d3bf4e98a9e757e6f24889562d9"
+  "broncommit": "a73e9bdb11da9411224a9de444105799dc8387db"
 }

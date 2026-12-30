@@ -4,12 +4,13 @@
   "titel": "VTB — registratieviewer",
   "project": "vtb",
   "projectmap": "..",
-  "broncommit": "838cb8d5984e7d3bf4e98a9e757e6f24889562d9",
-  "bronbasis": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/838cb8d5984e7d3bf4e98a9e757e6f24889562d9",
+  "broncommit": "a73e9bdb11da9411224a9de444105799dc8387db",
+  "bronbasis": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/a73e9bdb11da9411224a9de444105799dc8387db",
   "uitvoer": "../index.html",
   "bronnen": {
     "leesindex": "leesindex.json"
   },
   "presentatiebestand": "presentatie.json",
-  "bronvergrendeling": "bronvergrendeling.json"
+  "bronvergrendeling": "bronvergrendeling.json",
+  "feedbackafhandeling": "feedbackafhandeling.json"
 }
