@@ -1,0 +1,37 @@
+classDiagram
+direction LR
+class OT_V["Verzoek"]
+OT_V : Verzoekstatus : VerzoekstatusWaarde [1]
+class OT_T["Taak"]
+OT_T : Taakstatus : TaakstatusWaarde [1]
+OT_T : Verplicht karakter : Boolean [open]
+class OT_B["Bericht"]
+OT_B : Berichtstatus : BerichtstatusWaarde [1]
+class OT_VT["VerzoekType"]
+class OT_TT["TaakType"]
+class OT_BT["BerichtType"]
+class EXT_P["Partij"]
+<<extern>> EXT_P
+class EXT_Z["Zaak"]
+<<extern>> EXT_Z
+class EXT_PR["Product"]
+<<extern>> EXT_PR
+class EXT_D["Document"]
+<<extern>> EXT_D
+OT_V --> OT_VT : typering
+OT_V --> "0..*" EXT_Z : rechtstreeks ontstane Zaken
+OT_V --> EXT_P : afnemer
+OT_V --> EXT_P : indiener
+OT_V --> EXT_D : bijbehorend document
+OT_T --> OT_TT : typering
+OT_T --> EXT_Z : Zaakcontext
+OT_T --> EXT_PR : Productcontext
+OT_T --> EXT_P : geadresseerde
+OT_B --> OT_BT : typering
+OT_B --> "1" EXT_P : geadresseerde
+OT_B --> EXT_Z : Zaakcontext
+OT_B --> EXT_PR : Productcontext
+OT_B --> EXT_D : bijbehorend document
+OT_B --> OT_V : informeert over Verzoek
+OT_B --> OT_T : informeert over Taak
+OT_B --> OT_B : corrigeert of vult aan

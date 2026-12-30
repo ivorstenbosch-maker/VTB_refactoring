@@ -19,7 +19,7 @@ Bovenstaande beschrijft de voorlopige casusopzet, niet reeds gevalideerde casusk
 
 ## Werkwijze en status
 
-**Status: activiteit 5 — conceptueel ontwerpen; kern van Verzoek, Taak en Bericht geaccepteerd, samenhang nog te beproeven.**
+**Status: activiteit 5 — scenariobeproeving uitgevoerd als analytische walkthrough; activiteit 6 — eerste logisch ontwerp in uitwerking, ter beoordeling. De kernbesluiten blijven geaccepteerd; nieuwe beslisvragen zijn open.**
 
 Volg dezelfde [acht iteratieve ontwerpactiviteiten](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/README.md#richtinggevende-hoofdstructuur) en hetzelfde architectuurkader als de eerste praktijkproef. Begin met [activiteit 1](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/activiteiten/01-input-beoordelen.md): identificeer relevante bestaande bronnen en hun status, erken geldige kennis en bepaal alleen de lacunes die eerstvolgende ontwerpbeslissingen belemmeren.
 
@@ -51,7 +51,8 @@ Zie [bronnenregister](bronnen.md). Openbare implementatiecode, VNG-informatiemod
 - [Behoeften](behoeften.md): activiteit 2 voorlopig afgerond.
 - [Hergebruik](hergebruik.md): activiteit 3 voorlopig afgerond; geschiktheidstoetsen open.
 - [Registratiearchitectuur](registratiearchitectuur.md): activiteit 4 geaccepteerd.
-- [Conceptueel ontwerp](conceptueel-ontwerp.md) en [voorstellenlog](afwijkingen-en-voorstellen.md): activiteit 5 in uitvoering.
+- [Conceptueel ontwerp](conceptueel-ontwerp.md), [voorstellenlog](afwijkingen-en-voorstellen.md) en [scenariobeproeving](toetsing/scenariobeproeving.md): activiteit 5 in uitvoering; analytische walkthrough afgerond.
+- [Logisch ontwerp](ontwerp/logisch-ontwerp.yaml): activiteit 6 gestart; eerste voorlopige specificatie zonder technische keuzes.
 
 ## Modelviewer en integratie
 
@@ -59,7 +60,7 @@ VTB is de tweede zelfstandige toepassing van de [generieke AGM-ontwerpservices e
 
 ## Eerstvolgende stap
 
-Beproef de samenhang met scenario’s voor aanvragen, procesinitiatie, termijnoverschrijding, vertegenwoordiging, formele mededelingen en correcties. ‘Kanaaloverstijgende leesstatus’ blijft voorlopig; bulkmailing valt buiten scope. Activiteiten 6–8 zijn nog niet uitgevoerd.
+Beoordeel de [scenariobeproeving en beslisvragen](toetsing/scenariobeproeving.md) en de [eerste logische ontwerpbron](ontwerp/logisch-ontwerp.yaml). Activiteit 6 is gestart; geen eindacceptatie. ‘Kanaaloverstijgende leesstatus’ blijft voorlopig; bulkmailing valt buiten scope. Activiteiten 7–8 zijn nog niet uitgevoerd.
 
 ## VTB-viewer
 

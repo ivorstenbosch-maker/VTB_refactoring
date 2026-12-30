@@ -25,12 +25,27 @@
         ]
       ],
       [
-        "Ontwerp",
+        "Conceptueel ontwerp",
         [
           "registraties",
           "samenhang",
           "besluiten",
-          "modellen",
+          "scenario-toetsing"
+        ]
+      ],
+      [
+        "Logisch ontwerp — voorlopig",
+        [
+          "objecttypen",
+          "logische-relaties",
+          "logische-operaties",
+          "logische-uitwerking",
+          "modellen"
+        ]
+      ],
+      [
+        "Beoordeling",
+        [
           "open-vragen"
         ]
       ],
@@ -38,7 +53,6 @@
         "Nog uit te werken",
         [
           "api",
-          "objecttypen",
           "specificaties"
         ]
       ]
@@ -52,7 +66,12 @@
       "hergebruik": "Hergebruik",
       "besluiten": "Besluiten en voorstellen",
       "registraties": "Situering",
-      "open-vragen": "Open ontwerpvragen"
+      "open-vragen": "Open ontwerp- en besluitvragen",
+      "scenario-toetsing": "Scenariobeproeving",
+      "objecttypen": "Objecttypen",
+      "logische-relaties": "Relaties en referenties",
+      "logische-operaties": "Logische operaties",
+      "logische-uitwerking": "Datatypes en ontwerpstandaard"
     }
   },
   "paginaActiviteiten": {
@@ -66,10 +85,12 @@
       3
     ],
     "open-vragen": [
-      5
+      5,
+      6
     ],
     "modellen": [
-      5
+      5,
+      6
     ],
     "besluiten": [
       4,
@@ -77,15 +98,35 @@
     ],
     "samenhang": [
       5
+    ],
+    "scenario-toetsing": [
+      5
+    ],
+    "objecttypen": [
+      6
+    ],
+    "logische-relaties": [
+      6
+    ],
+    "logische-operaties": [
+      6
+    ],
+    "logische-uitwerking": [
+      6
     ]
   },
   "beschrijvingen": {
     "bronkennis": "Bronregistratie, bronbeoordeling en vergelijking met bestaande modellen. Dit is geen acceptatie van bestaande implementatie.",
     "behoeften": "De zes geaccepteerde behoeften uit de consolidatie van activiteit 2. De bron onderscheidt nog geen afzonderlijke registratie- en handelingsbehoeften; de viewer dwingt die splitsing niet af.",
     "hergebruik": "Aangewezen hergebruik en open geschiktheidsonderzoeken; geen technische koppelingen.",
-    "open-vragen": "Nog te onderzoeken en te beproeven ontwerpvragen, met originele bronverwijzing.",
+    "open-vragen": "Bestaande open ontwerpvragen en elf nieuwe besluitvragen uit scenariobeproeving. De architect beoordeelt nieuwe betekenisvolle keuzes.",
     "besluiten": "Geaccepteerde VTB-besluiten, architectuurprincipes en voorstellen voor MijnServices. Voorlopige voorstellen blijven afzonderlijk herkenbaar.",
-    "samenhang": "Het actuele conceptuele ontwerp. De kernweergave en levenscycli komen uit de bestaande bron; de formele kardinaliteiten en het logische ontwerp zijn nog niet uitgewerkt."
+    "samenhang": "Het geaccepteerde conceptuele kernmodel en de levenscycli. Scenariobeproeving en logische uitwerking zijn afzonderlijk en voorlopig.",
+    "scenario-toetsing": "Zes fictieve scenario’s analytisch getoetst aan de bestaande bronnen; geen uitvoerende validatie of eindacceptatie.",
+    "objecttypen": "Voorlopige, technologieonafhankelijke objectrepresentaties. Onbekende attributen en architectuurkwalificaties zijn open.",
+    "logische-relaties": "Voorlopige relaties met bekende kardinaliteiten; open waarden worden niet ingevuld.",
+    "logische-operaties": "Voorlopige gegevenshandelingen met voorwaarden en resultaat; geen API-ontwerp.",
+    "logische-uitwerking": "Waardelijsten en gerichte ontwerpstandaardtoets; geen volledige profielvalidatie."
   },
   "diagramlayout": {
     "vtb-kernmodel": {
@@ -106,6 +147,24 @@
     }
   },
   "teksten": {
-    "outputStatus": "Nog niet uitgewerkt — activiteiten 6–8"
+    "outputStatus": "Nog niet beschikbaar — activiteiten 7–8 volgen"
+  },
+  "meta": {
+    "paginas": [
+      "regels",
+      "besluiten",
+      "handelingen",
+      "scenario-toetsing",
+      "logische-relaties",
+      "logische-operaties",
+      "logische-uitwerking",
+      "open-vragen"
+    ],
+    "kolommen": {
+      "scenario-toetsing": "Scenario en toetsing",
+      "logische-relaties": "Betekenis en kardinaliteit",
+      "logische-operaties": "Resultaat en voorwaarden",
+      "open-vragen": "Beslisvraag en voorstel"
+    }
   }
 }
