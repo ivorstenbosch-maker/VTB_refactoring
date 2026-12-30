@@ -1,0 +1,15 @@
+{
+  "viewercontract": "1.0",
+  "outputcontract": "markdown-leesindex-1.0",
+  "titel": "VTB — registratieviewer",
+  "project": "vtb",
+  "projectmap": "..",
+  "broncommit": "54bfe7faab4137491a4c4c42bd57e4cd478d7c14",
+  "bronbasis": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14",
+  "uitvoer": "../index.html",
+  "bronnen": {
+    "leesindex": "leesindex.json"
+  },
+  "presentatiebestand": "presentatie.json",
+  "bronvergrendeling": "bronvergrendeling.json"
+}
