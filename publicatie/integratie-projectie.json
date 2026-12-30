@@ -1,0 +1,1843 @@
+{
+  "schema": "agm.integratieprojectie/1.0",
+  "project": "vtb",
+  "broncommit": "54bfe7faab4137491a4c4c42bd57e4cd478d7c14",
+  "bronmanifest": {
+    "publicatie/leesindex.json": {
+      "pad": "publicatie/leesindex.json",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/publicatie/leesindex.json",
+      "sha256": "f97f608fff545472440311f7394019142841391c0aeae48bbabbe212eb30d07e"
+    },
+    "conceptueel-ontwerp.md": {
+      "pad": "conceptueel-ontwerp.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md",
+      "sha256": "457b85a1c63cb7627dbadda2563d98d7371ce40d0c372d8b15a3e660e16236c0"
+    },
+    "afwijkingen-en-voorstellen.md": {
+      "pad": "afwijkingen-en-voorstellen.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md",
+      "sha256": "8247ec21214e4524bbe280c48f9a7513f76cee8ae6b419556d8b126ef59c83b7"
+    },
+    "behoeften.md": {
+      "pad": "behoeften.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md",
+      "sha256": "e342a2fc4e3e7c681f9b8650dd7c5b3b0c8dcf0c34c6a9a41b4ced0af048ceb8"
+    },
+    "registratiearchitectuur.md": {
+      "pad": "registratiearchitectuur.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md",
+      "sha256": "fdfeebb51814324a24b04e0493470e91ea9cd447a2dde28ccbd2c94b6a118b1a"
+    },
+    "kennisbasis.md": {
+      "pad": "kennisbasis.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md",
+      "sha256": "f0bdb911b454b9c450a720cd798932f1ec6a264d0a25d9600a27d65f608724ca"
+    },
+    "hergebruik.md": {
+      "pad": "hergebruik.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md",
+      "sha256": "0239200e23c47c240d18d5180f5e2ece0f8929a85680fe4a2aba43e988df150b"
+    },
+    "README.md": {
+      "pad": "README.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/README.md",
+      "sha256": "bc45826bbb7f6f07ad1730466b6f7291015afaebe1a259714303aeb0e96d4faa"
+    },
+    "bronnen.md": {
+      "pad": "bronnen.md",
+      "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md",
+      "sha256": "6b516f1b85e1c2ed97ec1976297eb5f302ee5dae714e97eeeced1d6be2316ad6"
+    }
+  },
+  "bouw": {
+    "servicecode_sha256": "676db79f9da85818b111da3577139adf31d674d4b9853033eeb3de0b5039f714",
+    "bouwomgeving": {
+      "python": "3.12.16",
+      "zlib": "1.4",
+      "graphviz": "dot - graphviz version 2.42.4 (0)"
+    },
+    "service": "AGM compacte modelviewer 1.0",
+    "outputcontract": "markdown-leesindex-1.0",
+    "bronvergrendeling_sha256": "943a591fb2ca0f818aa0eeaa66ff35c3d032b7d27de73dc394bb85b5a3110bb1",
+    "presentatie_sha256": "a2bbcae6ca8acf4199a9da0cd15d91e4114c88b174f0820d549526f0a8a53afc",
+    "config_sha256": "11ff3999a45e075cb149b8821f65537bad03d987090b2aae5314da0879d44b5c"
+  },
+  "model": {
+    "status": "Status: activiteit 5 — conceptueel ontwerpen; kern van Verzoek, Taak en Bericht geaccepteerd, samenhang nog te beproeven.",
+    "kern": "De architecturale visie omvat betekenisvolle interacties tussen zelfstandig opererende deelnemers aan dienstverlening. De actuele ontwerpscope is beperkt tot externe dienstverlening aan inwoners en ondernemingen. Gemachtigden en bewindvoerders zijn inbegrepen. Taken kunnen ook gericht zijn aan samenwerkingspartners in de stad. Verzoeken kunnen vanuit een bestaand proces andere dienstverlening initiëren, bijvoorbeeld werkdienstverlening vanuit een uitkeringsaanvraag. Generieke technische componentinteracties, interne medewerkerstaken en interne dienstverlening vallen buiten de actuele scope. De bredere visie is geen aanvullende ontwerpeis.",
+    "documents": [
+      {
+        "name": "publicatie/leesindex.json",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/publicatie/leesindex.json"
+      },
+      {
+        "name": "conceptueel-ontwerp.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md"
+      },
+      {
+        "name": "afwijkingen-en-voorstellen.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md"
+      },
+      {
+        "name": "behoeften.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md"
+      },
+      {
+        "name": "registratiearchitectuur.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md"
+      },
+      {
+        "name": "kennisbasis.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md"
+      },
+      {
+        "name": "hergebruik.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md"
+      },
+      {
+        "name": "README.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/README.md"
+      },
+      {
+        "name": "bronnen.md",
+        "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md"
+      }
+    ]
+  },
+  "records": [
+    {
+      "kind": "begrip",
+      "id": "Verzoek",
+      "name": "Verzoek",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L9",
+      "status": "Geaccepteerd kernmodel",
+      "detail": {
+        "tekst": "Een tot een overheidsorganisatie gerichte vraag of aanspraak om een bepaalde beslissing, handeling of reactie te verkrijgen.",
+        "details": {
+          "Conceptuele verdieping": "Bevestigd: onderscheid tussen afnemer (voor wie dienstverlening wordt gevraagd), indiener (wie het verzoek kenbaar maakt) en procesmatige herkomst (vanuit welke bestaande dienstverlening het verzoek is geïnitieerd). Een procescomponent wordt niet kunstmatig als Partij geregistreerd. Vertegenwoordigingsrelaties blijven bij OpenKlant. Zie AV-03.\n\nBevestigd: de oorspronkelijke opgave is na indiening inhoudelijk onveranderlijk. Correcties en aanvullingen vinden plaats binnen verdere dienstverlening; intrekking verandert de levenscyclus, niet de oorspronkelijke opgave. Relaties, verwerkingsfeiten en levenscyclusgegevens kunnen zich ontwikkelen. Zie AV-04. Concrete correctiemechanismen, statussen en opslagvormen nog niet vastgesteld.\n\n### VerzoekType\nZelfstandig referentieconcept binnen VTB: specificatie van de aard van een Verzoek en de vast te leggen informatie. Versiebeheer ondersteunt reconstructie van de toepasselijke specificatie. Eventuele relaties met ProductType en ZaakType zijn niet identiteitsbepalend. Zie AV-05.\n\n### Functionele levenscyclus Verzoek\nGeregistreerd: initiatie nog niet afgehandeld. Verwerkt: initiatie afgehandeld, onafhankelijk van de verdere dienstverlening. Het afhandelende proces bepaalt of Zaken ontstaan; VTB registreert dit resultaat. Zie AV-06."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L9",
+        "modelgebruik": "informatieconcept",
+        "sha256": "6b1d6e85ef0f8b67cb950ed80b09924c26581cca03205374ea956b48e6fed086"
+      }
+    },
+    {
+      "kind": "begrip",
+      "id": "Taak",
+      "name": "Taak",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L12",
+      "status": "Geaccepteerd kernmodel",
+      "detail": {
+        "tekst": "Een welomschreven en afgebakende hoeveelheid werk dat iemand doet of moet doen, horende bij een ZAAK of betrekking hebbende op een PRODUCT.",
+        "details": {
+          "TaakType en uitvoeringswijze": "Geaccepteerd (AV-08): TaakType wordt primair bepaald door de inhoudelijke aard van de gevraagde handeling, niet door het uitvoeringsmechanisme. Uitvoeringswijze wordt afzonderlijk gemodelleerd. Bijvoorbeeld gegevens aanvullen versus formulier, leges voldoen versus betaalvoorziening. Of uitvoeringswijze een zelfstandig concept, kenmerk of relatie is, blijft open."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L12",
+        "modelgebruik": "informatieconcept",
+        "sha256": "a935fd1b054a6da50d2646fa4651bfcdeaab9822402c3e85df915c15f6a65c5f"
+      }
+    },
+    {
+      "kind": "begrip",
+      "id": "Bericht",
+      "name": "Bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L15",
+      "status": "Geaccepteerd voor VTB (AV-01)",
+      "detail": {
+        "tekst": "Een zelfstandig vastgelegde mededeling van een overheidsorganisatie aan een burger, bedrijf of instelling, waarin informatie en/of documenten worden aangeboden.",
+        "details": {
+          "Bronafwijking": "Bronafwijking AV-01, geaccepteerd voor VTB. Externe begrippen worden niet opnieuw gedefinieerd."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L15",
+        "modelgebruik": "informatieconcept",
+        "sha256": "5cf310da453e0fae2617ccaf1431f7f6d43905939e3cc871e1f50b7e8ef77d48"
+      }
+    },
+    {
+      "kind": "begrip",
+      "id": "Taakstatus",
+      "name": "Taakstatus",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L79",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Een aanduiding van de stand van zaken van een TAAK met betrekking tot de uitvoering van de gevraagde handeling.",
+        "details": {
+          "Waarom": "**Motivatie:** Uitvoering onderscheiden van beoordeling en verwerking."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L79",
+        "modelgebruik": "context",
+        "sha256": "c3c26295c131ec3cdd61e43cc86aa41adeb9c69da115d5c07b2608920b74245a"
+      }
+    },
+    {
+      "kind": "behoefte",
+      "id": "B-VTB-01",
+      "name": "Initiatie dienstverlening",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L60",
+      "status": "Geaccepteerde consolidatie",
+      "detail": {
+        "tekst": "Initiatie van dienstverlening zelfstandig kunnen vastleggen en beschikbaar stellen.",
+        "details": {
+          "Scope": "Binnen externe dienstverlening aan inwoners en ondernemingen bestaat behoefte aan zelfstandig vastleggen, beschikbaar stellen en volgen van betekenisvolle interacties, onafhankelijk van interactiekanalen en procesimplementatie. Doelen: dienstverlening, choreografie en reconstrueerbaarheid.",
+          "Statusgrondslag": "Deze consolidatie vervangt de eerdere kandidaatformuleringen als actuele behoeftebasis; bevestigde scope en uitgangspunten hierboven blijven gelden. Activiteit 2 kan gericht worden heropend bij nieuwe inzichten."
+        },
+        "bronpad": "behoeften.md",
+        "bronveld": "L60 / kolom 2",
+        "sha256": "7a79ffccd7fd7e295ff8d1ebca6053a6b88cb66fb321436d2f0f1923ded95c01"
+      }
+    },
+    {
+      "kind": "behoefte",
+      "id": "B-VTB-02",
+      "name": "Gevraagde handelingen",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L61",
+      "status": "Geaccepteerde consolidatie",
+      "detail": {
+        "tekst": "Gevraagde handelingen, toepasselijke voorwaarden en uitvoering daarvan kenbaar kunnen maken en vastleggen.",
+        "details": {
+          "Scope": "Binnen externe dienstverlening aan inwoners en ondernemingen bestaat behoefte aan zelfstandig vastleggen, beschikbaar stellen en volgen van betekenisvolle interacties, onafhankelijk van interactiekanalen en procesimplementatie. Doelen: dienstverlening, choreografie en reconstrueerbaarheid.",
+          "Statusgrondslag": "Deze consolidatie vervangt de eerdere kandidaatformuleringen als actuele behoeftebasis; bevestigde scope en uitgangspunten hierboven blijven gelden. Activiteit 2 kan gericht worden heropend bij nieuwe inzichten."
+        },
+        "bronpad": "behoeften.md",
+        "bronveld": "L61 / kolom 2",
+        "sha256": "9e57d896db65da54e5dc416ef0a0882c13745c50e4c2a0508abe2ad13380cf10"
+      }
+    },
+    {
+      "kind": "behoefte",
+      "id": "B-VTB-03",
+      "name": "Inhoudelijke mededelingen",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L62",
+      "status": "Geaccepteerde consolidatie",
+      "detail": {
+        "tekst": "Inhoudelijke mededelingen onafhankelijk van communicatiekanaal kunnen vastleggen en beschikbaar stellen.",
+        "details": {
+          "Scope": "Binnen externe dienstverlening aan inwoners en ondernemingen bestaat behoefte aan zelfstandig vastleggen, beschikbaar stellen en volgen van betekenisvolle interacties, onafhankelijk van interactiekanalen en procesimplementatie. Doelen: dienstverlening, choreografie en reconstrueerbaarheid.",
+          "Statusgrondslag": "Deze consolidatie vervangt de eerdere kandidaatformuleringen als actuele behoeftebasis; bevestigde scope en uitgangspunten hierboven blijven gelden. Activiteit 2 kan gericht worden heropend bij nieuwe inzichten."
+        },
+        "bronpad": "behoeften.md",
+        "bronveld": "L62 / kolom 2",
+        "sha256": "f12b769f20f68059d5178b07acfbd2c3e442443af345b9d97f82f3b45ff456e4"
+      }
+    },
+    {
+      "kind": "behoefte",
+      "id": "B-VTB-04",
+      "name": "Choreografie",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L63",
+      "status": "Geaccepteerde consolidatie",
+      "detail": {
+        "tekst": "Zelfstandig opererende componenten in staat stellen te reageren op betekenisvolle interacties en veranderingen daarin.",
+        "details": {
+          "Scope": "Binnen externe dienstverlening aan inwoners en ondernemingen bestaat behoefte aan zelfstandig vastleggen, beschikbaar stellen en volgen van betekenisvolle interacties, onafhankelijk van interactiekanalen en procesimplementatie. Doelen: dienstverlening, choreografie en reconstrueerbaarheid.",
+          "Statusgrondslag": "Deze consolidatie vervangt de eerdere kandidaatformuleringen als actuele behoeftebasis; bevestigde scope en uitgangspunten hierboven blijven gelden. Activiteit 2 kan gericht worden heropend bij nieuwe inzichten."
+        },
+        "bronpad": "behoeften.md",
+        "bronveld": "L63 / kolom 2",
+        "sha256": "ec8629ea27ce344e81e4566a65abae91032facbf88306174fd62361fa653c30a"
+      }
+    },
+    {
+      "kind": "behoefte",
+      "id": "B-VTB-05",
+      "name": "Kanaalonafhankelijke toegang",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L64",
+      "status": "Geaccepteerde consolidatie",
+      "detail": {
+        "tekst": "Geadresseerden via verschillende interactiekanalen toegang bieden tot voor hen relevante informatie.",
+        "details": {
+          "Scope": "Binnen externe dienstverlening aan inwoners en ondernemingen bestaat behoefte aan zelfstandig vastleggen, beschikbaar stellen en volgen van betekenisvolle interacties, onafhankelijk van interactiekanalen en procesimplementatie. Doelen: dienstverlening, choreografie en reconstrueerbaarheid.",
+          "Statusgrondslag": "Deze consolidatie vervangt de eerdere kandidaatformuleringen als actuele behoeftebasis; bevestigde scope en uitgangspunten hierboven blijven gelden. Activiteit 2 kan gericht worden heropend bij nieuwe inzichten."
+        },
+        "bronpad": "behoeften.md",
+        "bronveld": "L64 / kolom 2",
+        "sha256": "c49e25c8649305839a4001cb10af1b84b2c6fce8d183ba6821aad4351c55992b"
+      }
+    },
+    {
+      "kind": "behoefte",
+      "id": "B-VTB-06",
+      "name": "Reconstructie en informatiebeheer",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L65",
+      "status": "Geaccepteerde consolidatie",
+      "detail": {
+        "tekst": "Betekenisvolle interacties kunnen reconstrueren en overeenkomstig hun dienstverleningscontext beheren.",
+        "details": {
+          "Scope": "Binnen externe dienstverlening aan inwoners en ondernemingen bestaat behoefte aan zelfstandig vastleggen, beschikbaar stellen en volgen van betekenisvolle interacties, onafhankelijk van interactiekanalen en procesimplementatie. Doelen: dienstverlening, choreografie en reconstrueerbaarheid.",
+          "Statusgrondslag": "Deze consolidatie vervangt de eerdere kandidaatformuleringen als actuele behoeftebasis; bevestigde scope en uitgangspunten hierboven blijven gelden. Activiteit 2 kan gericht worden heropend bij nieuwe inzichten."
+        },
+        "bronpad": "behoeften.md",
+        "bronveld": "L65 / kolom 2",
+        "sha256": "8f05acc4b70736a3f5a792c08b1ab8abf83cfbf2f6054b8d5f9d537796a27269"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "BR-V-01",
+      "name": "De oorspronkelijke opgave blijft na indiening ongewijzigd.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L65",
+      "status": "Conceptuele uitwerking",
+      "detail": {
+        "tekst": "",
+        "details": {
+          "Context": "Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L65 / kolom 2",
+        "sha256": "d584faaa0fb4485469ebbb6dfc54c8d695accea5afd1b3e6e439d3ea83db4bf3"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "BR-V-02",
+      "name": "Herhaalde aanbieding van dezelfde interactie leidt niet tot een tweede Verzoek; inhoudelijke gelijkheid alleen bepaalt de identiteit niet.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L66",
+      "status": "Conceptuele uitwerking",
+      "detail": {
+        "tekst": "",
+        "details": {
+          "Context": "Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L66 / kolom 2",
+        "sha256": "3c56dcf2d08f7c733cffebbe50280fd1c9e6b5457defc40919fb8bd0683511e4"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "BR-V-03",
+      "name": "Bij verwerking wordt vastgesteld of het Verzoek tot Zaken heeft geleid.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L67",
+      "status": "Conceptuele uitwerking",
+      "detail": {
+        "tekst": "",
+        "details": {
+          "Context": "Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L67 / kolom 2",
+        "sha256": "fa765998851d5019783a0cc49c9d017e89f75a7e7687f15e72a9300348186dee"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "BR-V-04",
+      "name": "Alle rechtstreeks uit het Verzoek ontstane Zaken worden gerelateerd; nul, één of meerdere zijn toegestaan. Indirecte vervolgzaken vallen buiten deze relatie.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L68",
+      "status": "Conceptuele uitwerking",
+      "detail": {
+        "tekst": "",
+        "details": {
+          "Context": "Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L68 / kolom 2",
+        "sha256": "cb1bafbfb7bea840186417a71801bb0ca17477386852470013d47d17613f4d2b"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "BR-V-05",
+      "name": "Verzoekverwerking staat los van de verdere levenscyclus van ontstane Zaken.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L69",
+      "status": "Conceptuele uitwerking",
+      "detail": {
+        "tekst": "",
+        "details": {
+          "Context": "Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L69 / kolom 2",
+        "sha256": "7c36356f4921bc1d4ee730fbc8b44decc9770c83ff07b5198944bef4f2f4af19"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "taak-bericht",
+      "name": "Iedere taak gaat gepaard met een bericht. Motivering: bij het uitzetten van een taak moet de organisatie zich inspannen om de geadresseerde daarvan op de hoogte te stellen. Dit is soms wettelijk verplicht en altijd wenselijk. Het principe geldt ook voor vrijwillige taken; de precieze toepassing op vertegenwoordiging en samenwerkingspartners, cardinaliteit in omgekeerde richting, moment van beschikbaarstelling en bewijs van kennisgeving zijn nog niet uitgewerkt. Een bericht is niet hetzelfde als een kennisgeving of bewijs van ontvangst.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L30",
+      "status": "Bevestigd ontwerpprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "behoeften.md",
+        "bronveld": "L30",
+        "sha256": "4740f7d9496d7fd9341a5a05812f511180907bd27bf87413c7881df66f9f3a0f"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "taak-beschikbaarstelling",
+      "name": "Een taak mag pas beschikbaar worden gesteld aan de geadresseerde wanneer een bijbehorend bericht beschikbaar is. Succesvolle attendering is geen voorwaarde voor beschikbaarstelling; wettelijke kennisgevingsverplichtingen blijven afzonderlijk relevant.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L36",
+      "status": "Bevestigd",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "behoeften.md",
+        "bronveld": "L36",
+        "sha256": "9ac636a4eb92e40b8e463a0092c5f9e3231ab45c0d7186e8be0ca322fe43825e"
+      }
+    },
+    {
+      "kind": "bedrijfsregel",
+      "id": "informatiebeheer",
+      "name": "Voor Verzoeken, Taken en Berichten wordt informatiebeheer in beginsel bepaald door de dienstverleningscontext waarin het object ontstaat, met een afzonderlijke regel waar geen passende context bestaat. Functionele levenscyclus en informatiebeheerlevenscyclus zijn onderscheiden. Geen gemeenschappelijk supertype, concrete bewaartermijnen, selectiegrondslagen of regels voor meerdere contexten vastgesteld.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L53",
+      "status": "Bevestigd gemeenschappelijk principe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "behoeften.md",
+        "bronveld": "L53",
+        "sha256": "58a7a0fa41778513555ac06be8ff829f543f9bf6827b653dc1d89f7691c99400"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "kernmodel",
+      "name": "Kernmodel: Verzoek, Taak, Bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L6",
+      "status": "Geaccepteerd kernmodel",
+      "detail": {
+        "tekst": "Drie zelfstandige informatiegehelen (kandidaat-aggregates): Verzoek, Taak en Bericht. Geen gemeenschappelijk supertype vooralsnog; gedeelde betekenis wordt als dimensies onderzocht. Definitieve aggregate-grenzen en formele kardinaliteiten volgen later.",
+        "details": {
+          "Verantwoordelijkheden": "Zaak, Product, Partij en Document zijn extern. Het diagram is niet uitputtend. Gemeenschappelijke dimensies: identiteit, typering, partijbetrokkenheid, interactie-inhoud, dienstverleningscontext, functionele levenscyclus, informatiebeheer en choreografie. Verdieping volgt."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L6",
+        "diagram": "vtb-kernmodel",
+        "sha256": "95040ed7333c2a484c2afc338ab2d49f1521a28acd311ef2a5fbcc78fa067b34"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "verzoek",
+      "name": "Verzoek — partijbetrokkenheid en onveranderlijkheid",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L46-L48",
+      "status": "Bevestigd",
+      "detail": {
+        "tekst": "Bevestigd: onderscheid tussen afnemer (voor wie dienstverlening wordt gevraagd), indiener (wie het verzoek kenbaar maakt) en procesmatige herkomst (vanuit welke bestaande dienstverlening het verzoek is geïnitieerd). Een procescomponent wordt niet kunstmatig als Partij geregistreerd. Vertegenwoordigingsrelaties blijven bij OpenKlant. Zie AV-03.\n\nBevestigd: de oorspronkelijke opgave is na indiening inhoudelijk onveranderlijk. Correcties en aanvullingen vinden plaats binnen verdere dienstverlening; intrekking verandert de levenscyclus, niet de oorspronkelijke opgave. Relaties, verwerkingsfeiten en levenscyclusgegevens kunnen zich ontwikkelen. Zie AV-04. Concrete correctiemechanismen, statussen en opslagvormen nog niet vastgesteld.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L46-L48",
+        "sha256": "9afa0364f0de2a8a4d2840f1d4a7f4c8710e5edcb891f809923a05ef8a3efc38"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "verzoektype",
+      "name": "VerzoekType",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L51",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Zelfstandig referentieconcept binnen VTB: specificatie van de aard van een Verzoek en de vast te leggen informatie. Versiebeheer ondersteunt reconstructie van de toepasselijke specificatie. Eventuele relaties met ProductType en ZaakType zijn niet identiteitsbepalend. Zie AV-05.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L51",
+        "sha256": "5f661427516e87dba037e1857dd986e266086cc45cc017761b878c47ee8201b1"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "verzoek-levenscyclus",
+      "name": "Verzoek — functionele levenscyclus",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L54",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Geregistreerd: initiatie nog niet afgehandeld. Verwerkt: initiatie afgehandeld, onafhankelijk van de verdere dienstverlening. Het afhandelende proces bepaalt of Zaken ontstaan; VTB registreert dit resultaat. Zie AV-06.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L54",
+        "sha256": "dca1c4b29da2d9cac21d9c978442ab5405bacbf3f13328780926d4a7782edcad"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "taaktype",
+      "name": "TaakType en uitvoeringswijze",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L75",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Geaccepteerd (AV-08): TaakType wordt primair bepaald door de inhoudelijke aard van de gevraagde handeling, niet door het uitvoeringsmechanisme. Uitvoeringswijze wordt afzonderlijk gemodelleerd. Bijvoorbeeld gegevens aanvullen versus formulier, leges voldoen versus betaalvoorziening. Of uitvoeringswijze een zelfstandig concept, kenmerk of relatie is, blijft open.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L75",
+        "sha256": "366e65940c01f1f506384400a756a1d40943c5457ae39178b1b246b1a0652c31"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "taak-levenscyclus",
+      "name": "Taak — functionele levenscyclus",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L129",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Geregistreerd → Open zodra Bericht beschikbaar is; Geregistreerd kan ook naar Ingetrokken. Open → Uitgevoerd, Niet uitgevoerd of Ingetrokken. Betekenisvolle wijziging kan Open behouden. Uitvoering wordt geregistreerd op basis van bevoegd gemeld uitvoeringsfeit, onafhankelijk van uitvoeringswijze.",
+        "details": {
+          "Open ontwerpvraag": "Technische invulling en precieze vergelijking met bestaande implementatie nog open. Bij iedere beslissing wordt een korte motivatie vastgelegd."
+        },
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L129",
+        "sha256": "fa30978d0fcfc9e54acd9ed191b1fce4e56acd576aff13dba1d052a8888d1dc3"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "taak-bericht-samenhang",
+      "name": "Samenhang Taken en Berichten",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/behoeften.md#L33",
+      "status": "Bevestigde functionele behoefte",
+      "detail": {
+        "tekst": "Alle vier situaties zijn functioneel wenselijk: één taak met één bericht, één taak met meerdere berichten (bijvoorbeeld herinneringen), meerdere taken met één samenhangend bericht en een bericht zonder taak. Het berichtprincipe geldt voor alle geadresseerden. Dit is een functionele behoefte, nog geen formele cardinaliteitsregel. Afwijking van de eerder onderzochte MijnTaken-beperking tot maximaal één taak per bericht moet bij ontsluiting worden onderzocht. Moment van beschikbaarstelling en bewijs van kennisgeving blijven open.",
+        "details": {},
+        "bronpad": "behoeften.md",
+        "bronveld": "L33",
+        "sha256": "f2bec8fcff6af163d2649680c288efa32d5bc98343d46e9fff013d48c37dc02b"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "bericht-levenscyclus",
+      "name": "Bericht — functionele levenscyclus",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L167",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Geregistreerd → Beschikbaar. Bericht blijft in beginsel beschikbaar; correctie vervangt het origineel niet. Informatiebeheer en toegangsbeperkingen staan los van functionele status.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L167",
+        "sha256": "417007ca0e7a6be36a46520a705413e0d532e99ecd0ad5340c7ccada51d265a4"
+      }
+    },
+    {
+      "kind": "conceptuele samenhang",
+      "id": "berichttype",
+      "name": "BerichtType en kandidaatstructuur",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L190",
+      "status": "Kandidaatstructuur; activiteit 5",
+      "detail": {
+        "tekst": "BerichtType specificeert aard en vast te leggen informatie. Onderwerp, oorspronkelijke mededeling, documentreferenties en contextrelaties vormen de kandidaatstructuur. De volgende stap is scenario-beproeving binnen activiteit 5; geen formele eindacceptatie.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L190",
+        "sha256": "54da16156156a0932cce38cadb193f2bfaacf874c719963fdf0a6695e285aed6"
+      }
+    },
+    {
+      "kind": "registratie",
+      "id": "VTB",
+      "name": "VTB — Verzoeken, Taken en Berichten",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L6",
+      "status": "Consolidatie geaccepteerd",
+      "detail": {
+        "tekst": "VTB bewaakt de bedrijfsregels die inherent zijn aan betekenis, samenhang en functionele levenscyclus van de eigen informatieobjecten. Dienstverleningsinhoudelijke beslissingen, uitvoering en beoordeling van resultaten behoren tot het dienstverleningsproces. VTB registreert vastgestelde of gemelde taakuitvoering.",
+        "details": {
+          "Doel": "Verzoeken, Taken en Berichten worden ondergebracht in één zelfstandige, ontkoppelde registratiecomponent, zodat deze als (micro)service onafhankelijk kan worden doorontwikkeld. Binnen de component blijven de drie logisch onderscheiden.",
+          "Functionele autonomie": "VTB bewaakt de bedrijfsregels die inherent zijn aan betekenis, samenhang en functionele levenscyclus van de eigen informatieobjecten. Dienstverleningsinhoudelijke beslissingen, uitvoering en beoordeling van resultaten behoren tot het dienstverleningsproces. VTB registreert vastgestelde of gemelde taakuitvoering.",
+          "Afbakening": "Binnen VTB: Verzoeken, Taken, Berichten, oorspronkelijke interactie-inhoud, interactiespecifieke betrokkenheid, VTB-typen, functionele levenscycli en beschikbaarstelling, betekenisvolle gebeurtenissen, objectgebonden regels en relaties met dienstverleningscontext. Buiten VTB: dienstverleningsprocessen, onderliggende domeinfeiten, partijgegevens, vertegenwoordiging, adresserings- en kanaalgegevens, contactmomenten, documentregistratie, verzending en attendering, juridische grondslagen en coördinatie van archivering. Openstaande hergebruiksvragen blijven gericht heropenbaar.",
+          "Choreografie": "VTB maakt betekenisvolle veranderingen in zijn informatieobjecten kenbaar. Afnemende componenten bepalen zelfstandig of en hoe zij reageren. VTB is geen centrale procesregisseur. Eventcatalogus en technische aflevermechanismen nog niet ontworpen.",
+          "Realisatierichting": "**Reikwijdte:** één registratiecomponent en logisch onderscheid zijn bindend; een gemeenschappelijk conceptueel supertype, gedeelde regels, relaties, API-indeling en interne technische structuur volgen niet uit dit besluit en blijven ontwerpvragen.",
+          "Open vragen": "Bulkmailing is een afzonderlijke capability, voorlopig buiten scope van VTB (AV-26). Motivatie: collectieve communicatie en schaalvraagstukken mogen het kernmodel niet onnodig compliceren. Positionering en eventuele samenhang blijven open; geen besluit over een aparte component."
+        },
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L6",
+        "samenhang": [
+          {
+            "id": "OpenKlant",
+            "naam": "OpenKlant",
+            "tekst": "OpenKlant is aangewezen voor partijen (ook vertegenwoordigers en samenwerkingspartners), contactgegevens, vertegenwoordigingsrelaties en contactmomenten. VTB registreert de interactiespecifieke betrokkenheid. Verdere uitwerking van partijidentificatie en vertegenwoordiging is geparkeerd op aanwijzing van de architect. Geschiktheid van concrete specificaties is nog niet getoetst.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L6"
+          },
+          {
+            "id": "Zaak",
+            "naam": "Zaakregistratie",
+            "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9"
+          },
+          {
+            "id": "Product",
+            "naam": "Productregistratie",
+            "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9"
+          },
+          {
+            "id": "DRC",
+            "naam": "Documentenregistratie (DRC)",
+            "tekst": "DRC (Documentenregistratiecomponent) is de aangewezen authentieke registratie voor documenten bij VTB. VTB registreert de betekenisvolle betrokkenheid. Authentieke bron van gestructureerde aanvraaginhoud blijft open.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L12"
+          }
+        ],
+        "samenhang_vanuit": [],
+        "bronnen": [
+          {
+            "naam": "Doel",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L10"
+          },
+          {
+            "naam": "Functionele autonomie",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L6"
+          },
+          {
+            "naam": "Afbakening",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L29"
+          },
+          {
+            "naam": "Choreografie",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L9"
+          },
+          {
+            "naam": "Realisatierichting",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L16"
+          },
+          {
+            "naam": "Open vragen",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L32"
+          }
+        ],
+        "sha256": "9dd989b88cf81cdf778ba24a9e9f705a561d2a1500df9806dc1de70190dcf952"
+      }
+    },
+    {
+      "kind": "registratie",
+      "id": "OpenKlant",
+      "name": "OpenKlant",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L6",
+      "status": "Aangewezen; specificaties nog niet getoetst",
+      "detail": {
+        "tekst": "OpenKlant is aangewezen voor partijen (ook vertegenwoordigers en samenwerkingspartners), contactgegevens, vertegenwoordigingsrelaties en contactmomenten. VTB registreert de interactiespecifieke betrokkenheid. Verdere uitwerking van partijidentificatie en vertegenwoordiging is geparkeerd op aanwijzing van de architect. Geschiktheid van concrete specificaties is nog niet getoetst.",
+        "details": {
+          "Afbakening": "VTB is verantwoordelijk voor functionele beschikbaarstelling van eigen objecten. Adressering en kanalen behoren tot OpenKlant; VTB bevat uitsluitend verwijzingen naar de relevante informatie. Interactiecomponenten presenteren beschikbare informatie; toegangs- en vertegenwoordigingsvoorzieningen bepalen bevoegdheid. Verzending en attendering behoren tot communicatievoorzieningen, contactmomenten tot OpenKlant. Geen concrete verwijzingsstructuur, kanaalkeuze of technische autorisatie ontworpen."
+        },
+        "bronpad": "hergebruik.md",
+        "bronveld": "L6",
+        "samenhang": [],
+        "samenhang_vanuit": [
+          {
+            "id": "VTB",
+            "naam": "VTB — Verzoeken, Taken en Berichten",
+            "tekst": "OpenKlant is aangewezen voor partijen (ook vertegenwoordigers en samenwerkingspartners), contactgegevens, vertegenwoordigingsrelaties en contactmomenten. VTB registreert de interactiespecifieke betrokkenheid. Verdere uitwerking van partijidentificatie en vertegenwoordiging is geparkeerd op aanwijzing van de architect. Geschiktheid van concrete specificaties is nog niet getoetst.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L6"
+          }
+        ],
+        "bronnen": [
+          {
+            "naam": "Afbakening",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L12"
+          }
+        ],
+        "sha256": "61c5d2d40f6d1db60c04dac061f5f1a3756a385caba1e3ec1676128b6a2c5d0b"
+      }
+    },
+    {
+      "kind": "registratie",
+      "id": "Zaak",
+      "name": "Zaakregistratie",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9",
+      "status": "Aangewezen contextregistratie",
+      "detail": {
+        "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+        "details": {
+          "Open vragen": "Een generieke archiveringsvoorziening coördineert archivering over registraties heen op basis van relaties tussen Verzoeken, Taken, Berichten en de Zaak. Dit is een generiek platformpatroon. Bij Verzoeken en Berichten zonder Zaak kent de archiveringsvoorziening de toepasselijke termijnen. Geen eigen termijncatalogus in VTB verondersteld. Uitwerking van productcontext zonder zaak, meerdere contexten en technische uitvoering blijft open."
+        },
+        "bronpad": "hergebruik.md",
+        "bronveld": "L9",
+        "samenhang": [],
+        "samenhang_vanuit": [
+          {
+            "id": "VTB",
+            "naam": "VTB — Verzoeken, Taken en Berichten",
+            "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9"
+          }
+        ],
+        "bronnen": [
+          {
+            "naam": "Open vragen",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L24"
+          }
+        ],
+        "sha256": "59b700049d57e1bef7c0fec5a20adeca9a02359d7443b0bf04a64c7d69c196bc"
+      }
+    },
+    {
+      "kind": "registratie",
+      "id": "Product",
+      "name": "Productregistratie",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9",
+      "status": "Aangewezen contextregistratie",
+      "detail": {
+        "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+        "details": {
+          "Open vragen": "Een generieke archiveringsvoorziening coördineert archivering over registraties heen op basis van relaties tussen Verzoeken, Taken, Berichten en de Zaak. Dit is een generiek platformpatroon. Bij Verzoeken en Berichten zonder Zaak kent de archiveringsvoorziening de toepasselijke termijnen. Geen eigen termijncatalogus in VTB verondersteld. Uitwerking van productcontext zonder zaak, meerdere contexten en technische uitvoering blijft open."
+        },
+        "bronpad": "hergebruik.md",
+        "bronveld": "L9",
+        "samenhang": [],
+        "samenhang_vanuit": [
+          {
+            "id": "VTB",
+            "naam": "VTB — Verzoeken, Taken en Berichten",
+            "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9"
+          }
+        ],
+        "bronnen": [
+          {
+            "naam": "Open vragen",
+            "url": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L24"
+          }
+        ],
+        "sha256": "2ae055d617d57a1b127711a8fea273898e65bb62b56fcf64a6f181ef47d74b80"
+      }
+    },
+    {
+      "kind": "registratie",
+      "id": "DRC",
+      "name": "Documentenregistratie (DRC)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L12",
+      "status": "Aangewezen authentieke registratie",
+      "detail": {
+        "tekst": "DRC (Documentenregistratiecomponent) is de aangewezen authentieke registratie voor documenten bij VTB. VTB registreert de betekenisvolle betrokkenheid. Authentieke bron van gestructureerde aanvraaginhoud blijft open.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L12",
+        "samenhang": [],
+        "samenhang_vanuit": [
+          {
+            "id": "VTB",
+            "naam": "VTB — Verzoeken, Taken en Berichten",
+            "tekst": "DRC (Documentenregistratiecomponent) is de aangewezen authentieke registratie voor documenten bij VTB. VTB registreert de betekenisvolle betrokkenheid. Authentieke bron van gestructureerde aanvraaginhoud blijft open.",
+            "bron": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L12"
+          }
+        ],
+        "bronnen": [],
+        "sha256": "821b43051c7cbb2add1e7efc1be756eeed429289afca6458ac089118dcb9dd76"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AD-VTB-01",
+      "name": "Eén zelfstandige VTB-registratie",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L10",
+      "status": "Bindend bevestigd",
+      "detail": {
+        "tekst": "Verzoeken, Taken en Berichten worden ondergebracht in één zelfstandige, ontkoppelde registratiecomponent, zodat deze als (micro)service onafhankelijk kan worden doorontwikkeld. Binnen de component blijven de drie logisch onderscheiden.",
+        "details": {
+          "Waarom": "**Motivering:** iedere extra registratie betekent een extra component en extra beheerlast. De afweging tussen ontkoppeling en beheerlast heeft geleid tot één component voor de drie logisch onderscheiden onderdelen.",
+          "Herkomst en status": "**Herkomst en status:** mondelinge toelichting door de gebruiker, bevestigd als bindend op 22 december 2026. Dit is een geaccepteerde reconstructie, niet de oorspronkelijke besluittekst.",
+          "Reikwijdte": "**Reikwijdte:** één registratiecomponent en logisch onderscheid zijn bindend; een gemeenschappelijk conceptueel supertype, gedeelde regels, relaties, API-indeling en interne technische structuur volgen niet uit dit besluit en blijven ontwerpvragen."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L10",
+        "sha256": "128ef93ea2209e424c0582d7416875e35b1eda9f64c85584c7824ba775eb2da5"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-01",
+      "name": "Eén ontkoppelde registratie met drie logisch onderscheiden onderdelen.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L20",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L20 / kolom 2",
+        "sha256": "71c01d32c5748aaaf50694b40c74861b64a9eca01df75be0c053de5ae324e753"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-02",
+      "name": "Authentieke registratie van interactieobjecten en oorspronkelijke interactie-inhoud.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L21",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L21 / kolom 2",
+        "sha256": "def183d3d4710e2c542e241bdcc2159f973358099965f556f257362a695595c2"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-03",
+      "name": "Zelfstandige bewaking van objectgebonden bedrijfsregels en levenscycli.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L22",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L22 / kolom 2",
+        "sha256": "babadb03028bdc31abb1b680f0e043d926cc180e0ab6d490039c56b25f6e0fb3"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-04",
+      "name": "Geen verantwoordelijkheid voor dienstverleningsinhoudelijke besluitvorming.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L23",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L23 / kolom 2",
+        "sha256": "f4fecb51e9d663a3232e278d20d1af15a04f29c513885ea215f3efefa6aa4fa3"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-05",
+      "name": "Choreografie door het kenbaar maken van betekenisvolle gebeurtenissen.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L24",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L24 / kolom 2",
+        "sha256": "27895ca8071b99a63ff3e589a4ac4b562242d2ecca72c7ecb487e5d6025701bc"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-06",
+      "name": "Hergebruik van authentieke informatie uit andere registraties.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L25",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L25 / kolom 2",
+        "sha256": "ae49f45be4bd866e043e91382dc683e21cd32644983a45df0bcdc81674988c1e"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-07",
+      "name": "Kanaalonafhankelijke registratie en functionele beschikbaarstelling.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L26",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L26 / kolom 2",
+        "sha256": "a0459d74cf34948bbb461c6f7be7d786ed955bcb73ea70d64f413ed46ee538ae"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AP-VTB-08",
+      "name": "Contextafhankelijk, registratieoverstijgend informatiebeheer.",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L27",
+      "status": "Geaccepteerd architectuurprincipe",
+      "detail": {
+        "tekst": "",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L27 / kolom 2",
+        "sha256": "5911742887c3fb886cfe5f25e60f9e8c97ea9484d56db08ba7bc56fb77db43a5"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-01",
+      "name": "Definitie Bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L36-L44",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** Bedrijfsobjecten en definities MijnServices – CONCEPT, p. 1 en 7 (aangeleverd DOCX).\n\n**Bestaande definitie:** Digitale post dat een overheidsorganisatie naar een burger, bedrijf of instelling stuurt, waarin informatie en/of documenten worden aangeboden die de burger, het bedrijf of de instelling in de persoonlijke digitale postbus ontvangt.\n\n**Geaccepteerd voorstel:** zie [Bericht](conceptueel-ontwerp.md#bericht).\n\n**Motivering:** de persoonlijke digitale postbus is een ontsluitingskanaal, geen wezenlijk kenmerk van het authentieke Bericht. Zie AP-VTB-02 en AP-VTB-07 in [registratiearchitectuur.md](registratiearchitectuur.md). Het onderscheid tussen mededeling, beschikbaarstelling, verzending en contactmoment blijft behouden.\n\n**Gevolg:** kanaalonafhankelijke definitie voor VTB; voorstel voor MijnServices, nog niet extern afgestemd.",
+        "details": {
+          "Status MijnServices": "Voorstel, nog niet ingediend"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L36-L44",
+        "sha256": "41d9e7669453c720d3f643edda8252765203f3df00146c30173ea80d4426d6f0"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-02",
+      "name": "Definitie Taakstatus",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L72-L74",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Een aanduiding van de stand van zaken van een TAAK met betrekking tot de uitvoering van de gevraagde handeling.\n\n**Motivatie:** Uitvoering onderscheiden van beoordeling en verwerking.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L72-L74",
+        "sha256": "35f5ffed1069fd5c3e6e23ec0a170bc5e0e85ab3b12ee4040a05eb2f8c44c1a1"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-03",
+      "name": "Partijbetrokkenheid en procesmatige herkomst Verzoek",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L53",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** OpenVTB alfa, eerder onderzochte verzoekmodellen met initiator en mede-initiator; zie kennisbasis.md. **Voorstel:** onderscheid afnemer, indiener en procesmatige herkomst; zie conceptueel-ontwerp.md. **Motivering:** vertegenwoordiging en procesoverstijgende initiatie zonder procescomponent als Partij. Precieze vergelijking met bestaande rollen nog te verdiepen; geen bewezen implementatietekortkoming.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L53",
+        "sha256": "b3742dc7346f9a7f56d8d844358a68e1ec2e3720092dba10fa98b567fe2d7e85"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-04",
+      "name": "Onveranderlijkheid oorspronkelijke opgave",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L56",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** geaccepteerde behoefte aan reconstrueerbaarheid en AP-VTB-02; OpenVTB verzoekmodel als hergebruikkandidaat. **Voorstel:** oorspronkelijke opgave na indiening inhoudelijk onveranderlijk; zie conceptueel-ontwerp.md. **Motivering:** onderscheid tussen oorspronkelijke interactie en latere verwerking. **Gevolg:** correcties, aanvullingen en intrekking overschrijven de oorspronkelijke opgave niet. Of bestaande implementatie dit al afdwingt is nog niet onderzocht; geen bewezen afwijking.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L56",
+        "sha256": "6f422d61c7b3451b33d66579b0de82d3529a7000c18993f8340841d2b0c2ff46"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-05",
+      "name": "Zelfstandig VerzoekType",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L59",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** OpenVTB alfa, VerzoekType met versies en schema. **Voorstel:** behoud zelfstandig type en versieerbaarheid; externe ProductType- en ZaakType-relaties zijn niet identiteitsbepalend. **Motivering:** verschillende verzoeken rond hetzelfde product en reconstructie van oorspronkelijke opgave. **Aard:** behoud en verduidelijking; geen bewezen afwijking.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L59",
+        "sha256": "9d82cc89082c18f20a30a11a572351d446e7a2fb883338e28174620595171761"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-06",
+      "name": "Verzoekverwerking en ontstane Zaken",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L62",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** OpenVTB alfa, geregistreerd/verwerkt en optionele contextrelatie. **Voorstel:** behoud eenvoudige levenscyclus; verwerking betreft initiatie, niet dienstverlening. Stel bij verwerking vast of Zaken ontstonden en relateer alle rechtstreeks ontstane Zaken (nul, één of meerdere). **Motivering:** reconstructie en ontkoppeling van initiatie en afhandeling. **Gevolg:** expliciete bedrijfsregels; precieze vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L62",
+        "sha256": "a5a160eca9a6ffcc23b243c5e41d921cf26f68823adea984c7db3099d1c30735"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-07",
+      "name": "Idempotentie Verzoek",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L65",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** architectuurprincipes en bevestigde ontwerpkeuze. **Voorstel:** herhaalde aanbieding van dezelfde interactie creëert geen tweede Verzoek; inhoudelijk identieke zelfstandige interacties mogen afzonderlijk bestaan. **Motivering:** betrouwbare ontkoppelde registratie zonder inhoudelijke beoordeling van dubbele aanvragen door VTB. **Gevolg:** technische uitwerking later; bestaande implementatie nog niet getoetst.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L65",
+        "sha256": "ef0fc4d1f11012108ab67d08dca7eb578d69cada565c1a2d9c2bc249fe487b83"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-08",
+      "name": "Aard Taak versus uitvoeringswijze",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L68",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "**Bron:** OpenVTB alfa, formulier-, betaal- en URL-taken; eerdere vergelijking in kennisbasis.md. **Voorstel:** TaakType primair baseren op de inhoudelijke aard van de gevraagde handeling; uitvoeringswijze afzonderlijk modelleren. **Motivering:** doel en middel onderscheiden en kanaalonafhankelijkheid ondersteunen. **Gevolg:** herbeoordeling van bestaande specialisaties; precieze modellering en vergelijking met implementatie nog open. **Status:** geaccepteerd voor VTB; MijnServices te beoordelen.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L68",
+        "sha256": "a0d3c6237eeb47a39a5120cab537a99078aff4d26338ca1c6181effa9e96abf0"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-09",
+      "name": "Individuele voorwaarden",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L77-L79",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Verplicht karakter, concrete termijn en toepasselijke rechtsgevolgen betreffen de individuele Taak; het proces bepaalt deze, VTB maakt ze kenbaar.\n\n**Motivatie:** Voorwaarden hangen af van dienstverleningscontext.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L77-L79",
+        "sha256": "87cd4722766e90236fbae87f3ace288e006fb802670f430d200b06154c2d069b"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-10",
+      "name": "Procesverwerking",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L82-L84",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Uitgevoerd blijft taakstatus; afzonderlijk verwerkingsfeit wordt door het proces teruggemeld na verwerking. Event Taak uitgevoerd maakt uitvoering kenbaar; terugmelding is geen technische ontvangstbevestiging.\n\n**Motivatie:** Reconstrueerbare choreografie zonder procesverantwoordelijkheid over te nemen.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L82-L84",
+        "sha256": "cb10251c5993918c041b1ae1806d5d4fec556053a9d24cb00a4badf1815de7db"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-11",
+      "name": "Uitvoeringsinhoud",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L87-L89",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "VTB bewaart oorspronkelijke uitvoeringsopgave; externe authentieke gegevens via referenties, onder meer OpenKlant en DRC. Betalingenregistratie blijft kandidaat.\n\n**Motivatie:** Reconstructie zonder duplicatie.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L87-L89",
+        "sha256": "7a7356254cb0479472d8656b7945f74bc0e025dc6bb8ab3ed8d91a4bd80c9030"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-12",
+      "name": "Atomiciteit",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L92-L94",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Een Taak heeft één betekenisvol uitvoeringsresultaat; onafhankelijk uitvoerbare handelingen zijn afzonderlijke Taken; geen deelstatus.\n\n**Motivatie:** Eenvoudige zelfstandige levenscyclus.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L92-L94",
+        "sha256": "91ea1b76e25ed4a4b9c02485f9a661488eae1d38098f47881f1fa340d2afb44f"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-13",
+      "name": "Openstelling",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L97-L99",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Beschikbaarstelling en openstelling vallen samen; geen afzonderlijk aanvangsmoment zonder behoefte.\n\n**Motivatie:** Noodzakelijkheidsprincipe.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L97-L99",
+        "sha256": "79a3cf80e85fbf9262d237c677a2c8115afbae00843f64601de654cb6a22b19f"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-14",
+      "name": "Termijnoverschrijding",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L102-L104",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "VTB stelt termijnoverschrijding vast en maakt deze kenbaar; proces bepaalt gevolgen; geen automatische sluiting.\n\n**Motivatie:** Feit onderscheiden van dienstverleningsbesluit.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L102-L104",
+        "sha256": "0f1ed6aeed27d13ebd41cb538e4d55949ad6f72e4d0f27d6e05f417867bf355f"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-15",
+      "name": "Identiteit",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L107-L109",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Wezenlijk andere handeling of geadresseerde vereist intrekking en nieuwe Taak; voorwaarden en uitvoeringswijze kunnen wijzigen met behoud van historie.\n\n**Motivatie:** Continuïteit en reconstructie.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L107-L109",
+        "sha256": "a08c1a9d8056b78dfc1d27013a12765aae8e1680eb70dacaa7ebebf8f852139f"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-16",
+      "name": "Bericht bij wijziging",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L112-L114",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Iedere voor geadresseerde betekenisvolle wijziging gaat gepaard met Bericht; proces bepaalt inhoud, VTB bewaakt samenhang.\n\n**Motivatie:** Actieve informatie over gewijzigde voorwaarden.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L112-L114",
+        "sha256": "49ff6801f5091983bba7f7ef1fa63526b78e5e07cebfce5aedf31c0636290069"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-17",
+      "name": "Consistente overgang",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L117-L119",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Betekenisvolle wijziging wordt effectief met beschikbaarstelling bijbehorend Bericht; succesvolle verzending of kennisneming is geen voorwaarde.\n\n**Motivatie:** Voorkom tegenstrijdige actuele informatie.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L117-L119",
+        "sha256": "cfa8ad9cf777deec1d15c0929d6dd4a5edcdb3b5ec9f61af2f605f9cf40cc188"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-18",
+      "name": "Levenscyclus en uitvoeringsvaststelling",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L122-L124",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Geregistreerd → Open zodra Bericht beschikbaar is; Geregistreerd kan ook naar Ingetrokken. Open → Uitgevoerd, Niet uitgevoerd of Ingetrokken. Betekenisvolle wijziging kan Open behouden. Uitvoering wordt geregistreerd op basis van bevoegd gemeld uitvoeringsfeit, onafhankelijk van uitvoeringswijze.\n\n**Motivatie:** Generieke ontkoppelde registratie en expliciet onderscheid tussen registratie en openstelling.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L122-L124",
+        "sha256": "165d0420a506c4f2a9ea0133d4809877b7980db6598d847f68264c5a4eea6c4f"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-19",
+      "name": "Geadresseerde en ontvanger",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L130-L133",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "VTB registreert de inhoudelijke geadresseerde; daadwerkelijke ontvangers en contactmomenten worden in OpenKlant vastgelegd. Vertegenwoordiging blijft bij OpenKlant.\n\n**Motivatie:** Eén authentieke mededeling kan aan meerdere bevoegde ontvangers via verschillende kanalen worden verstrekt zonder duplicatie.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L130-L133",
+        "sha256": "2aa3af67b54f527774e400a51c059ab6a2db02165d04362082b72d6c74fbbd04"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-20",
+      "name": "Onveranderlijkheid Bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L136-L139",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Na beschikbaarstelling blijft de inhoud onveranderd. Correcties en aanvullingen zijn nieuwe Berichten met waar nodig een relatie naar het oorspronkelijke Bericht. Herhaalde verzending gebruikt hetzelfde Bericht en een nieuw Contactmoment.\n\n**Motivatie:** Behoud van authentieke communicatiehistorie.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L136-L139",
+        "sha256": "c32545132f668de6b06d69baa07d6ef6666f2a14fd930b3d142feafe26d3878c"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-21",
+      "name": "Handelingsperspectief en Taak",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L142-L145",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Bericht kan handelingsperspectief bevatten; zelfstandige registratie en opvolging van concrete gevraagde handelingen vindt uitsluitend via Taak plaats.\n\n**Motivatie:** Voorkomen van overlappende verantwoordelijkheden.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L142-L145",
+        "sha256": "2bc541764e2976c3e90e8a98b6742fcf8e58fa3f6ac5a683c9d2dab3900a9d90"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-22",
+      "name": "Communicatievoorwaarden",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L148-L151",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "VTB maakt inhoudelijk noodzakelijke communicatievoorwaarden kenbaar; de communicatievoorziening bepaalt geschikte concrete kanalen. Kanaalvoorkeur en adressering blijven bij OpenKlant.\n\n**Motivatie:** Kanaalonafhankelijkheid zonder verlies van inhoudelijke communicatie-eisen.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L148-L151",
+        "sha256": "e4fa681b8d9ad685c7fdc5cf74c43e0a9d5d5156d71fc7c355eda0021c2c1118"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-23",
+      "name": "‘Kanaaloverstijgende leesstatus’",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L154-L157",
+      "status": "Voorlopig",
+      "detail": {
+        "tekst": "Voorlopige kandidaat: leesstatus per Bericht en Partij in VTB, onafhankelijk van presentatiekanaal. Geen bewijs van kennisneming of juridisch feit. Niet definitief in kernmodel; persoonsgebonden versus vertegenwoordigde partij, autorisatie en synchronisatie nog te onderzoeken.\n\n**Motivatie:** Consistente gebruikerservaring; meerwaarde afwegen tegen aanzienlijke complexiteit.\n**Status:** Voorlopig; geen definitieve modelkeuze; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L154-L157",
+        "sha256": "50b24a22804194a61157985a2cbde749c148b7a2b33951df1ffdbf1eb82313fa"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-24",
+      "name": "Levenscyclus Bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L160-L163",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Geregistreerd → Beschikbaar. Bericht blijft in beginsel beschikbaar; correctie vervangt het origineel niet. Informatiebeheer en toegangsbeperkingen staan los van functionele status.\n\n**Motivatie:** Communicatiehistorie behouden zonder overbodige levenscyclus.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L160-L163",
+        "sha256": "a6884e2899cabbf67c37fb59b114e27ed0d30566dffd8b0c5b6f1548470e479d"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-25",
+      "name": "Eén geadresseerde",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L166-L169",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Precies één inhoudelijke geadresseerde per Bericht; meerdere bevoegde ontvangers mogelijk via contactmomenten.\n\n**Motivatie:** Zelfstandige reconstructie en eenvoud van individuele beschikbaarstelling en informatiebeheer.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L166-L169",
+        "sha256": "5378dca4f615bb07fe0b7a8a48af6181d41db821ce450f0a5761cf303f7ccad5"
+      }
+    },
+    {
+      "kind": "besluit",
+      "id": "AV-26",
+      "name": "Bulkmailing buiten scope",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/afwijkingen-en-voorstellen.md#L172-L175",
+      "status": "Geaccepteerd",
+      "detail": {
+        "tekst": "Bulkmailing is een afzonderlijke capability, voorlopig buiten VTB. Positionering en samenhang blijven open; geen besluit over afzonderlijke registratie of component.\n\n**Motivatie:** Collectieve communicatie en schaalvraagstukken compliceren het kernmodel onnodig.\n**Status:** Geaccepteerd voor VTB; MijnServices te beoordelen. Vergelijking met implementatie nog open.",
+        "details": {
+          "Status MijnServices": "Te beoordelen"
+        },
+        "bronpad": "afwijkingen-en-voorstellen.md",
+        "bronveld": "L172-L175",
+        "sha256": "d02fbb92a43f63674696e116e221d9a127071d5b14588f9918772359cbbc7ecb"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-1",
+      "name": "OpenKlant",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L6",
+      "status": null,
+      "detail": {
+        "tekst": "OpenKlant is aangewezen voor partijen (ook vertegenwoordigers en samenwerkingspartners), contactgegevens, vertegenwoordigingsrelaties en contactmomenten. VTB registreert de interactiespecifieke betrokkenheid. Verdere uitwerking van partijidentificatie en vertegenwoordiging is geparkeerd op aanwijzing van de architect. Geschiktheid van concrete specificaties is nog niet getoetst.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L6",
+        "sha256": "96f21ba4605ad072413509ea67045edbc4a2f0783ef371e9c7aec9b39be2dd39"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-2",
+      "name": "Dienstverleningscontext",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9",
+      "status": null,
+      "detail": {
+        "tekst": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L9",
+        "sha256": "ff8aa4cfb9ef4aa1b720af5863c64af288c1111ff483a8788f1ee472bde3bf05"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-3",
+      "name": "Documenten",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L12",
+      "status": null,
+      "detail": {
+        "tekst": "DRC (Documentenregistratiecomponent) is de aangewezen authentieke registratie voor documenten bij VTB. VTB registreert de betekenisvolle betrokkenheid. Authentieke bron van gestructureerde aanvraaginhoud blijft open.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L12",
+        "sha256": "d94efcbb9238ae63f2a2a7b24d3459fb8a3447135497b3ec52cad3b297573222"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-4",
+      "name": "Betalingen",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L15",
+      "status": null,
+      "detail": {
+        "tekst": "‘Betalingenregistratie’ is een niet-gevalideerde hergebruikkandidaat. Authentieke bron van betalingsgegevens onbekend; geen eigen betalingsregistratie in VTB aangenomen. VTB stelt betaling niet zelf vast.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L15",
+        "sha256": "20cc8a4de5ea15f6982b8989157715e4c2bc4f7530023dbd7e8ad89b1e5a9a8d"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-5",
+      "name": "Typering",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L18",
+      "status": null,
+      "detail": {
+        "tekst": "VTB beheert de eigen VerzoekTypen, TaakTypen en BerichtTypen. Betekenis, eventuele externe typeringsrelaties en uitvoeringsmechanismen volgen bij conceptueel ontwerp.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L18",
+        "sha256": "7a61698556c2cd3371000891e4c1463d669c9e92eccb3f67ad0805c64a8b79f0"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-6",
+      "name": "Juridische grondslag",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L21",
+      "status": null,
+      "detail": {
+        "tekst": "De juridische grondslag wordt vastgelegd bij het overkoepelende dienstverleningsproces en is geen registratiegegeven van VTB. De eerder bevestigde behoefte aan inzicht in aard, toepasselijke rechtsgevolgen en termijn blijft gelden; authentieke vastlegging van concrete rechtsgevolgen nog te bepalen.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L21",
+        "sha256": "f2e3b06414b391478a9752b3af4c9694e21dd428f6e7eb16996ff1a270fac9b0"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-7",
+      "name": "Informatiebeheer",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L24",
+      "status": null,
+      "detail": {
+        "tekst": "Een generieke archiveringsvoorziening coördineert archivering over registraties heen op basis van relaties tussen Verzoeken, Taken, Berichten en de Zaak. Dit is een generiek platformpatroon. Bij Verzoeken en Berichten zonder Zaak kent de archiveringsvoorziening de toepasselijke termijnen. Geen eigen termijncatalogus in VTB verondersteld. Uitwerking van productcontext zonder zaak, meerdere contexten en technische uitvoering blijft open.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L24",
+        "sha256": "65cc5b071905d193b8a618c6b8ca18e3c195014d6a8aee9581e9410fb38b5396"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-8",
+      "name": "MijnServices",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L27",
+      "status": null,
+      "detail": {
+        "tekst": "Bevestigd: VTB-onderzoek, informatiemodel en API vormen input voor MijnServices, niet andersom. MijnTaken en MijnBerichten zijn bronnen van ontwerpkennis en vergelijkingsmateriaal, geen bindend kader voor het interne VTB-model. Geconstateerde verschillen kunnen aanleiding geven tot voorstellen voor MijnServices.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L27",
+        "sha256": "26390e0d78bf63fc58ced659ecfdd1297ef997963f9ef95e2d04a7571842df18"
+      }
+    },
+    {
+      "kind": "hergebruik",
+      "id": "hergebruik-9",
+      "name": "OpenVTB",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L30",
+      "status": null,
+      "detail": {
+        "tekst": "Naast AD-VTB-01 zijn geen aanvullende verplicht te behouden bestaande ontwerpkeuzes opgegeven. Bestaande definities, attributen, relaties, regels en implementatie zijn hergebruikkandidaten; behoud bij geschiktheid voor geaccepteerde behoeften, gericht herontwerp bij afwijking. Eerder in de ontwerpdialoog bevestigde uitgangspunten blijven gelden. Concrete geschiktheidstoetsen zijn nog niet volledig uitgevoerd.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L30",
+        "sha256": "c0217fc31ae5ff4a50288281f4e5dee7c04ed6c7e20cb1ef9416eb13b434789a"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "scenario-beproeving",
+      "name": "Volgende stap — scenario’s",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/README.md#L62",
+      "status": null,
+      "detail": {
+        "tekst": "Beproef de samenhang met scenario’s voor aanvragen, procesinitiatie, termijnoverschrijding, vertegenwoordiging, formele mededelingen en correcties. ‘Kanaaloverstijgende leesstatus’ blijft voorlopig; bulkmailing valt buiten scope. Activiteiten 6–8 zijn nog niet uitgevoerd.",
+        "details": {},
+        "bronpad": "README.md",
+        "bronveld": "L62",
+        "sha256": "37e27d9460dd11eca4e61dfbd21970b8aa100e4ac5ee37c77f4285804638b464"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "leesstatus",
+      "name": "Kanaaloverstijgende leesstatus (AV-23)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L161",
+      "status": "Voorlopig",
+      "detail": {
+        "tekst": "Voorlopige kandidaat: leesstatus per Bericht en Partij in VTB, onafhankelijk van presentatiekanaal. Geen bewijs van kennisneming of juridisch feit. Niet definitief in kernmodel; persoonsgebonden versus vertegenwoordigde partij, autorisatie en synchronisatie nog te onderzoeken.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L161",
+        "sha256": "38e7f102eb879b39515618559682cd1837c9f12f1699899d04e3791e24665b84"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "verzoek-uitwerking",
+      "name": "Verzoek — technische uitwerking en kardinaliteit",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L71",
+      "status": null,
+      "detail": {
+        "tekst": "Idempotentie (AV-07) is een conceptueel principe; technische invulling volgt later. Geen afzonderlijke classificatie van verwerkingsuitkomsten vastgesteld. Formele kardinaliteiten en handelingen volgen bij verdere uitwerking.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L71",
+        "sha256": "434fd13d6bf3dde97bf2ce3b845950b7431fbdb3a85a4658fae7b93fba8574f0"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "taak-uitvoering",
+      "name": "Taak — technische uitwerking en implementatievergelijking",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L133",
+      "status": null,
+      "detail": {
+        "tekst": "Technische invulling en precieze vergelijking met bestaande implementatie nog open. Bij iedere beslissing wordt een korte motivatie vastgelegd.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L133",
+        "sha256": "a29749d6bbeebd9d3337e41d80d9b7bdc4b16bf70d088d820e4efdc09c9ab420"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "uitvoeringswijze",
+      "name": "Taak — modelleringsvorm uitvoeringswijze",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/conceptueel-ontwerp.md#L75",
+      "status": null,
+      "detail": {
+        "tekst": "Geaccepteerd (AV-08): TaakType wordt primair bepaald door de inhoudelijke aard van de gevraagde handeling, niet door het uitvoeringsmechanisme. Uitvoeringswijze wordt afzonderlijk gemodelleerd. Bijvoorbeeld gegevens aanvullen versus formulier, leges voldoen versus betaalvoorziening. Of uitvoeringswijze een zelfstandig concept, kenmerk of relatie is, blijft open.",
+        "details": {},
+        "bronpad": "conceptueel-ontwerp.md",
+        "bronveld": "L75",
+        "sha256": "278a3f72d3d4b0d475ad04c06d6a471693349e7672109df63e04ea78f52fe67d"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "betalingen",
+      "name": "Authentieke bron van betalingen",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L15",
+      "status": null,
+      "detail": {
+        "tekst": "‘Betalingenregistratie’ is een niet-gevalideerde hergebruikkandidaat. Authentieke bron van betalingsgegevens onbekend; geen eigen betalingsregistratie in VTB aangenomen. VTB stelt betaling niet zelf vast.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L15",
+        "sha256": "7360fa6cdf8d1cfc73fa5f3d319c5286157b430dec25d0d0765e1150ecc689a6"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "documenten",
+      "name": "Authentieke bron van gestructureerde aanvraaginhoud",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L12",
+      "status": null,
+      "detail": {
+        "tekst": "DRC (Documentenregistratiecomponent) is de aangewezen authentieke registratie voor documenten bij VTB. VTB registreert de betekenisvolle betrokkenheid. Authentieke bron van gestructureerde aanvraaginhoud blijft open.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L12",
+        "sha256": "17b36e53eb55ce4eb098a4c5d072ba1e2f3a98084506146db86b2850dc9dc092"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "informatiebeheer",
+      "name": "Informatiebeheer bij meerdere contexten",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L24",
+      "status": null,
+      "detail": {
+        "tekst": "Een generieke archiveringsvoorziening coördineert archivering over registraties heen op basis van relaties tussen Verzoeken, Taken, Berichten en de Zaak. Dit is een generiek platformpatroon. Bij Verzoeken en Berichten zonder Zaak kent de archiveringsvoorziening de toepasselijke termijnen. Geen eigen termijncatalogus in VTB verondersteld. Uitwerking van productcontext zonder zaak, meerdere contexten en technische uitvoering blijft open.",
+        "details": {},
+        "bronpad": "hergebruik.md",
+        "bronveld": "L24",
+        "sha256": "46939adf23437363b888c64b5b1bfabad50fd2c10cf22e05313c1cbcc2272dce"
+      }
+    },
+    {
+      "kind": "open vraag",
+      "id": "bulkmailing",
+      "name": "Bulkmailing — positionering",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/registratiearchitectuur.md#L32",
+      "status": null,
+      "detail": {
+        "tekst": "Bulkmailing is een afzonderlijke capability, voorlopig buiten scope van VTB (AV-26). Motivatie: collectieve communicatie en schaalvraagstukken mogen het kernmodel niet onnodig compliceren. Positionering en eventuele samenhang blijven open; geen besluit over een aparte component.",
+        "details": {},
+        "bronpad": "registratiearchitectuur.md",
+        "bronveld": "L32",
+        "sha256": "ff6037491388881a24f8cca3796fe4accbc62e6ea29f089402ce5dfbd01899a4"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B01",
+      "name": "Enterprise Architectuur Common Ground & Platform Dienstverlening (door gebruiker aangeleverde `Enterprisearchitectuur-GPT.md`)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L7",
+      "status": null,
+      "detail": {
+        "tekst": "Richtinggevend architectuurkader; integraal bronbestand in gesprek aangeleverd; niet gekopieerd.",
+        "details": {
+          "Versie/datum of peildatum": "v2.0, oktober 2026, definitief volgens de bron"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L7 / kolom 4",
+        "sha256": "2a411cf0d5a2f59100cc6d4d337a9aa0fa2cde74934d9be6210d03c148ca0b58"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B02",
+      "name": "[Open VTB — Maykin Media](https://github.com/maykinmedia/open-vtb)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L8",
+      "status": null,
+      "detail": {
+        "tekst": "Bestaande implementatie en API-specificaties; **bron van feitelijk ontwerp**, geen bewijs voor gewenste semantiek of acceptatie.",
+        "details": {
+          "Versie/datum of peildatum": "Repository noemt release 0.2.0 d.d. 6 oktober 2026; onderzochte commit `2aca532aaae817e60391a7c8129c63bc05e4c1c1`"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L8 / kolom 4",
+        "sha256": "44ac23e27ab9ac2ea87e432fb0961e9615847bc3e424dcd69d51afa2a7fa5783"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B03",
+      "name": "[VNG MijnTaken ReSpec](https://vng-realisatie.github.io/MijnTaken-Respec/)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L9",
+      "status": null,
+      "detail": {
+        "tekst": "Model voor MijnTaken-ontsluiting; reikwijdte en status onderscheiden van VTB-registratiemodel.",
+        "details": {
+          "Versie/datum of peildatum": "Informatiemodel 0.7.0 d.d. 8 december 2026; onderzochte Git-blob `10c53f52ce0548eb7d13b0dbe428d3940fed923f`"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L9 / kolom 4",
+        "sha256": "4fbf24df97a3dab767b05275df1ef872c5f5d251790d1912d9d6f4f10c680b0d"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B04",
+      "name": "[VNG MijnBerichten ReSpec](https://vng-realisatie.github.io/MijnBerichten-Respec/)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L10",
+      "status": null,
+      "detail": {
+        "tekst": "Door gebruiker aangewezen bron voor MijnBerichten; inhoud via onderliggende Git-bron beoordeeld; versie en publicatiestatus nog controleren.",
+        "details": {
+          "Versie/datum of peildatum": "Onderzochte Git-blob `4c9a9ec6c54d3ffca0ef77fe03b5c9e350645b20`; versie niet vastgesteld"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L10 / kolom 4",
+        "sha256": "1b2d86e7ecbd8cbf68ee818af02c922e147b7304851b98b8cd9767d7e6ba73ce"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B05",
+      "name": "Eindrapport OWC ‘Beproeving Klanten, Taken en Berichten standaarden’ (aangeleverde PDF)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L11",
+      "status": null,
+      "detail": {
+        "tekst": "Kritisch extern onderzoeksrapport met twee eigen toetsingskaders, codebeoordeling en fieldlab; bevindingen onderscheiden van gevalideerde behoeften. Rapport vermeldt uitdrukkelijk dat het geen OWC-standaard en geen juridisch advies is.",
+        "details": {
+          "Versie/datum of peildatum": "v1.0, 21 juli 2026, definitief; onderzochte OpenVTB-peildatum begin april 2026"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L11 / kolom 4",
+        "sha256": "ece07bdd9d2a6869711383cfa819d4ae2209592458275dcc04f45390f62e5d1b"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B06",
+      "name": "‘11. Toegepaste patronen’ (aangeleverde tekstbijlage)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L12",
+      "status": null,
+      "detail": {
+        "tekst": "Platformpatronen voor notificaties, verzoeken, taken, berichten en hun serviceverdeling; herkomst hoofdstuk platformarchitectuur; exacte documentversie nog controleren.",
+        "details": {
+          "Versie/datum of peildatum": "Datum/versie niet vastgesteld"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L12 / kolom 4",
+        "sha256": "7f626b5ee19be06921fd3a2ce0620a39dcc3e91c1007863e440255b430238bb5"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B07",
+      "name": "‘Taken - Wettelijke grondslag en informatiemodellering’ (aangeleverde MD)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L13",
+      "status": null,
+      "detail": {
+        "tekst": "Analyse, ontwerpvoorstellen en open vragen over grondslag, taak/bericht, rechtsgevolg, notificatie, audittrail en status; **niet als juridisch gevalideerd of geaccepteerd ontwerp behandelen**.",
+        "details": {
+          "Versie/datum of peildatum": "Voortschrijdend onderzoek, bevat aanvullingen ‘11-12’; formele versie/status onbekend"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L13 / kolom 4",
+        "sha256": "ece3272c218ad2eb3675051fb1da79c2e31713a26be729e1627891d0f247bc89"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "B08",
+      "name": "Bedrijfsobjecten-definities-MijnServices-CONCEPT.docx (aangeleverd)",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/bronnen.md#L14",
+      "status": null,
+      "detail": {
+        "tekst": "Aangewezen definitiesbron; afwijkingen AV-01 en AV-02. Origineel niet gekopieerd.",
+        "details": {
+          "Versie/datum of peildatum": "Concept"
+        },
+        "bronpad": "bronnen.md",
+        "bronveld": "L14 / kolom 4",
+        "sha256": "5989f31ec208875dfe45bc467ef3898e5e54e43961e14f0a0dd6291709e4c557"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "bronbeoordeling",
+      "name": "Architectuur en patronen",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L7",
+      "status": null,
+      "detail": {
+        "tekst": "De patronen beschrijven functionele samenwerking tussen zelfstandige services, niet alleen technische communicatie. Gemeenschappelijk is het zelfstandig registreren van betekenisvolle informatie vóór verdere verwerking door andere componenten. Dit ondersteunt ontkoppeling van kanalen, processen en registraties.",
+        "details": {
+          "Bronlocaties": "Bronlocaties: B06, hoofdstuk 11, Inleiding en paragrafen Notificatiepatroon, Verzoekenpatroon, Takenpatroon en Berichtenpatroon; overeenkomstige paragrafen B01. B06 overlapt inhoudelijk met B01 en geldt niet als onafhankelijke bevestiging."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L7",
+        "sha256": "b0415e6cadb21a7a472524ec2206ede4522ec3ff925410e16ba873946e9c001d"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie",
+      "name": "Confrontatie bestaande modellen",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L45",
+      "status": null,
+      "detail": {
+        "tekst": "Bronfixatie: B02 [OpenVTB main snapshot](https://github.com/maykinmedia/open-vtb/tree/2aca532aaae817e60391a7c8129c63bc05e4c1c1), modelbestanden onder src/openvtb/components/{verzoeken,taken,berichten}/models.py en constants.py van verzoeken en taken. B03 SIM-MijnTaken.respec.html blob 10c53f52ce0548eb7d13b0dbe428d3940fed923f (model 0.7.0, 8 december 2026); B04 SIM-MijnBerichten.respec.html blob 4c9a9ec6c54d3ffca0ef77fe03b5c9e350645b20. Beide rechtstreeks uit VNG-Realisatie GitHub gelezen; gepubliceerde ReSpec-pagina's niet leesbaar. B05 peildatum begin april 2026, dus geen actuele conformiteitstoets.",
+        "details": {
+          "Beperking": "Beperking: statische modelinspectie, geen volledige serializers, events, filters, tests of runtime onderzocht; geen juridische validatie. Geen modelwijziging. De VNG-modellen zijn ontsluitingsgerichte bronnen, niet automatisch norm voor de interne registratie. AD-VTB-01 blijft bindend."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L45",
+        "sha256": "c5e7d6037bc52258e9f6bd7e74b0527d6e03f9b9955a177b460d619ec1ab99df"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-0",
+      "name": "Verzoek",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L49",
+      "status": null,
+      "detail": {
+        "tekst": "VerzoekType met versies en JSON-schema; aanvraaggegevens, bronkenmerk, initiator/mede-initiator, document, bijlagen, betaling; gerelateerd object optioneel op modelniveau; geregistreerd/verwerkt.",
+        "details": {
+          "Beoordeling / open vraag": "Zelfstandigheid vóór zaak ondersteund op modelniveau. Betekenis verwerkt, ontvangstmoment, vertegenwoordiging, typebeheer en betaling nader bepalen."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L49 / kolom 2",
+        "sha256": "9d793fa4b6f6a29dfb565ebcbebf9c80173e594b032089480299d944c6030aff"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-1",
+      "name": "Taak",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L50",
+      "status": null,
+      "detail": {
+        "tekst": "ExterneTaak met URN geadresseerde, optionele gerelateerde objecten, verplichte einddatum, status open/uitgevoerd/niet uitgevoerd/afgebroken/verwerkt; betaal-, URL- en formuliertaak.",
+        "details": {
+          "Beoordeling / open vraag": "OWC-identificatiekritiek niet zonder meer actueel: URN aanwezig; filtergedrag niet getoetst. Uitvoering en verwerking zijn al onderscheiden als statuswaarden; overgangsregels en beoordeling niet vastgesteld."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L50 / kolom 2",
+        "sha256": "56bafd7dc047b5c7f09ec547003da76eac3ec2c0511dc60233b5ee6528161142"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-2",
+      "name": "Taak ReSpec",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L51",
+      "status": null,
+      "detail": {
+        "tekst": "TAAK verplichtend, toegewezen aan één partij, precies één zaak of product/dienst, minimaal één bericht; type en optionele meervoudige rechtsgevolgen; ontstaan buiten scope.",
+        "details": {
+          "Beoordeling / open vraag": "Verschil met optionele relaties in code en informele taken in B07. Type naar aard van handeling onderscheiden van uitvoeringsmechanisme."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L51 / kolom 2",
+        "sha256": "99d921e2077ba0665f2c777676be11cb9d16261691584df325fe33e5ebdf01c0"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-3",
+      "name": "Bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L52",
+      "status": null,
+      "detail": {
+        "tekst": "BerichtType met kanaalgeschiktheid en handelingsperspectief; Bericht met ontvanger, publicatiedatum, gepubliceerd, lokaal openingsmoment, termijn, tekst en bijlagen; standaardbijlage verwijst naar concreet informatieobject.",
+        "details": {
+          "Beoordeling / open vraag": "Kanaal- en portaalgebonden gegevens in registratie: toetsen aan patroon. Publicatie/opening niet gelijk aan verzending of rechtsgeldige bekendmaking."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L52 / kolom 2",
+        "sha256": "1ad5fc7280319fcd3ab5aced1b36c4dce85931032834b1750b1ec7c4714aefbe"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-4",
+      "name": "Bericht ReSpec",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L53",
+      "status": null,
+      "detail": {
+        "tekst": "BERICHT aan één partij, type, optionele referenties naar taak/zaak/product/plan; BIJLAGETYPE verwijst naar informatieobjecttype.",
+        "details": {
+          "Beoordeling / open vraag": "Verschil tussen bijlagetype en standaardbijlage in code; behoefte aan beide onderzoeken. Inleiding gebruikt actor en partij inconsistent; formele relatie wijst naar partij."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L53 / kolom 2",
+        "sha256": "aa5ef2480a3fc586c32cd388376ecf23ddcffec6ad47ea9719fc52bd3a5875b0"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-5",
+      "name": "Taak-bericht",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L54",
+      "status": null,
+      "detail": {
+        "tekst": "MijnTaken verlangt minimaal één bericht per taak en maximaal één taak per bericht; MijnBerichten laat meerdere referenties toe; code heeft geen expliciete taak-berichtrelatie in de gelezen modellen.",
+        "details": {
+          "Beoordeling / open vraag": "Cardinaliteiten en betekenis van relatie integraal beoordelen; niet automatisch gelijkstellen."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L54 / kolom 2",
+        "sha256": "d43d52136ab2b1f016f5cb5222c8d46d6770ea751078538f77dc659a1effacfb"
+      }
+    },
+    {
+      "kind": "bronkennis",
+      "id": "confrontatie-6",
+      "name": "Grondslag",
+      "source": "https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/kennisbasis.md#L55",
+      "status": null,
+      "detail": {
+        "tekst": "Geen expliciet grondslag- of rechtsgevolgveld in ExterneTaak; MijnTaken heeft wel rechtsgevolg.",
+        "details": {
+          "Beoordeling / open vraag": "OWC en B07 leveren verantwoordingsvraag; juridische basis en rechtsgevolg onderscheiden, bronverantwoordelijkheid open."
+        },
+        "bronpad": "kennisbasis.md",
+        "bronveld": "L55 / kolom 2",
+        "sha256": "9cf6442303fc899885fce1ddeabc660394ff6f8d08b4a2d023b34be56dd85b96"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "to": {
+        "kind": "registratie",
+        "id": "OpenKlant"
+      },
+      "label": "Registratiesamenhang",
+      "detail": "OpenKlant is aangewezen voor partijen (ook vertegenwoordigers en samenwerkingspartners), contactgegevens, vertegenwoordigingsrelaties en contactmomenten. VTB registreert de interactiespecifieke betrokkenheid. Verdere uitwerking van partijidentificatie en vertegenwoordiging is geparkeerd op aanwijzing van de architect. Geschiktheid van concrete specificaties is nog niet getoetst. · Bron: https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L6",
+      "from": {
+        "kind": "registratie",
+        "id": "VTB"
+      }
+    },
+    {
+      "to": {
+        "kind": "registratie",
+        "id": "Zaak"
+      },
+      "label": "Registratiesamenhang",
+      "detail": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context. · Bron: https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9",
+      "from": {
+        "kind": "registratie",
+        "id": "VTB"
+      }
+    },
+    {
+      "to": {
+        "kind": "registratie",
+        "id": "Product"
+      },
+      "label": "Registratiesamenhang",
+      "detail": "Zaken en individueel geleverde Producten zijn de aangewezen contextregistraties. Een Taak staat altijd in relatie tot een Zaak of Product, ook binnen planmatige dienstverlening. Een Plan is geen zelfstandige taakcontext. Een Verzoek en een Bericht kunnen zonder Zaak of Product bestaan. Voor informatiebeheer geldt het eerder bevestigde contextafhankelijke principe, met een afzonderlijke regel bij ontbreken van passende context. Cardinaliteiten en concrete verwijzingen zijn nog niet vastgesteld. De product- en dienstencatalogus is vooralsnog een kandidaat voor typering, niet voor individuele context. · Bron: https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L9",
+      "from": {
+        "kind": "registratie",
+        "id": "VTB"
+      }
+    },
+    {
+      "to": {
+        "kind": "registratie",
+        "id": "DRC"
+      },
+      "label": "Registratiesamenhang",
+      "detail": "DRC (Documentenregistratiecomponent) is de aangewezen authentieke registratie voor documenten bij VTB. VTB registreert de betekenisvolle betrokkenheid. Authentieke bron van gestructureerde aanvraaginhoud blijft open. · Bron: https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/54bfe7faab4137491a4c4c42bd57e4cd478d7c14/hergebruik.md#L12",
+      "from": {
+        "kind": "registratie",
+        "id": "VTB"
+      }
+    }
+  ]
+}
