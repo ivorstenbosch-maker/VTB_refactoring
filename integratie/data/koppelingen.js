@@ -1,1 +1,1 @@
-window.INTEGRAAL = window.INTEGRAAL || {}; window.INTEGRAAL["koppelingen"] = {"edges":[],"config":{"vtb":{"repo":"ivorstenbosch-maker/VTB_refactoring","sha":"fb929e201dffd99abf7405934cc8cdf0ed02c4b4"}}};
+window.INTEGRAAL = window.INTEGRAAL || {}; window.INTEGRAAL["koppelingen"] = {"edges":[],"config":{"vtb":{"repo":"ivorstenbosch-maker/VTB_refactoring","sha":"cfb9e5df6057a4d580dd4cbba6ddf73ac6ad6f40"}}};
