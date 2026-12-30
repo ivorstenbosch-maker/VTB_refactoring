@@ -1,14 +1,16 @@
 {
+  "broncommit": "72dd862cea6f3162d3ca155b7a15dec109ad7e5b",
   "bestanden": {
-    "README.md": "bc45826bbb7f6f07ad1730466b6f7291015afaebe1a259714303aeb0e96d4faa",
+    "publicatie/leesindex.json": "6f72f8c375a989c62dff1ec5d593a4beb3881025abc1579ed462f8cf245e9b73",
+    "conceptueel-ontwerp.md": "457b85a1c63cb7627dbadda2563d98d7371ce40d0c372d8b15a3e660e16236c0",
     "afwijkingen-en-voorstellen.md": "8247ec21214e4524bbe280c48f9a7513f76cee8ae6b419556d8b126ef59c83b7",
     "behoeften.md": "e342a2fc4e3e7c681f9b8650dd7c5b3b0c8dcf0c34c6a9a41b4ced0af048ceb8",
-    "bronnen.md": "6b516f1b85e1c2ed97ec1976297eb5f302ee5dae714e97eeeced1d6be2316ad6",
-    "conceptueel-ontwerp.md": "457b85a1c63cb7627dbadda2563d98d7371ce40d0c372d8b15a3e660e16236c0",
-    "hergebruik.md": "0239200e23c47c240d18d5180f5e2ece0f8929a85680fe4a2aba43e988df150b",
+    "registratiearchitectuur.md": "fdfeebb51814324a24b04e0493470e91ea9cd447a2dde28ccbd2c94b6a118b1a",
     "kennisbasis.md": "f0bdb911b454b9c450a720cd798932f1ec6a264d0a25d9600a27d65f608724ca",
-    "publicatie/leesindex.json": "f97f608fff545472440311f7394019142841391c0aeae48bbabbe212eb30d07e",
-    "registratiearchitectuur.md": "fdfeebb51814324a24b04e0493470e91ea9cd447a2dde28ccbd2c94b6a118b1a"
-  },
-  "broncommit": "54bfe7faab4137491a4c4c42bd57e4cd478d7c14"
+    "hergebruik.md": "0239200e23c47c240d18d5180f5e2ece0f8929a85680fe4a2aba43e988df150b",
+    "toetsing/scenariobeproeving.md": "2d0471a00cd11361a7f12a5c8daedf3977d35100244df25497cc85f3589104e1",
+    "bronnen.md": "6b516f1b85e1c2ed97ec1976297eb5f302ee5dae714e97eeeced1d6be2316ad6",
+    "publicatie/logisch-ontwerp-leesweergave.md": "f5f9fe8a8a01db199482276857db8de72693f71ce662b7ca9054ddf1e890fd9a",
+    "README.md": "06f7537329a95cbab47ba7570629b98012eee43b479a15a6efeb45da2f66e6fb"
+  }
 }
