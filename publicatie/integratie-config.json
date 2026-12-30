@@ -3,14 +3,14 @@
   "repositories": {
     "vtb": {
       "repo": "ivorstenbosch-maker/VTB_refactoring",
-      "sha": "7b9e31dfcfe906cb1bd08d2c4a97933838750bd8"
+      "sha": "33774d743035c429b8886a65ced832da346fa794"
     }
   },
   "files": [
     {
       "repository": "vtb",
       "path": "publicatie/integratie-projectie.json",
-      "blob": "cf91842293b14e5d14b82218f5258a3a1fc738d6"
+      "blob": "b7d3cfd4261ec1b995227eaf6599aca5333fa562"
     }
   ],
   "models": [
