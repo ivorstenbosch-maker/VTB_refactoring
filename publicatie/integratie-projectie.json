@@ -69,7 +69,7 @@
     "service": "AGM compacte modelviewer 1.0",
     "outputcontract": "markdown-leesindex-1.0",
     "bronvergrendeling_sha256": "e28fc3111690e1c4773d31bb0b49847bd22e0d3dd77afca104c7d78d5855d402",
-    "presentatie_sha256": "a7be25b27dc89df0aacc2fcd9bcb8ef2e15cec5dbd0316b463c52ed3dffe5443",
+    "presentatie_sha256": "6bad3e0f1b8d93a136b95d0c24135f2b3a905fa7cca8742be3ae71c10623677d",
     "config_sha256": "20dccdb2c5f2896087e3420fdeade18856af1b3c54b9f8e7177546b487b13307"
   },
   "model": {

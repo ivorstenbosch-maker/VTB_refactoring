@@ -144,6 +144,80 @@
           "Document"
         ]
       ]
+    },
+    "vtb-logisch": {
+      "richting": "TB",
+      "rijen": [
+        [
+          "OT_B"
+        ],
+        [
+          "OT_V",
+          "OT_T"
+        ],
+        [
+          "OT_VT",
+          "EXT_D",
+          "EXT_P",
+          "EXT_Z",
+          "EXT_PR",
+          "OT_BT",
+          "OT_TT"
+        ]
+      ]
+    },
+    "vtb-logisch-verzoek": {
+      "richting": "TB",
+      "rijen": [
+        [
+          "OT_B"
+        ],
+        [
+          "OT_V"
+        ],
+        [
+          "EXT_D",
+          "EXT_P",
+          "OT_VT",
+          "EXT_Z"
+        ]
+      ]
+    },
+    "vtb-logisch-taak": {
+      "richting": "TB",
+      "rijen": [
+        [
+          "OT_B"
+        ],
+        [
+          "OT_T"
+        ],
+        [
+          "OT_TT",
+          "EXT_P",
+          "EXT_Z",
+          "EXT_PR"
+        ]
+      ]
+    },
+    "vtb-logisch-bericht": {
+      "richting": "TB",
+      "rijen": [
+        [
+          "OT_B"
+        ],
+        [
+          "OT_V",
+          "EXT_D",
+          "OT_T",
+          "EXT_P"
+        ],
+        [
+          "EXT_Z",
+          "OT_BT",
+          "EXT_PR"
+        ]
+      ]
     }
   },
   "teksten": {
