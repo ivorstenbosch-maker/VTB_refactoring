@@ -65,3 +65,7 @@ De 18 feedbackpunten uit de registratieviewer van 30 december 2026 zijn beoordee
 ## VTB-viewer
 
 [Open de VTB-registratieviewer (GitHub Pages)](https://ivorstenbosch-maker.github.io/VTB_refactoring/). De [zelfstandige HTML](index.html) kan ook lokaal worden geopend. De publieke viewer is afgeleid uit de aanwezige ontwerpbronnen; zie [configuratie en regeneratie](publicatie/README.md).
+
+## Doorlopende hiatenwerkvoorraad
+
+Raadpleeg de [actuele ontwerphiaten](toetsing/hiaten.md). Actualiseer de bronselectie en beoordeelde bevindingen in `toetsing/hiaten.json` bij iedere broniteratie; volg de [AGM-hiatenservice](https://github.com/ivorstenbosch-maker/AGM2.0/blob/main/activiteiten/Subtooling/hiaten/README.md). De lijst geeft de actuele toetsgrens en open punten weer, niet een verklaring van integrale acceptatie.

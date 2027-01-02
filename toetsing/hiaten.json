@@ -1,0 +1,32 @@
+{
+  "project": "VTB refactoring",
+  "projectmap": "..",
+  "scope": "Voorlopige logische VTB-uitwerking; externe broncontracten en gerichte bestaande beslisvragen.",
+  "beperking": "Activiteit 6 voorlopig; gebruik de bestaande scenariobeproeving en voorstellenlog voor inhoudelijke besluitvorming. Geen formele 0.45-conformiteit of implementatievalidatie.",
+  "modellen": [
+    {
+      "id": "vtb",
+      "pad": "ontwerp/logisch-ontwerp.yaml"
+    }
+  ],
+  "duiding": {
+    "vtb/extern/EXT-P": {
+      "prioritair": true,
+      "vraag": "Welke partij- en vertegenwoordigingsreferenties zijn in OpenKlant aantoonbaar geschikt (Q-VTB-07)?",
+      "afsluitcriterium": "Toets de bronidentiteiten, bevoegdheid en historische adressering in de bestaande bron; leg uitkomst in de bestaande ontwerpbronnen vast."
+    }
+  },
+  "bevindingen": [
+    {
+      "id": "VTB-LOG-01",
+      "titel": "Taaktoestand en uitvoeringswijze",
+      "pad": "ontwerp/logisch-ontwerp.yaml",
+      "model": "VTB",
+      "prioritair": true,
+      "observatie": "De objectgrens en identiteit van Uitvoeringswijze zijn voorlopig; Taaktoestand is de voorgestelde inherente representatie (AV-28/29).",
+      "vraag": "Volstaat de gekozen representatie bij wijzigende voorwaarden en uitvoeringswijze, zonder nieuw zelfstandig hoofdobject?",
+      "afsluitcriterium": "Beoordeel de betreffende bestaande besluiten en scenariobeproeving; accepteer of herzie de logische representatie en voer gevolgen door."
+    }
+  ],
+  "afhandeling": {}
+}
