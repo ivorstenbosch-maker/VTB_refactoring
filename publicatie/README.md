@@ -35,6 +35,16 @@ python3 ../AGM2.0/activiteiten/Subtooling/modelviewer/genereer-compact.py --conf
 
 Actualiseer bij inhoudelijke iteratie eerst de Markdown-bronnen en controleer de bronselecties. Commit die bronnen en leesindex, wijs de configuratie naar de nieuwe broncommit, gebruik `--lock`, genereer en publiceer daarna opnieuw. De viewer neemt geen privébronbestanden op. Activiteit 6 is nog in uitvoering en activiteiten 7–8 blijven nog uit te voeren; dit is geen formele 0.45-migratie of volledige bronvalidatie.
 
+### Presentatieactualisatie 2 januari 2027
+
+De registratieviewer is opnieuw gerenderd met de generieke compacte AGM-UI, zonder nieuwe ontwerp- of compositiestand. De gecomprimeerde bronpayload (inclusief broncommit en feedbackidentiteiten) is byte-identiek gebleven. De CSS en JavaScript-bundel zijn byte-identiek aan de [OpenPlan-referentiepublicatie](https://github.com/ivorstenbosch-maker/Modelviewer-Sociaal-Domein/blob/4e210760b93290c07368bc03b95f7056869c4bd7/openplan.html) op dezelfde peildatum.
+
+- Bronpublicatie: [`index.html`](https://github.com/ivorstenbosch-maker/VTB_refactoring/blob/fbff20133345ebd2c0ab7223ab28e7227f936db5/index.html), SHA-256 `205ae66ba4b378ea7a7b0ef5d82592eab7cea2e56292889d497281aad5af90d7`.
+- Centrale presentatielaag: [AGM2.0 `db1f90433a51`](https://github.com/ivorstenbosch-maker/AGM2.0/tree/db1f90433a51983406e9febbef9695dc8a9f334a/activiteiten/Subtooling/modelviewer).
+- Nieuwe publicatie: SHA-256 `8f0a8a4d018987714a09e380308a1cb17c8987b5277ffb6260dce73e2c9898e6`.
+
+De herpublicatie volgt het contract van `herpubliceer-presentatie.py` / `render_payload`: de vastgelegde bronpayload wordt in de actuele generieke template met de actuele UI-modules opgenomen. De volledige referentie-HTML is met dezelfde renderer en zijn eigen payload byte-identiek gereproduceerd. De VTB-bronnen, bronvergrendeling en integratieprojectie zijn niet gewijzigd.
+
 ## Integreren
 
 - [Integrale viewer](https://ivorstenbosch-maker.github.io/VTB_refactoring/integraal.html): Bronrecords uit de actuele ontwerpselectie en vier expliciete registratierelaties vanuit dezelfde bronselectie als de registratieviewer.
